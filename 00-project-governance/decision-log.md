@@ -49,7 +49,7 @@ Catatan keputusan yang sudah diambil. Keputusan yang belum diambil ada di `open-
 | DEC-015 | 2026-12-19 | Dokumen Step 1 disusun ulang dari dokumen yang ada. | Pesan founder | aktif |
 | DEC-016 | 2026-12-19 | Lima cerita kita menjadi pilot, menggantikan pilot Ibrahim di handover. | Pesan founder | aktif |
 | DEC-017 | 2026-12-19 | Data proyek (Fase 1–5) dipakai. Handover hanya diikuti strukturnya. Termasuk: ID pilar P1–P6 dan ID cerita P1-S01. | Pesan founder | aktif |
-| DEC-018 | 2026-12-19 | Repository disimpan lokal dulu. Lokasi akhir diputuskan nanti (OD-16). | Pesan founder | aktif |
+| DEC-018 | 2026-12-19 | Repository disimpan lokal dulu. Lokasi akhir diputuskan nanti (OD-16). | Pesan founder | superseded oleh DEC-021 |
 | DEC-019 | 2026-12-19 | Struktur folder mengikuti gambar referensi founder. | Pesan founder | aktif |
 | DEC-020 | 2026-12-20 | Usulan arsitektur Step 2 disetujui ("Buat strukturnya"): nama berkas deskriptif tanpa prefiks dengan ID di frontmatter, empat dokumen Step 1 dibagi menjadi enam berkas (FND-004 dan BRD-002 baru), satu berkas `short-video.md` per cerita, dan folder 05–08 serta 99-archive. | Pesan founder, menjawab STEP-2-PROPOSAL | aktif |
 | DEC-021 | 2026-12-20 | Repository disimpan di GitHub privat `sandezign/islamic-parenting-stories` (branch `main`). Folder di channel islamic-stories tetap ada sebagai salinan kerja. Menutup OD-16. | Pesan founder (tautan repository) | aktif |
