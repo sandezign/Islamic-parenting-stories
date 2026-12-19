@@ -3,7 +3,7 @@ id: GOV-005
 title: Open Decisions
 type: governance
 status: active
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -40,6 +40,6 @@ Keputusan yang belum diambil. Jangan memutuskan diam-diam. Rekomendasi boleh dia
 | OD-13 | Pemakaian gelar *'alaihissalām* dan *raḍiyallāhu 'anhu* | — | BRD-002 bagian 7 | open |
 | OD-14 | Apakah Kategori B menerima hadis hasan sahih (P5-S02) dan detail dari Abu Dawud (P6-S02) | — | EDT-001 bagian 2, CST-002 | open |
 | OD-15 | Penyesuaian format untuk YouTube Shorts | — | PRD-002 | open |
-| OD-16 | Lokasi akhir repository: lokal, GitHub, atau Google Drive | Lokal dulu (DEC-018). | GOV-002 | open |
+| OD-16 | Lokasi akhir repository: lokal, GitHub, atau Google Drive | GitHub privat (DEC-021). | GOV-002 | closed |
 | OD-17 | Persetujuan baseline enam dokumen Step 1 (status sekarang `draft-reconstructed`) | — | 01-foundation, 02-brand-system | open |
 | OD-18 | Persetujuan terbit lima cerita pilot | Setelah OD-04. | 06-stories | open |

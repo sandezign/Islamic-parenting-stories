@@ -26,7 +26,7 @@ evidence_status: strategy-decision
 - **Step 1:** enam dokumen fondasi dan brand berstatus draf rekonstruksi, menunggu persetujuan founder (OD-17).
 - **Step 2:** struktur repository sudah dibuat (DEC-020).
 - **Cerita:** 30 cerita di katalog. Lima cerita pilot sudah lolos tinjauan mutu editorial Fase 5 (`editorial-reviewed`). Belum ada tinjauan ulama dan belum disetujui untuk terbit.
-- **Lokasi repository:** lokal di folder project. Lokasi akhir diputuskan nanti (OD-16).
+- **Lokasi repository:** GitHub privat `sandezign/islamic-parenting-stories` (DEC-021), dengan salinan kerja di folder channel islamic-stories.
 
 ## Peta folder
 

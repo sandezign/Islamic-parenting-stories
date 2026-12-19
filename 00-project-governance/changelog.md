@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -20,6 +20,11 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-20 (GitHub)
+
+### Keputusan
+- DEC-021: repository diunggah ke GitHub privat `sandezign/islamic-parenting-stories`. OD-16 ditutup.
 
 ## 2026-12-20
 

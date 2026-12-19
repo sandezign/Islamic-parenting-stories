@@ -24,10 +24,10 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | ID | Judul | Path | Status | Versi |
 |---|---|---|---|---|
 | GOV-001 | Project Roadmap | `00-project-governance/roadmap.md` | draft | 0.1.0 |
-| GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.1.0 |
-| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.1.0 |
+| GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.2.0 |
+| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.2.0 |
 | GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.1.0 |
-| GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.1.0 |
+| GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.2.0 |
 | GOV-006 | Metadata Schema | `00-project-governance/standards/metadata-schema.md` | draft | 0.1.0 |
 | GOV-007 | Naming Conventions | `00-project-governance/standards/naming-conventions.md` | draft | 0.1.0 |
 | GOV-008 | Versioning Standards | `00-project-governance/standards/versioning.md` | draft | 0.1.0 |
