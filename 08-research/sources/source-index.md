@@ -45,6 +45,10 @@ Saya membaca isi riwayat lewat ringkasan dan kutipan pendek dari halaman sunnah.
 - HadeethEnc: no. 10100 (Indonesia), no. 58120 (Inggris)
 - hadithanswers.com: penilaian doa lupa bismillah
 
-## 3. Cara menambah entri
+## 3. Pemetaan kisah Al-Qur'an (RSC-002)
+
+- 2026-12-20: nomor surah dan ayat di `quran-stories-mapping.md` dicocokkan dengan terjemahan Indonesia (edisi `id.indonesian`) dari `api.alquran.cloud`. Yang diperiksa: ayat awal dan akhir tiap rentang dan ayat kunci. Teks Arab dan terjemahan Kemenag di quran.kemenag.go.id belum dibaca ulang.
+
+## 4. Cara menambah entri
 
 Untuk setiap cerita baru, catat: ID cerita, sumber (perawi dan nomor, atau surah dan ayat), situs atau terbitan yang dibaca, tanggal baca, dan bagian yang diperiksa.

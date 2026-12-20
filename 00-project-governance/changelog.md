@@ -21,6 +21,11 @@ evidence_status: strategy-decision
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
 
+## 2026-12-20 (riset kisah Al-Qur'an)
+
+### Ditambahkan
+- `08-research/quran-stories-mapping.md` (RSC-002) 0.1.0 — daftar pemetaan 50 baris kisah Al-Qur'an ke pilar P1–P6, dengan usia, sensitivitas, cek tumpang tindih dengan CST-002, dan daftar kisah BPK/tunda. Hanya daftar, bukan outline atau naskah. `story-catalog.md` tidak diubah.
+
 ## 2026-12-20 (GitHub)
 
 ### Keputusan
