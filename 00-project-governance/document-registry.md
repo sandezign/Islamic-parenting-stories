@@ -3,7 +3,7 @@ id: GOV-004
 title: Document Registry
 type: governance
 status: active
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -23,19 +23,19 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 
 | ID | Judul | Path | Status | Versi |
 |---|---|---|---|---|
-| GOV-001 | Project Roadmap | `00-project-governance/roadmap.md` | draft | 0.1.0 |
-| GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.2.0 |
-| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.2.0 |
+| GOV-001 | Project Roadmap | `00-project-governance/roadmap.md` | draft | 0.1.1 |
+| GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.3.0 |
+| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.3.0 |
 | GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.1.0 |
-| GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.2.0 |
+| GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.3.0 |
 | GOV-006 | Metadata Schema | `00-project-governance/standards/metadata-schema.md` | draft | 0.1.0 |
-| GOV-007 | Naming Conventions | `00-project-governance/standards/naming-conventions.md` | draft | 0.1.0 |
+| GOV-007 | Naming Conventions | `00-project-governance/standards/naming-conventions.md` | draft | 0.1.1 |
 | GOV-008 | Versioning Standards | `00-project-governance/standards/versioning.md` | draft | 0.1.0 |
 | GOV-009 | Content Lifecycle | `00-project-governance/standards/content-lifecycle.md` | draft | 0.1.0 |
 | GOV-010 | Repository Maintenance | `00-project-governance/standards/repository-maintenance.md` | draft | 0.1.0 |
 | GOV-011 | Project Instructions | `PROJECT_INSTRUCTIONS.md` | draft | 0.1.0 |
 | GOV-012 | Agent Operating Procedure | `AGENTS.md` | draft | 0.1.0 |
-| GOV-013 | README | `README.md` | draft | 0.1.0 |
+| GOV-013 | README | `README.md` | draft | 0.1.1 |
 | FND-001 | Vision, Mission & Goals | `01-foundation/vision-mission.md` | draft-reconstructed | 0.1.0 |
 | FND-002 | Audience & Parent Personas | `01-foundation/audience-personas.md` | draft-reconstructed | 0.1.0 |
 | FND-003 | Brand Positioning & Differentiation | `01-foundation/brand-positioning.md` | draft-reconstructed | 0.1.0 |
@@ -48,10 +48,11 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | EDT-002 | Authenticity Checklist | `03-islamic-editorial/authenticity-checklist.md` | draft | 0.1.0 |
 | EDT-003 | Narrative Boundaries | `03-islamic-editorial/narrative-boundaries.md` | draft | 0.1.0 |
 | EDT-004 | Child Safety Guidelines | `03-islamic-editorial/child-safety-guidelines.md` | draft | 0.1.0 |
-| CST-001 | Content Pillars | `04-content-strategy/content-pillars.md` | draft | 0.1.0 |
-| CST-002 | Story Catalog | `04-content-strategy/story-catalog.md` | draft | 0.1.0 |
+| CST-001 | Content Pillars | `04-content-strategy/content-pillars.md` | draft | 0.1.1 |
+| CST-002 | Story Catalog | `04-content-strategy/story-catalog.md` | draft | 0.1.1 |
 | CST-003 | Storytelling Framework | `04-content-strategy/storytelling-framework.md` | draft | 0.1.0 |
 | CST-004 | Editorial Calendar | `04-content-strategy/editorial-calendar.md` | draft | 0.1.0 |
+| CST-005 | Katalog Kurikulum Tauhid dan Rukun Iman | `04-content-strategy/tauhid-curriculum-catalog.md` | draft | 0.1.0 |
 | PRD-001 | Production Workflow | `05-production/production-workflow.md` | draft | 0.1.0 |
 | PRD-002 | Short Video Guidelines | `05-production/short-video-guidelines.md` | draft | 0.1.0 |
 | PRD-003 | Audio Guidelines | `05-production/audio-guidelines.md` | draft | 0.1.0 |

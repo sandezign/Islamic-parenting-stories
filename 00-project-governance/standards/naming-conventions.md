@@ -3,7 +3,7 @@ id: GOV-007
 title: Naming Conventions
 type: governance
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -42,6 +42,7 @@ evidence_status: strategy-decision
 | CST- | Strategi konten | 04-content-strategy |
 | PRD- | Produksi | 05-production |
 | P#-S## | Cerita (ID katalog) | 06-stories |
+| KT-## | Topik Kurikulum Tauhid (CST-005), folder cerita `KT-##-{slug}` | 04-content-strategy, 06-stories |
 | TPL- | Template | 07-templates |
 | RSC- | Riset | 08-research |
 | DEC- | Keputusan | di dalam decision-log.md |

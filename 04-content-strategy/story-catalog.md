@@ -3,7 +3,7 @@ id: CST-002
 title: Story Catalog
 type: content-strategy
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -13,6 +13,7 @@ tags:
 related:
   - CST-001
   - CST-004
+  - CST-005
   - EDT-001
 derived_from:
   - 99-archive/phase-docs/fase-1/fase-1-strategi-dan-katalog.md (Bagian C, D, F)
@@ -29,6 +30,8 @@ evidence_status: verified-source
 1. Kolom **Kategori** ditambahkan: A = kisah Qur'ani, B = kisah hadis sahih, C = fiksi sehari-hari (DEC-003).
 2. Ringkasan peristiwa P2-S02 diganti. Fase 1 menulis "gandum basah yang disembunyikan", padahal kata "disembunyikan" adalah penilaian, bukan bunyi riwayat (laporan Fase 5 bagian 6 no. 3).
 3. Alasan prioritas P6-S01 di Bagian 3 diberi keterangan penilaian penyusun, dengan alasan yang sama.
+
+Katalog tambahan 30 topik kurikulum tauhid dan rukun iman (usia 6–10) ada di `tauhid-curriculum-catalog.md` (CST-005). Tujuh topik di sana tumpang tindih dengan katalog ini (OD-20).
 
 Status produksi setiap cerita ada di `editorial-calendar.md` dan di `06-stories/`.
 
