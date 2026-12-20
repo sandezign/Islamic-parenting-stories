@@ -3,9 +3,9 @@ id: RSC-002
 title: Pemetaan Kisah Al-Qur'an ke Content Pillar
 type: research
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - research
@@ -27,7 +27,7 @@ evidence_status: recommendation
 
 # RSC-002 — Pemetaan Kisah Al-Qur'an ke Content Pillar
 
-> **Status: draf riset.** Dokumen ini hanya **daftar pemetaan**. Bukan outline, bukan naskah, dan **tidak mengubah** `story-catalog.md`. Penambahan kisah ke katalog adalah keputusan founder.
+> **Status: draf riset.** Dokumen ini hanya **daftar pemetaan**. Bukan outline, bukan naskah, dan tidak mengubah isi `story-catalog.md` sendiri. Atas permintaan founder, 29 kandidat dari daftar ini lalu ditambahkan ke katalog sebagai bagian tambahan (CST-002 versi 0.2.0). Kisah BPK dan Tunda belum masuk katalog.
 >
 > **Dua tingkat bukti di dokumen ini.** (1) *Rujukan surah dan ayat*: nomor sudah dicocokkan dengan teks terjemahan Indonesia (lihat bagian 1). (2) *Pemetaan ke pilar, nilai, usia, dan sensitivitas*: ini **penilaian editorial / rekomendasi penyusun**, bukan bunyi teks.
 
@@ -230,7 +230,7 @@ Tidak ada yang dibuang. Tabel ini memuat bagian yang berat dan saran penanganann
 
 ## 7. Langkah berikutnya (usulan, bukan keputusan)
 
-- Founder memilih kisah mana yang ingin dimasukkan ke katalog (butuh ID baru P#-S## dan perubahan MINOR di CST-002).
+- Founder memilih kandidat mana yang dilanjutkan (29 kandidat sudah ada di CST-002 versi 0.2.0 dengan ID P#-S06 dst.) dan apakah kisah BPK perlu ID.
 - Untuk kisah terpilih: baca teks Kemenag per ayat, buat `research.md` (template TPL-005), lalu `story-card.md`.
 - Tentukan bagaimana BPK ditangani: tinjauan ulama (OD-04) sebelum ada cerita BPK yang terbit.
 - Usulan keputusan terbuka baru: apakah kisah dengan ayat yang diperselisihkan penafsirannya (QSM-056, QSM-061, Sulaiman dan kuda) boleh masuk Kategori A.

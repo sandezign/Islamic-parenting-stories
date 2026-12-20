@@ -24,7 +24,10 @@ Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog
 ## 2026-12-20 (riset kisah Al-Qur'an)
 
 ### Ditambahkan
-- `08-research/quran-stories-mapping.md` (RSC-002) 0.1.0 — daftar pemetaan 50 baris kisah Al-Qur'an ke pilar P1–P6, dengan usia, sensitivitas, cek tumpang tindih dengan CST-002, dan daftar kisah BPK/tunda. Hanya daftar, bukan outline atau naskah. `story-catalog.md` tidak diubah.
+- `08-research/quran-stories-mapping.md` (RSC-002) 0.1.0 — daftar pemetaan 50 baris kisah Al-Qur'an ke pilar P1–P6, dengan usia, sensitivitas, cek tumpang tindih dengan CST-002, dan daftar kisah BPK/tunda. Hanya daftar, bukan outline atau naskah.
+
+### Diubah
+- `04-content-strategy/story-catalog.md` (CST-002) 0.1.0 → 0.2.0 — ditambahkan 29 kandidat kisah Qur'ani (P1-S06 dst.), Kategori A, status `idea`, atas permintaan founder. 30 cerita awal, lima prioritas, dan skor tidak diubah. Kisah BPK/Tunda belum diberi ID.
 
 ## 2026-12-20 (GitHub)
 

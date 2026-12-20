@@ -49,7 +49,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | EDT-003 | Narrative Boundaries | `03-islamic-editorial/narrative-boundaries.md` | draft | 0.1.0 |
 | EDT-004 | Child Safety Guidelines | `03-islamic-editorial/child-safety-guidelines.md` | draft | 0.1.0 |
 | CST-001 | Content Pillars | `04-content-strategy/content-pillars.md` | draft | 0.1.0 |
-| CST-002 | Story Catalog | `04-content-strategy/story-catalog.md` | draft | 0.1.0 |
+| CST-002 | Story Catalog | `04-content-strategy/story-catalog.md` | draft | 0.2.0 |
 | CST-003 | Storytelling Framework | `04-content-strategy/storytelling-framework.md` | draft | 0.1.0 |
 | CST-004 | Editorial Calendar | `04-content-strategy/editorial-calendar.md` | draft | 0.1.0 |
 | PRD-001 | Production Workflow | `05-production/production-workflow.md` | draft | 0.1.0 |
