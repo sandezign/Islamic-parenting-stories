@@ -3,7 +3,7 @@ id: P5-S04
 title: Teka-teki Pohon yang Mirip Muslim
 type: story
 status: editorial-reviewed
-version: 0.2.0
+version: 0.2.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -46,7 +46,7 @@ sensitivity: low
 | **Subjudul untuk anak** | Aku Berani Belajar dan Berusaha |
 | **Kategori konten** | B — Kisah hadis sahih |
 | **Status verifikasi** | VS |
-| **Seri** | *Kisah Benar, Hati Bersinar* |
+| **Seri** | *Satu Kisah, Satu Kebaikan* |
 | **Urutan prioritas** | 1 dari 5 (skor editorial Fase 1: 5,00) |
 | **Rencana minggu terbit** | Minggu 1 (peta jalan Fase 1) |
 | **Durasi** | Cerita dibacakan ±5 menit · video ±60 detik |
@@ -68,7 +68,7 @@ Rendah. Jangan sampai cerita terkesan mencela sikap malu (Fase 2).
 | `research.md` | Fakta riwayat, batas adaptasi, koreksi Fase 5 | Fase 2 + laporan Fase 5 | 0.2.0 |
 | `outline.md` | Alur A–G dan catatan awal | Fase 2 | 0.1.0 |
 | `read-aloud.md` | Cerita dibacakan, pertanyaan, aktivitas, kalimat kunci, doa, sumber | Fase 5 final | 0.2.0 |
-| `short-video.md` | Ringkasan Format B, storyboard, narasi, caption | Fase 5 final | 0.2.0 |
+| `short-video.md` | Ringkasan Format B, storyboard, narasi, caption | Fase 5 final | 0.2.1 |
 | `qa-review.md` | Checklist dan temuan tinjauan | Laporan Fase 5 | 0.2.0 |
 
 ## Ringkasan checklist Fase 5

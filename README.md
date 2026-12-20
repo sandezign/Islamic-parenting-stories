@@ -3,7 +3,7 @@ id: GOV-013
 title: README
 type: governance
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -19,7 +19,7 @@ evidence_status: strategy-decision
 
 # Islamic Parenting Storytelling
 
-*Islamic Parenting Storytelling* adalah judul kerja, bukan nama brand. Proyek ini membuat cerita Islami yang autentik dan sesuai usia untuk dibacakan orang tua muslim kepada anak 6–8 tahun, lengkap dengan pertanyaan, aktivitas, dan video pendek. Seri ceritanya bernama *Kisah Benar, Hati Bersinar*.
+*Islamic Parenting Storytelling* adalah judul kerja, bukan nama brand. Proyek ini membuat cerita Islami yang autentik dan sesuai usia untuk dibacakan orang tua muslim kepada anak 6–8 tahun, lengkap dengan pertanyaan, aktivitas, dan video pendek. Seri ceritanya bernama *Satu Kisah, Satu Kebaikan*.
 
 ## Status sekarang (20 Desember 2026)
 

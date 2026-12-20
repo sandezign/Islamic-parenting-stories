@@ -3,7 +3,7 @@ id: FND-001
 title: Vision, Mission & Goals
 type: foundation
 status: draft-reconstructed
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-19
 updated: 2026-12-19
 owner: founder
@@ -47,7 +47,7 @@ Proyek ini bukan sekadar kumpulan kisah Islami dan bukan kanal hiburan anak umum
 
 Rumus pendidikan yang sudah dipakai sejak Fase 1: **Kisah autentik → Nilai karakter → Pengalaman sehari-hari anak.** Tujuannya agar anak *mencintai* Allah dan Rasul-Nya, bukan takut dihukum. **[KEPUTUSAN-P, Fase 1 Bagian A]**
 
-**Nama kerja:** *Islamic Parenting Storytelling*. Ini hanya judul proyek, bukan nama brand. **[KEPUTUSAN-F, DEC-006]** Nama seri cerita yang sudah dipakai di Fase 1–5 adalah *Kisah Benar, Hati Bersinar*. Hubungannya dengan nama brand dibahas di FND-003 bagian 10.
+**Nama kerja:** *Islamic Parenting Storytelling*. Ini hanya judul proyek, bukan nama brand. **[KEPUTUSAN-F, DEC-006]** Nama seri cerita adalah *Satu Kisah, Satu Kebaikan* (DEC-022), menggantikan *Kisah Benar, Hati Bersinar* yang dipakai di Fase 1–5. Hubungannya dengan nama brand dibahas di FND-003 bagian 10.
 
 ## 2. Visi
 

@@ -3,7 +3,7 @@ id: FND-003
 title: Brand Positioning & Differentiation
 type: foundation
 status: draft-reconstructed
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-19
 updated: 2026-12-19
 owner: founder
@@ -130,24 +130,27 @@ Pembeda tambahan yang diusulkan. **[REKOMENDASI]**
 ### Situasi sekarang
 
 - Handover: nama brand publik **belum diputuskan**, dan *Islamic Parenting Storytelling* hanya judul kerja. **[KEPUTUSAN-F, DEC-006]**
-- Fase 1: *Kisah Benar, Hati Bersinar* direkomendasikan dan disetujui sebagai **nama seri**. Nama ini sudah dipakai di Fase 2–5, di tagar #KisahBenarHatiBersinar, dan di kartu penutup video. **[KEPUTUSAN-P]**
+- Fase 1: *Kisah Benar, Hati Bersinar* direkomendasikan dan disetujui sebagai **nama seri**, lalu dipakai di Fase 2–5. **[KEPUTUSAN-P, DEC-009, sudah diganti]**
+- 20 Desember 2026: founder mengganti nama seri menjadi *Satu Kisah, Satu Kebaikan*. Tagarnya #SatuKisahSatuKebaikan. **[KEPUTUSAN-F, DEC-022]**
 
 ### Masalah yang perlu diperhatikan
 
-Kata **"Kisah Benar"** menegaskan bahwa ceritanya nyata. Ini cocok untuk Kategori A dan B. Tetapi handover juga membolehkan **Kategori C, yaitu fiksi sehari-hari**. Kalau cerita fiksi diterbitkan di bawah nama "Kisah Benar", penonton bisa mengira cerita itu kejadian nyata. Ini bertentangan dengan DEC-003.
+Nama lama menyatakan langsung bahwa ceritanya nyata. Nama baru menonjolkan nilai kebaikan dan **tidak lagi menyebut keaslian**. Karena itu, keaslian perlu terlihat di tempat lain, terutama lewat sumber di kartu penutup dan caption.
+
+Handover juga membolehkan **Kategori C, yaitu fiksi sehari-hari**. Kalau fiksi diterbitkan di bawah nama yang sama dengan kisah Qur'ani dan hadis, penonton bisa mengira cerita itu kejadian nyata. Ini bertentangan dengan DEC-003.
 
 ### Rekomendasi **[REKOMENDASI]**
 
-1. **Pertahankan *Kisah Benar, Hati Bersinar* sebagai nama seri untuk Kategori A dan B.** Alasannya: sudah disetujui, sudah dipakai di semua naskah, dan langsung menyampaikan pembeda utama, yaitu keaslian sumber.
+1. **Pakai *Satu Kisah, Satu Kebaikan* untuk Kategori A dan B** (DEC-022), dan selalu cantumkan sumber di kartu penutup dan caption.
 2. **Jangan pakai nama itu untuk cerita Kategori C.** Cerita fiksi mendapat label seri sendiri yang jelas menyatakan fiksi, misalnya kata "cerita" atau "kisah sehari-hari", ditambah label "cerita rekaan untuk belajar". Nama seri Kategori C diputuskan terpisah.
-3. **Biarkan nama brand payung tetap terbuka (OD-01).** *Kisah Benar, Hati Bersinar* boleh dijadikan kandidat nama brand hanya jika founder memutuskan bahwa Kategori C diterbitkan di bawah label yang berbeda dengan jelas.
+3. **Biarkan nama brand payung tetap terbuka (OD-01).** *Satu Kisah, Satu Kebaikan* boleh dijadikan kandidat nama brand hanya jika founder memutuskan bahwa Kategori C diterbitkan di bawah label yang berbeda dengan jelas.
 4. Sebelum nama apa pun dipakai sebagai brand, lakukan pengecekan ketersediaan nama akun di Instagram dan YouTube, serta pengecekan merek. Pengecekan ini belum dilakukan.
 
 ## 11. Keputusan terbuka
 
 | ID | Keputusan |
 |---|---|
-| OD-01 | Nama brand publik, dan apakah *Kisah Benar, Hati Bersinar* menjadi nama brand atau tetap nama seri. |
+| OD-01 | Nama brand publik, dan apakah *Satu Kisah, Satu Kebaikan* menjadi nama brand atau tetap nama seri. |
 | OD-02 | Logo, tagline, dan identitas visual. |
 | OD-04 | Proses tinjauan ulama, yang menentukan klaim kepercayaan yang boleh dipakai. |
 | OD-10 (baru) | Nama dan label seri untuk cerita Kategori C. |

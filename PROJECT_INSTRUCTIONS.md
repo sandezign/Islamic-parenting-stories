@@ -3,7 +3,7 @@ id: GOV-011
 title: Project Instructions
 type: governance
 status: draft
-version: 0.1.0
+version: 0.1.2
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -28,7 +28,7 @@ Aturan proyek untuk semua orang dan semua asisten AI yang bekerja di repository 
 ## 1. Proyek
 
 - **Judul kerja:** Islamic Parenting Storytelling. Bukan nama brand (DEC-006).
-- **Nama seri:** *Kisah Benar, Hati Bersinar* (DEC-009), untuk kisah Qur'ani dan hadis.
+- **Nama seri:** *Satu Kisah, Satu Kebaikan* (DEC-022), untuk kisah Qur'ani dan hadis.
 - **Tujuan:** membantu orang tua muslim mengenalkan nilai Islam kepada anak 6–8 tahun lewat cerita autentik dengan pendampingan orang tua. Lihat `01-foundation/vision-mission.md`.
 - **Bahasa:** Bahasa Indonesia. Istilah Inggris dipakai konsisten bila berguna.
 - **Format dokumen:** Markdown dengan frontmatter YAML (`00-project-governance/standards/metadata-schema.md`).
@@ -48,6 +48,7 @@ Semua keputusan aktif ada di `00-project-governance/decision-log.md`. Yang palin
 | Terjemahan Kemenag, fikih Syafi'i dan Muhammadiyah | DEC-007, DEC-008 |
 | Audio tanpa alat musik | DEC-011 |
 | Tanpa sosok nabi, malaikat, sahabat, tokoh riwayat | DEC-012 |
+| Tokoh riwayat boleh tampil sebagai tulisan nama | DEC-023 |
 | Penanda 📜 dan 💬, tanpa dialog karangan | DEC-013 |
 
 ## 3. Keaslian Islam

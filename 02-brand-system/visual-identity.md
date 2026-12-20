@@ -3,7 +3,7 @@ id: BRD-003
 title: Visual Identity
 type: brand-system
 status: placeholder
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -25,7 +25,7 @@ evidence_status: open-decision
 
 ## Yang sudah ada
 
-- Nama seri *Kisah Benar, Hati Bersinar* (DEC-009) dipakai sebagai logo kecil di kartu penutup video. Bentuk logonya belum dirancang.
+- Nama seri *Satu Kisah, Satu Kebaikan* (DEC-022) dipakai sebagai logo kecil di kartu penutup video. Bentuk logonya belum dirancang.
 - Arah font dari pedoman video: bulat dan mudah dibaca anak (`05-production/short-video-guidelines.md`).
 - Kebijakan gambar dan ilustrasi: `illustration-guidelines.md` (BRD-004).
 

@@ -3,7 +3,7 @@ id: PRD-002
 title: Short Video Guidelines
 type: production
 status: draft
-version: 0.1.0
+version: 0.1.5
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -47,7 +47,7 @@ evidence_status: editorial-judgement
 ## 3. Penanda seri
 
 - Pembuka: tidak ada intro logo panjang. Hook langsung di detik pertama.
-- Penutup: logo kecil *Kisah Benar, Hati Bersinar* di kartu penutup.
+- Penutup: logo kecil *Satu Kisah, Satu Kebaikan* di kartu penutup.
 
 ## 4. Visual
 
@@ -65,6 +65,6 @@ Lihat `audio-guidelines.md`.
 | 2 | Sepatu Penuh Air untuk Anjing yang Haus | ±65 dtk | ±125 |
 | 3 | "Nak, Sebutlah Nama Allah" | ±50 dtk | ±95 |
 | 4 | Rahasia di Bawah Tumpukan Gandum | ±60 dtk | ±110 |
-| 5 | Air yang Memancar di Lembah Kering | ±90 dtk | ±178 |
+| 5 | Air yang Memancar di Lembah Kering | ±117 dtk | ±183 |
 
 Durasi dihitung dari tempo VO sekitar 2,3 kata per detik ditambah jeda. Hasil rekaman sebenarnya bisa bergeser beberapa detik.

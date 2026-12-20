@@ -3,7 +3,7 @@ id: EDT-003
 title: Narrative Boundaries
 type: editorial
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -95,7 +95,7 @@ Kesalahan yang ditemukan dan diperbaiki di naskah lima cerita pilot. Pola ini pe
 - Label fiksi di awal cerita, di video, dan di caption, misalnya "cerita rekaan untuk belajar".
 - Tidak memasukkan nabi atau sahabat sebagai tokoh yang bicara atau berbuat.
 - Boleh mengutip ayat atau hadis yang terverifikasi, dengan sumber.
-- Tidak memakai nama seri *Kisah Benar, Hati Bersinar* (FND-003 bagian 10). Nama seri fiksi: OD-10.
+- Tidak memakai nama seri *Satu Kisah, Satu Kebaikan* (FND-003 bagian 10). Nama seri fiksi: OD-10.
 
 ## 7. Kriteria penerimaan
 

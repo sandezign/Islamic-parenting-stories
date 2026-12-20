@@ -3,7 +3,7 @@ id: CST-002
 title: Story Catalog
 type: content-strategy
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -105,7 +105,7 @@ Semua rujukan di bawah sudah dicocokkan dengan indeks hadis daring (mis. sunnah.
 
 **Rekap status:** 30 konsep layak. Komposisinya 8 VQ, 2 gabungan VQ/VS, 19 VS, dan 1 VO. **Tidak ada yang berstatus Pending atau Excluded** di dalam daftar 30 ini. Kisah populer yang dikeluarkan dicantumkan di Bagian F.
 
-**Celah:** belum ada cerita Kategori C (fiksi sehari-hari). Nama dan label seri untuk Kategori C masih OD-10. Nama seri *Kisah Benar, Hati Bersinar* tidak dipakai untuk fiksi (rekomendasi FND-003 bagian 10).
+**Celah:** belum ada cerita Kategori C (fiksi sehari-hari). Nama dan label seri untuk Kategori C masih OD-10. Nama seri *Satu Kisah, Satu Kebaikan* tidak dipakai untuk fiksi (rekomendasi FND-003 bagian 10).
 
 ## 2. Lima cerita prioritas (DEC-010)
 

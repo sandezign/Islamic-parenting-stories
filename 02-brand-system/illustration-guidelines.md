@@ -3,7 +3,7 @@ id: BRD-004
 title: Illustration Guidelines
 type: brand-system
 status: draft
-version: 0.1.0
+version: 0.4.0
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -25,7 +25,7 @@ evidence_status: editorial-judgement
 
 > **Status: draf.** Disusun pada 20 Desember 2026 dari dokumen Fase 1–5 yang diarsipkan di `99-archive/phase-docs/`. Isi yang disalin tidak diubah maknanya. Belum disetujui founder sebagai baseline.
 
-Keputusan dasar: **DEC-012** — visual tidak menampilkan nabi, malaikat, sahabat, dan tokoh riwayat, termasuk tangan dan siluet. Kebijakan ini lebih ketat daripada handover, yang hanya melarang visual nabi.
+Keputusan dasar: **DEC-012** — visual tidak menampilkan nabi, malaikat, sahabat, dan tokoh riwayat, termasuk tangan dan siluet. **DEC-023** menambahkan bahwa tokoh boleh diwakili tulisan namanya. Kebijakan ini lebih ketat daripada handover, yang hanya melarang visual nabi.
 
 ## 1. Prinsip (Fase 1, Bagian A no. 7)
 
@@ -48,6 +48,19 @@ Catatan musik latar dari bagian yang sama dipindah ke `05-production/audio-guide
 **Manusia hanya muncul di dua tempat:**
 - Bagian aplikasi masa kini, berupa ilustrasi atau rekaman anak dan keluarga zaman sekarang. Beri jeda visual yang jelas (misalnya transisi warna atau teks "Sekarang, kita…") supaya penonton tidak mengira itu tokoh sejarah.
 - Rekaman jemaah sa'i masa kini dari kejauhan (Reels 5), tanpa wajah yang jelas.
+
+**Tokoh ditampilkan sebagai tulisan nama (DEC-023):**
+- Nabi, sahabat, dan tokoh riwayat boleh hadir di adegan sebagai **tulisan namanya**, misalnya "Hajar". Larangan sosok, wajah, siluet, dan tangan di atas tetap berlaku.
+- Bentuk utamanya **lingkaran nama**: nama Arab di dalam lingkaran dan nama Latin kecil di bawahnya. Warna lingkaran tetap sama untuk tokoh yang sama.
+- Orang masa kini, misalnya jemaah sa'i dan anak di bagian refleksi, digambar sederhana dan luwes: dari belakang atau dari jauh, tanpa detail wajah, bukan siluet satu warna yang kaku. Tokoh riwayat tetap tanpa sosok dan tanpa siluet (DEC-012).
+- Ejaan nama Arab dicek sebelum produksi.
+- Ornamen di bagian kisah tidak menambah fakta. Awan, matahari, bintang, dan batu boleh. Tanaman, hewan, dan bangunan hanya bila ada di riwayat.
+- Tulisan boleh muncul, berpindah tempat, mengecil karena menjauh, dan memudar. Tulisan **tidak diberi** wajah, mata, tangan, kaki, pakaian, atau gerak tubuh seperti berlari, menunduk, dan menangis.
+- Gerak tulisan hanya mengikuti kejadian yang disebut riwayat. Jangan memakai bentuk atau gerak yang menyiratkan perasaan yang tidak disebut.
+- Nama nabi ditulis lengkap dengan "Nabi". Nama Nabi Muhammad diikuti ﷺ. Nama tidak dibalik, dipenyok, diinjak, atau dipakai untuk lelucon.
+- Malaikat hanya ditulis di dalam kalimat atau sebagai keterangan ucapan. Tulisannya tidak ditempatkan di adegan sebagai benda.
+- Nama Allah tidak diperlakukan sebagai tokoh atau benda di adegan.
+- Tokoh yang tidak disebut namanya di riwayat ditulis sesuai riwayat, misalnya "seorang lelaki".
 
 ## 3. Aturan tambahan
 

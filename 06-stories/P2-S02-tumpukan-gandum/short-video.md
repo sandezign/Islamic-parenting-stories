@@ -3,7 +3,7 @@ id: P2-S02-SV
 title: Short Video Script & Storyboard
 type: short-video
 status: editorial-reviewed
-version: 0.2.0
+version: 0.2.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -59,7 +59,7 @@ evidence_status: verified-source
 >
 > 📚 Sumber: HR. Muslim no. 102. Teks hadis menyebut "makanan" (ṭa'ām). Kata "gandum" adalah penjelas.
 >
-> #KisahBenarHatiBersinar #CeritaIslamiAnak #ParentingIslami
+> #SatuKisahSatuKebaikan #CeritaIslamiAnak #ParentingIslami
 
 ## Cek kesesuaian dengan riwayat
 

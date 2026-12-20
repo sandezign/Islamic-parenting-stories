@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.2.0
+version: 0.9.0
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -20,6 +20,56 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-20 (suara video Zamzam)
+
+### Diubah
+- `06-stories/P1-S01-air-di-lembah-kering/short-video.md` 0.6.0 → 0.7.0: waktu adegan mengikuti rekaman suara, total ±117 detik. Narasi tidak berubah.
+- `qa-review.md`, `story-card.md`, dan `05-production/short-video-guidelines.md`: versi dan durasi.
+
+## 2026-12-20 (revisi gerak video Zamzam)
+
+### Diubah
+- `06-stories/P1-S01-air-di-lembah-kering/short-video.md` 0.5.0 → 0.6.0: adegan 5 menjadi 7 detik, total ±100 detik, dan visual adegan 2, 3, 4, 5, 8, 11. Narasi tidak berubah.
+- `qa-review.md`, `story-card.md`, dan `05-production/short-video-guidelines.md`: versi dan durasi.
+
+## 2026-12-20 (uji gerak video Zamzam)
+
+### Diubah
+- `06-stories/P1-S01-air-di-lembah-kering/short-video.md` 0.4.0 → 0.5.0: adegan 7 menjadi 15 detik, total ±98 detik, gaya orang di adegan 10 dan 11. Narasi tidak berubah.
+- `02-brand-system/illustration-guidelines.md` 0.3.0 → 0.4.0: orang masa kini digambar sederhana dan luwes, bukan siluet.
+- `qa-review.md`, `story-card.md`, dan `05-production/short-video-guidelines.md`: versi dan durasi.
+
+## 2026-12-20 (storyboard 3 video Zamzam)
+
+### Diubah
+- `06-stories/P1-S01-air-di-lembah-kering/short-video.md` 0.3.1 → 0.4.0: visual dan teks layar mengikuti storyboard 3. Narasi tidak berubah.
+- `qa-review.md` (0.3.1) dan `story-card.md` (0.2.3) di folder yang sama: versi dan catatan untuk peninjau.
+
+## 2026-12-20 (tokoh sebagai tulisan nama)
+
+### Keputusan
+- DEC-023: tokoh riwayat boleh tampil sebagai tulisan nama. DEC-012 tetap berlaku.
+
+### Diubah
+- `02-brand-system/illustration-guidelines.md` 0.1.0 → 0.3.0: aturan menampilkan tulisan nama, lingkaran nama Arab, siluet khusus orang masa kini, dan batas ornamen.
+- `PROJECT_INSTRUCTIONS.md` 0.1.1 → 0.1.2: DEC-023 ditambahkan ke daftar keputusan.
+
+## 2026-12-20 (nama seri baru)
+
+### Keputusan
+- DEC-022: nama seri menjadi *Satu Kisah, Satu Kebaikan*, menggantikan *Kisah Benar, Hati Bersinar* (DEC-009).
+
+### Diubah
+- Nama seri dan tagar (#SatuKisahSatuKebaikan) diganti di semua dokumen aktif. Isi cerita tidak berubah. `99-archive/` tidak diubah.
+- `01-foundation/brand-positioning.md` bagian 10: alasan nama seri disesuaikan, karena nama baru tidak lagi menyebut keaslian.
+
+## 2026-12-20 (revisi naskah video Zamzam)
+
+### Diubah
+- `06-stories/P1-S01-air-di-lembah-kering/short-video.md` 0.2.0 → 0.3.0: 12 adegan, ±94 detik. Hajar diperkenalkan, istilah dijelaskan, adegan sa'i dipindah ke setelah air memancar, penanda masa kini dan pesan rasa aman ditambahkan. Status kembali ke `draft` sampai ditinjau ulang.
+- `qa-review.md` (0.3.0) dan `story-card.md` (0.2.1) di folder yang sama: catatan revisi, durasi, dan versi.
+- `05-production/short-video-guidelines.md` 0.1.0 → 0.1.1: durasi dan jumlah kata video Zamzam.
 
 ## 2026-12-20 (GitHub)
 
