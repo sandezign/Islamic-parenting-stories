@@ -3,9 +3,9 @@ id: GOV-011
 title: Project Instructions
 type: governance
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - governance
@@ -28,7 +28,7 @@ Aturan proyek untuk semua orang dan semua asisten AI yang bekerja di repository 
 ## 1. Proyek
 
 - **Judul kerja:** Islamic Parenting Storytelling. Bukan nama brand (DEC-006).
-- **Nama seri:** *Kisah Benar, Hati Bersinar* (DEC-009), untuk kisah Qur'ani dan hadis.
+- **Nama seri:** *Satu Kisah, Satu Kebaikan* (DEC-022), untuk kisah Qur'ani dan hadis.
 - **Tujuan:** membantu orang tua muslim mengenalkan nilai Islam kepada anak 6–8 tahun lewat cerita autentik dengan pendampingan orang tua. Lihat `01-foundation/vision-mission.md`.
 - **Bahasa:** Bahasa Indonesia. Istilah Inggris dipakai konsisten bila berguna.
 - **Format dokumen:** Markdown dengan frontmatter YAML (`00-project-governance/standards/metadata-schema.md`).
@@ -47,8 +47,12 @@ Semua keputusan aktif ada di `00-project-governance/decision-log.md`. Yang palin
 | Nama brand, logo, tagline butuh persetujuan founder | DEC-006 |
 | Terjemahan Kemenag, fikih Syafi'i dan Muhammadiyah | DEC-007, DEC-008 |
 | Audio tanpa alat musik | DEC-011 |
-| Tanpa sosok nabi, malaikat, sahabat, tokoh riwayat | DEC-012 |
+| Tanpa sosok nabi, istri nabi, dan malaikat | DEC-012 |
+| Nabi dan istri nabi tampil sebagai lingkaran nama Arab | DEC-023, DEC-024 |
+| Sahabat hanya dari belakang, tokoh umum boleh berwajah sederhana | DEC-024 |
 | Penanda 📜 dan 💬, tanpa dialog karangan | DEC-013 |
+| Video disimpan di `09-video/` | DEC-026 |
+| Tinjauan ulama opsional, bukan syarat tahap mana pun | DEC-027 |
 
 ## 3. Keaslian Islam
 
@@ -66,7 +70,7 @@ Semua konten harus sesuai untuk anak 6–8 tahun. Aturan lengkap: `03-islamic-ed
 
 ## 5. Alur produksi dan gerbang persetujuan
 
-Riset dan verifikasi → outline → cerita dibacakan → naskah video → storyboard → tinjauan editorial → tinjauan ulama → persetujuan founder → produksi → QA → publikasi.
+Riset dan verifikasi → outline → cerita dibacakan → naskah video → storyboard → tinjauan editorial → persetujuan founder → produksi → QA → publikasi.
 
 Rincian: `05-production/production-workflow.md`. Status: `00-project-governance/standards/content-lifecycle.md`.
 
@@ -83,7 +87,7 @@ Rincian: `05-production/production-workflow.md`. Status: `00-project-governance/
 - Bedakan **fakta**, **asumsi**, **rekomendasi**, dan **keputusan terbuka**. Pakai label [KEPUTUSAN-F], [KEPUTUSAN-P], [ASUMSI], [REKOMENDASI], [TERBUKA].
 - Jangan mengklaim sesuatu sudah dibuat, ditinjau, atau disetujui bila belum.
 - Jangan menulis klaim pemimpin pasar, satu-satunya, atau terbaik.
-- Jangan menulis "ditinjau ulama" sebelum proses OD-04 berjalan.
+- Jangan menulis "ditinjau ulama" kecuali tinjauan itu benar dilakukan untuk cerita tersebut.
 - Gaya bahasa: `02-brand-system/tone-of-voice.md`.
 
 ## 7. Keputusan terbuka

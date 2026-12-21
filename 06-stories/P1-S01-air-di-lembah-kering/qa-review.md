@@ -3,7 +3,7 @@ id: P1-S01-QA
 title: QA Review
 type: qa-review
 status: editorial-reviewed
-version: 0.2.0
+version: 0.3.4
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -21,7 +21,7 @@ evidence_status: verified-source
 # P1-S01 — Tinjauan Mutu
 
 **Tinjauan editorial:** 19 Desember 2026, tinjauan mutu Fase 5 oleh AI dengan membaca sumber daring.
-**Tinjauan ulama:** belum dilakukan (menunggu OD-04).
+**Tinjauan ulama:** belum dilakukan (opsional, DEC-027).
 **Persetujuan founder untuk terbit:** belum.
 
 ## 1. Checklist (laporan Fase 5 bagian 4)
@@ -63,12 +63,19 @@ Keterangan: ✅ lulus · 🔧 lulus setelah diperbaiki di Fase 5
 
 - **Reels 5:** VO adegan 9 mengikuti riwayat ("Seorang malaikat menggali tanah…", ucapan malaikat utuh dengan "ahli-Nya"). Teks layar menjadi "Seorang malaikat menggali, dan air pun memancar".
 
-## 4. Catatan terbuka (laporan Fase 5 bagian 6)
+### Revisi setelah Fase 5 (20 Desember 2026)
 
-Tidak ada catatan terbuka khusus untuk cerita ini.
+`short-video.md` naik ke versi 0.3.0 atas permintaan founder, setelah ditinjau oleh AI. Rinciannya ada di bagian "Perubahan di versi 0.3.0" pada berkas itu. Hasil checklist di bagian 1 berlaku untuk versi 0.2.0 dan **belum berlaku untuk naskah video versi 0.3.0**. `read-aloud.md` tidak berubah.
+
+## 4. Catatan terbuka
+
+Laporan Fase 5 bagian 6 tidak memuat catatan khusus untuk cerita ini. Dari revisi 0.3.0 dan 0.4.0:
+
+- Cara menampilkan nama nabi di lingkaran, dan ejaan Arabnya, perlu ditanyakan ke peninjau agama.
+- Penempatan sabda tentang sa'i setelah air memancar perlu dikonfirmasi.
 
 ## 5. Langkah sebelum terbit
 
-- [ ] Tinjauan ulama sesuai proses OD-04.
+- [ ] Tinjauan editorial ulang untuk `short-video.md` versi 0.7.0, termasuk mendengarkan ucapan istilah Arab di rekaman suara.
 - [ ] Founder menyetujui naskah (status menjadi `approved`, versi 1.0.0).
 - [ ] Cek sebelum unggah (`05-production/publishing-checklist.md`).

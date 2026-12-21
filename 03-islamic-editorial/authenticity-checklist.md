@@ -3,9 +3,9 @@ id: EDT-002
 title: Authenticity Checklist
 type: editorial
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - editorial
@@ -68,7 +68,7 @@ Keterangan isian: ✅ lulus · 🔧 lulus setelah diperbaiki · ❌ belum lulus 
 
 | # | Kriteria | Hasil | Catatan |
 |---|---|---|---|
-| 1 | Visual tanpa sosok nabi, sahabat, malaikat, dan tokoh riwayat | | |
+| 1 | Visual tanpa sosok nabi, istri nabi, dan malaikat. Sahabat hanya dari belakang (DEC-024) | | |
 | 2 | Kutipan di video sama dengan cerita dibacakan versi final | | |
 | 3 | Sumber tercantum di cerita, kartu penutup, dan caption | | |
 
@@ -76,4 +76,4 @@ Keterangan isian: ✅ lulus · 🔧 lulus setelah diperbaiki · ❌ belum lulus 
 
 - **Lulus semua gerbang:** status cerita boleh naik ke `editorial-reviewed`.
 - **Ada ❌:** status tetap `draft`. Catat temuan dan perbaikannya di `qa-review.md`.
-- Status `scholar-reviewed` dan `approved` butuh langkah di luar checklist ini (OD-04 dan persetujuan founder).
+- Status `approved` butuh persetujuan founder. Status `scholar-reviewed` opsional (DEC-027).

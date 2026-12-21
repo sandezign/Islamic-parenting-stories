@@ -3,7 +3,7 @@ id: P4-S02-SV
 title: Short Video Script & Storyboard
 type: short-video
 status: editorial-reviewed
-version: 0.2.0
+version: 0.2.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -61,7 +61,7 @@ evidence_status: verified-source
 > 📚 Sumber: HR. Bukhari no. 2363; HR. Muslim no. 2244 (muttafaq 'alaih). Kutipan adalah terjemahan makna.
 > Catatan untuk orang tua: dalam fikih Syafi'i, air liur anjing termasuk najis berat. Menolong anjing tetap berpahala, dan cara bersuci bisa dijelaskan terpisah.
 >
-> #KisahBenarHatiBersinar #CeritaIslamiAnak #ParentingIslami
+> #SatuKisahSatuKebaikan #CeritaIslamiAnak #ParentingIslami
 
 ## Cek kesesuaian dengan riwayat
 

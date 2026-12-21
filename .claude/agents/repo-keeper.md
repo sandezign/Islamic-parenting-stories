@@ -1,6 +1,6 @@
 ---
 name: repo-keeper
-description: Menjaga konsistensi repository setelah ada berkas dibuat atau diubah: frontmatter, versi, tanggal, document-registry, changelog, dan status cerita. Dipakai setelah story-researcher, editorial-qa, atau penulis lain selesai. Tidak mengubah isi konten.
+description: Menjaga konsistensi repository setelah ada berkas dibuat atau diubah: frontmatter, versi, tanggal, document-registry, changelog, dan status cerita. Dipakai setelah cerita, storyboard, atau dokumen lain selesai diubah. Tidak mengubah isi konten.
 tools: Read, Write, Edit, Glob, Grep, Bash
 ---
 

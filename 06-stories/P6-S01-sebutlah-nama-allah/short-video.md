@@ -3,7 +3,7 @@ id: P6-S01-SV
 title: Short Video Script & Storyboard
 type: short-video
 status: editorial-reviewed
-version: 0.2.0
+version: 0.2.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -60,7 +60,7 @@ evidence_status: verified-source
 >
 > 📚 Sumber: HR. Bukhari no. 5376, 5377; HR. Muslim no. 2022 (muttafaq 'alaih).
 >
-> #KisahBenarHatiBersinar #CeritaIslamiAnak #AdabMakan
+> #SatuKisahSatuKebaikan #CeritaIslamiAnak #AdabMakan
 
 ## Cek kesesuaian dengan riwayat
 

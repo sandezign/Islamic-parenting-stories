@@ -3,9 +3,9 @@ id: GOV-013
 title: README
 type: governance
 status: draft
-version: 0.1.1
+version: 0.1.3
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - governance
@@ -19,7 +19,7 @@ evidence_status: strategy-decision
 
 # Islamic Parenting Storytelling
 
-*Islamic Parenting Storytelling* adalah judul kerja, bukan nama brand. Proyek ini membuat cerita Islami yang autentik dan sesuai usia untuk dibacakan orang tua muslim kepada anak 6–8 tahun, lengkap dengan pertanyaan, aktivitas, dan video pendek. Seri ceritanya bernama *Kisah Benar, Hati Bersinar*.
+*Islamic Parenting Storytelling* adalah judul kerja, bukan nama brand. Proyek ini membuat cerita Islami yang autentik dan sesuai usia untuk dibacakan orang tua muslim kepada anak 6–8 tahun, lengkap dengan pertanyaan, aktivitas, dan video pendek. Seri ceritanya bernama *Satu Kisah, Satu Kebaikan*.
 
 ## Status sekarang (20 Desember 2026)
 
@@ -41,6 +41,7 @@ evidence_status: strategy-decision
 | `06-stories/` | Satu folder per cerita: kartu, riset, outline, cerita dibacakan, video, tinjauan |
 | `07-templates/` | Template untuk dokumen dan cerita baru |
 | `08-research/` | Riset audiens, pesaing, dan indeks sumber |
+| `09-video/` | Naskah, storyboard, skrip, dan aset video per cerita |
 | `99-archive/` | Salinan utuh dokumen Fase 1–5 dan usulan Step 2. Tidak diubah. |
 
 ## Mulai dari mana
@@ -49,3 +50,4 @@ evidence_status: strategy-decision
 2. `00-project-governance/document-registry.md` untuk daftar semua dokumen.
 3. `00-project-governance/open-decisions.md` untuk hal yang belum diputuskan.
 4. Asisten AI: baca `AGENTS.md`.
+5. Memakai Claude Code: buka sesi dari folder repository ini, lalu ketik `/posisi`. Daftar perintah ada di `CLAUDE.md`.

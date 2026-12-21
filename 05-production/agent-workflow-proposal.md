@@ -1,9 +1,9 @@
 ---
-id: PRD-005
+id: PRD-006
 title: Agent Workflow Proposal
 type: production
 status: draft
-version: 0.3.0
+version: 0.4.0
 created: 2026-12-21
 updated: 2026-12-21
 owner: founder
@@ -25,9 +25,11 @@ derived_from:
 evidence_status: recommendation
 ---
 
-# PRD-005 — Agent Workflow Proposal
+# PRD-006 — Agent Workflow Proposal
 
 > **Status: usulan.** [REKOMENDASI] Belum disetujui founder. Dokumen ini tidak mengubah `PRD-001`, `GOV-009`, atau `AGENTS.md`. Bila disetujui, perubahan pada dokumen itu diajukan terpisah.
+
+> **Catatan gabungan, 21 Desember 2026.** Hanya `repo-keeper` yang dipakai. `story-researcher` dan `editorial-qa` diganti `peneliti-sumber` dan `pemeriksa-kisah` yang sudah ada. Tinjauan ulama sekarang opsional (DEC-027), jadi bagian yang menunggu OD-04 tidak berlaku. Perintah yang dipakai ada di `production-workflow.md`. Isi di bawah dibiarkan sebagai catatan usulan dan hasil uji.
 
 ## 1. Tujuan dokumen
 

@@ -3,7 +3,7 @@ id: CST-002
 title: Story Catalog
 type: content-strategy
 status: draft
-version: 0.2.0
+version: 0.2.1
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -15,7 +15,7 @@ related:
   - CST-004
   - CST-005
   - EDT-001
-  - RSC-002
+  - RSC-004
 derived_from:
   - 99-archive/phase-docs/fase-1/fase-1-strategi-dan-katalog.md (Bagian C, D, F)
   - 99-archive/phase-docs/fase-5/fase-5-laporan-tinjauan-mutu.md (bagian 6 no. 3)
@@ -34,6 +34,8 @@ evidence_status: verified-source
 3. Alasan prioritas P6-S01 di Bagian 3 diberi keterangan penilaian penyusun, dengan alasan yang sama.
 
 4. **Versi 0.2.0:** ditambahkan 29 kandidat kisah Qur'ani (Kategori A) setelah tabel 30 cerita. Tidak mengubah isi 30 cerita.
+
+Katalog tambahan 30 topik kurikulum tauhid dan rukun iman (usia 6–10) ada di `tauhid-curriculum-catalog.md` (CST-005). Tujuh topik di sana tumpang tindih dengan katalog ini (OD-20).
 
 Status produksi setiap cerita ada di `editorial-calendar.md` dan di `06-stories/`.
 
@@ -110,16 +112,16 @@ Semua rujukan di bawah sudah dicocokkan dengan indeks hadis daring (mis. sunnah.
 
 **Rekap status:** 30 konsep layak. Komposisinya 8 VQ, 2 gabungan VQ/VS, 19 VS, dan 1 VO. **Tidak ada yang berstatus Pending atau Excluded** di dalam daftar 30 ini. Kisah populer yang dikeluarkan dicantumkan di Bagian F.
 
-**Celah:** belum ada cerita Kategori C (fiksi sehari-hari). Nama dan label seri untuk Kategori C masih OD-10. Nama seri *Kisah Benar, Hati Bersinar* tidak dipakai untuk fiksi (rekomendasi FND-003 bagian 10).
+**Celah:** belum ada cerita Kategori C (fiksi sehari-hari). Nama dan label seri untuk Kategori C masih OD-10. Nama seri *Satu Kisah, Satu Kebaikan* tidak dipakai untuk fiksi (rekomendasi FND-003 bagian 10).
 
-### Tambahan: kandidat kisah Qur'ani dari pemetaan RSC-002
+### Tambahan: kandidat kisah Qur'ani dari pemetaan RSC-004
 
-Bagian ini ditambahkan pada versi 0.2.0 atas permintaan founder. Isinya **29 kandidat** dari `08-research/quran-stories-mapping.md` (RSC-002), semuanya Kategori A, status `idea`. Aturan pada bagian ini:
+Bagian ini ditambahkan pada versi 0.2.0 atas permintaan founder. Isinya **29 kandidat** dari `08-research/quran-stories-mapping.md` (RSC-004), semuanya Kategori A, status `idea`. Aturan pada bagian ini:
 
 - Tidak mengubah 30 cerita di atas, lima cerita prioritas, atau skor F1. Kandidat belum diberi skor.
 - Rujukan sudah dicocokkan dengan terjemahan Indonesia daring (api.alquran.cloud), tetapi teks Kemenag belum dibaca per ayat. Label **VQ\*** berarti rujukan dicek, pembacaan penuh belum. Label menjadi VQ setelah `research.md` cerita memuat bacaan Kemenag.
-- Kolom Catatan berisi ID RSC-002 dan peringatan sensitivitas. Pemetaan pilar, usia, dan sensitivitas adalah penilaian editorial.
-- Kisah **BPK** (butuh penanganan khusus) dan **Tunda** (kaum Luth, penyembelihan, Habil–Qabil, banjir Nuh, dan lainnya) **tidak diberi ID** di sini. Bagian yang boleh dipakai dan saran penanganannya ada di RSC-002 bagian 4.
+- Kolom Catatan berisi ID RSC-004 dan peringatan sensitivitas. Pemetaan pilar, usia, dan sensitivitas adalah penilaian editorial.
+- Kisah **BPK** (butuh penanganan khusus) dan **Tunda** (kaum Luth, penyembelihan, Habil–Qabil, banjir Nuh, dan lainnya) **tidak diberi ID** di sini. Bagian yang boleh dipakai dan saran penanganannya ada di RSC-004 bagian 4.
 - Nomor ID melanjutkan urutan tiap pilar (P1-S06 dan seterusnya) dan tidak boleh dipakai ulang.
 
 **P1 — Iman & Cinta kepada Allah**

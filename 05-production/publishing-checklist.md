@@ -3,9 +3,9 @@ id: PRD-004
 title: Publishing Checklist
 type: production
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - production
@@ -29,12 +29,11 @@ Dipakai sebelum setiap konten diunggah. Satu cerita hanya boleh terbit bila stat
 ## 1. Status
 
 - [ ] Status cerita di `story-card.md` adalah `approved`.
-- [ ] Tinjauan ulama sudah dilakukan sesuai proses yang diputuskan di OD-04.
 - [ ] Versi naskah yang diproduksi sama dengan versi yang disetujui.
 
 ## 2. Video (Fase 5)
 
-- [ ] Tidak ada sosok, tangan, atau siluet nabi, malaikat, sahabat, dan tokoh riwayat.
+- [ ] Tidak ada sosok, tangan, atau siluet nabi, istri nabi, dan malaikat. Sahabat hanya terlihat dari belakang, tanpa wajah (DEC-024).
 - [ ] Adegan masa kini jelas terpisah dari bagian kisah.
 - [ ] Audio latar tanpa alat musik, perkusi, atau efek yang meniru alat musik.
 - [ ] Subtitle VO lengkap dan berada di area aman.
@@ -44,7 +43,7 @@ Dipakai sebelum setiap konten diunggah. Satu cerita hanya boleh terbit bila stat
 
 ## 3. Caption dan unggahan
 
-- [ ] Caption tidak memuat klaim "ditinjau ulama" kecuali proses OD-04 sudah berjalan untuk cerita ini.
+- [ ] Caption tidak memuat klaim "ditinjau ulama" kecuali tinjauan itu benar dilakukan untuk cerita ini dan dicatat di `scholar_review`.
 - [ ] Caption tidak memakai kata "dongeng" untuk Kategori A dan B.
 - [ ] Cerita Kategori C diberi label fiksi yang jelas.
 - [ ] Tagar seri dipakai sesuai keputusan nama seri.

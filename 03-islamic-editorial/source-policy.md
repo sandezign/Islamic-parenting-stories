@@ -3,9 +3,9 @@ id: EDT-001
 title: Source Policy
 type: editorial
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - editorial
@@ -84,7 +84,7 @@ Dari handover bagian 5. Pemeriksaannya ada di `authenticity-checklist.md`.
 5. Jangan mengarang dialog sejarah.
 6. Jangan mengarang kejadian, emosi, latar, dan motif.
 7. Jangan membuat visual ilustratif terkesan sebagai rekonstruksi sejarah.
-8. Jangan menampilkan sosok nabi (dan sesuai DEC-012, juga malaikat, sahabat, dan tokoh riwayat).
+8. Jangan menampilkan sosok nabi, istri nabi, dan malaikat (DEC-012). Sahabat dan tokoh umum mengikuti tabel di `illustration-guidelines.md` (DEC-024).
 9. Jangan memakai detail mukjizat yang tidak bisa diverifikasi untuk menambah drama.
 
 ## 6. Cara membaca sumber
@@ -99,15 +99,15 @@ Daftar kisah populer yang dikeluarkan beserta alasannya ada di `04-content-strat
 
 ## 8. Peninjau
 
-Proses tinjauan ulama dan penanggung jawabnya belum diputuskan (OD-04). Sampai saat itu:
+Tinjauan ulama bersifat opsional dan tidak menahan produksi atau terbit (DEC-027). Founder bertanya langsung bila perlu.
 
 - tinjauan editorial dilakukan dengan `authenticity-checklist.md`,
-- status cerita paling tinggi `editorial-reviewed`,
-- materi publik tidak boleh menyebut konten "ditinjau ulama".
+- status `scholar-reviewed` hanya dipakai bila tinjauan benar dilakukan,
+- materi publik tidak boleh menyebut konten "ditinjau ulama" tanpa tinjauan itu.
 
 ## 9. Kriteria penerimaan
 
 - [ ] Urutan sumber, terjemahan, penomoran, dan rujukan fikih tercantum.
 - [ ] Ketiga kategori konten dan sumber yang diterima didefinisikan.
 - [ ] Kewajiban handover bagian 5 tercantum.
-- [ ] Peran peninjau dan batas klaim sebelum OD-04 tercantum.
+- [ ] Peran peninjau dan batas klaim tinjauan tercantum.

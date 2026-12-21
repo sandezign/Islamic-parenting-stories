@@ -3,7 +3,7 @@ id: P5-S04-SV
 title: Short Video Script & Storyboard
 type: short-video
 status: editorial-reviewed
-version: 0.2.0
+version: 0.2.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -59,7 +59,7 @@ evidence_status: verified-source
 >
 > 📚 Sumber: HR. Bukhari no. 61, 62, 72, 131; HR. Muslim no. 2811. Penjelasan manfaat kurma adalah penjelasan ulama, bukan bagian dari sabda Nabi ﷺ.
 >
-> #KisahBenarHatiBersinar #CeritaIslamiAnak #ParentingIslami
+> #SatuKisahSatuKebaikan #CeritaIslamiAnak #ParentingIslami
 
 ## Cek kesesuaian dengan riwayat
 

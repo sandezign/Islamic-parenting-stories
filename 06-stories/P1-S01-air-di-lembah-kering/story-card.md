@@ -3,7 +3,7 @@ id: P1-S01
 title: Air yang Memancar di Lembah Kering
 type: story
 status: editorial-reviewed
-version: 0.2.0
+version: 0.2.6
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -47,11 +47,11 @@ sensitivity: medium
 | **Subjudul untuk anak** | Aku Mengenal dan Mencintai Allah |
 | **Kategori konten** | B — Kisah hadis sahih |
 | **Status verifikasi** | VS |
-| **Seri** | *Kisah Benar, Hati Bersinar* |
+| **Seri** | *Satu Kisah, Satu Kebaikan* |
 | **Urutan prioritas** | 5 dari 5 (skor editorial Fase 1: 4,55) |
 | **Rencana minggu terbit** | Minggu 5 (peta jalan Fase 1) |
-| **Durasi** | Cerita dibacakan ±6–7 menit · video ±88 detik |
-| **Status lifecycle** | `editorial-reviewed`: lolos tinjauan mutu Fase 5. Belum ditinjau ulama (OD-04) dan belum disetujui untuk terbit. |
+| **Durasi** | Cerita dibacakan ±6–7 menit · video ±117 detik |
+| **Status lifecycle** | `editorial-reviewed`: lolos tinjauan mutu Fase 5. Belum ditinjau ulama (opsional, DEC-027) dan belum disetujui untuk terbit. Pengecualian: `short-video.md` versi 0.7.0 masih `draft` dan perlu tinjauan editorial ulang. |
 
 ## Sumber utama
 
@@ -70,8 +70,8 @@ Sedang. Bayi dan ibu ditinggal di lembah bisa memicu cemas ditinggal orang tua. 
 | `research.md` | Fakta riwayat, batas adaptasi, koreksi Fase 5 | Fase 2 + laporan Fase 5 | 0.2.0 |
 | `outline.md` | Alur A–G dan catatan awal | Fase 2 | 0.1.0 |
 | `read-aloud.md` | Cerita dibacakan, pertanyaan, aktivitas, kalimat kunci, doa, sumber | Fase 5 final | 0.2.0 |
-| `short-video.md` | Ringkasan Format B, storyboard, narasi, caption | Fase 5 final | 0.2.0 |
-| `qa-review.md` | Checklist dan temuan tinjauan | Laporan Fase 5 | 0.2.0 |
+| `short-video.md` | Ringkasan Format B, storyboard, narasi, caption | Fase 5 final, direvisi 20 Desember 2026 | 0.7.0 |
+| `qa-review.md` | Checklist dan temuan tinjauan | Laporan Fase 5 + catatan revisi | 0.3.1 |
 
 ## Ringkasan checklist Fase 5
 

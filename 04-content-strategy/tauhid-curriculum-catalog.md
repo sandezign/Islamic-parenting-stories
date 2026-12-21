@@ -3,9 +3,9 @@ id: CST-005
 title: Katalog Kurikulum Tauhid dan Rukun Iman
 type: content-strategy
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - content
@@ -27,7 +27,7 @@ evidence_status: hypothesis
 
 # CST-005 — Katalog Kurikulum Tauhid dan Rukun Iman
 
-> **Status: draf.** Katalog 30 topik, terpisah dari `story-catalog.md` (CST-002) atas keputusan founder (DEC-022). Hanya daftar topik. Belum ada riset per kisah, outline, story card, atau naskah. Belum ditinjau ulama (OD-04) dan belum disetujui founder sebagai baseline.
+> **Status: draf.** Katalog 30 topik, terpisah dari `story-catalog.md` (CST-002) atas keputusan founder (DEC-025). Hanya daftar topik. Belum ada riset per kisah, outline, story card, atau naskah. Belum ditinjau ulama dan belum disetujui founder sebagai baseline.
 
 **Asal dan status bukti.** Isi berasal dari naskah kurikulum yang diserahkan founder. Rujukan ayat belum dibaca ulang di repository ini dengan terjemahan Kemenag (DEC-007), jadi `evidence_status` diisi `hypothesis`, bukan `verified-source`. Setiap topik harus lolos verifikasi ayat dan `research.md` sebelum naik dari `idea` (lihat `content-lifecycle.md`). Rujukan hadis di naskah asal (Bukhari no. 74/3400 untuk Musa–Khidr, no. 5997 untuk kasih sayang kepada anak) belum dicocokkan dengan penomoran DEC-014. Bukhari no. 5997 hanya pelengkap gaya pengasuhan, bukan sumber topik mana pun.
 
@@ -77,11 +77,11 @@ Naskah asal menyebut kelompok 1–6, 7–17, 18–27, dan 29–30. Batas F2/F3 d
 
 | Tanda | Arti |
 |---|---|
-| **U+K** | Perlu tinjauan ulama **dan** tinjauan child-safety sebelum outline ditulis. Ditandai sekarang, ditinjau ulang kemudian (keputusan founder, DEC-022). |
+| **U+K** | Perlu tinjauan child-safety sebelum outline ditulis; tinjauan ulama disarankan tetapi opsional (DEC-027). Ditandai sekarang, ditinjau ulang kemudian (keputusan founder, DEC-025). |
 | **K** | Perlu tinjauan child-safety (`child-safety-guidelines.md`). |
 | — | Hanya alur standar. |
 
-Semua topik tetap melewati tinjauan ulama sesuai OD-04. Tanda U+K berarti ada persoalan khusus yang harus dibahas.
+Tinjauan ulama opsional untuk semua topik (DEC-027). Tanda U+K berarti ada persoalan khusus yang harus dibahas.
 
 ## 2. Ringkasan pemetaan
 
@@ -138,7 +138,7 @@ Sebaran sangat condong ke P1 dan P5, karena kurikulum ini disusun berdasarkan ur
 
 ### 2.3 Tumpang tindih dengan katalog yang ada
 
-Tidak ada topik yang sama dengan salah satu dari lima cerita pilot (P5-S04, P4-S02, P6-S01, P2-S02, P1-S01). Tumpang tindih hanya dengan baris lain di CST-002 dan dengan cadangan judul F7. Semua **ditandai, tidak dihapus** (keputusan founder, DEC-022). Rekomendasi penanganan ada di OD-20.
+Tidak ada topik yang sama dengan salah satu dari lima cerita pilot (P5-S04, P4-S02, P6-S01, P2-S02, P1-S01). Tumpang tindih hanya dengan baris lain di CST-002 dan dengan cadangan judul F7. Semua **ditandai, tidak dihapus** (keputusan founder, DEC-025). Rekomendasi penanganan ada di OD-20.
 
 | Topik | Berhadapan dengan | Jenis | Catatan |
 |---|---|---|---|
@@ -263,5 +263,5 @@ Pada kisah Nuh, Tsamud, Qarun, dan Fir'aun, fokus pada keadilan Allah, pilihan m
 
 - Verifikasi tiap ayat dengan terjemahan Kemenag, dan `research.md` per kisah.
 - Outline, story card, cerita dibacakan, naskah video (diminta founder untuk nanti).
-- Tinjauan ulama (OD-04) dan tinjauan child-safety atas topik bertanda U+K dan K.
+- Tinjauan child-safety (tinjauan ulama opsional, DEC-027) atas topik bertanda U+K dan K.
 - Keputusan OD-19, OD-20, OD-21.
