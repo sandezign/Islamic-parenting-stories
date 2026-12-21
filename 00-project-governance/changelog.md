@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.2.0
+version: 0.3.0
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder

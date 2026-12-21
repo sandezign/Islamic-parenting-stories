@@ -3,7 +3,7 @@ id: CST-001
 title: Content Pillars
 type: content-strategy
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -12,6 +12,7 @@ tags:
   - pillars
 related:
   - CST-002
+  - CST-005
   - FND-001
 derived_from:
   - 99-archive/phase-docs/fase-1/fase-1-strategi-dan-katalog.md (Bagian B)
@@ -58,7 +59,7 @@ ID pilar P1–P6 dan nama dari Fase 1 tetap dipakai (DEC-017). **[REKOMENDASI]**
 
 ## 3. Pilar dan kategori konten
 
-Setiap pilar boleh memuat Kategori A, B, dan C (DEC-003). Katalog sekarang belum memuat Kategori C. Lihat `story-catalog.md`.
+Setiap pilar boleh memuat Kategori A, B, dan C (DEC-003). Katalog sekarang belum memuat Kategori C. Lihat `story-catalog.md`. Topik kurikulum tauhid di `tauhid-curriculum-catalog.md` (CST-005) juga dipetakan ke P1–P6. Sebarannya condong ke P1 dan P5.
 
 ## 4. Kriteria penerimaan
 

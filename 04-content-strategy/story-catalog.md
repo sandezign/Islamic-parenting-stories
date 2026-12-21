@@ -13,6 +13,7 @@ tags:
 related:
   - CST-001
   - CST-004
+  - CST-005
   - EDT-001
   - RSC-002
 derived_from:

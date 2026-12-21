@@ -3,7 +3,7 @@ id: GOV-013
 title: README
 type: governance
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -25,7 +25,7 @@ evidence_status: strategy-decision
 
 - **Step 1:** enam dokumen fondasi dan brand berstatus draf rekonstruksi, menunggu persetujuan founder (OD-17).
 - **Step 2:** struktur repository sudah dibuat (DEC-020).
-- **Cerita:** 30 cerita di katalog. Lima cerita pilot sudah lolos tinjauan mutu editorial Fase 5 (`editorial-reviewed`). Belum ada tinjauan ulama dan belum disetujui untuk terbit.
+- **Cerita:** 30 cerita di katalog utama (`story-catalog.md`) dan 30 topik tambahan di katalog kurikulum tauhid (`tauhid-curriculum-catalog.md`, usia 6–10, hanya daftar). Lima cerita pilot sudah lolos tinjauan mutu editorial Fase 5 (`editorial-reviewed`). Belum ada tinjauan ulama dan belum disetujui untuk terbit.
 - **Lokasi repository:** GitHub privat `sandezign/islamic-parenting-stories` (DEC-021), dengan salinan kerja di folder channel islamic-stories.
 
 ## Peta folder
