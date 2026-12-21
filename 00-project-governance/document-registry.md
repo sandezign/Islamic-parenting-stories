@@ -3,7 +3,7 @@ id: GOV-004
 title: Document Registry
 type: governance
 status: active
-version: 0.2.2
+version: 0.2.3
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -26,7 +26,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`, `CLAUDE.md`, `.claude
 | GOV-001 | Project Roadmap | `00-project-governance/roadmap.md` | draft | 0.2.0 |
 | GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.8.0 |
 | GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.14.0 |
-| GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.2.2 |
+| GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.2.3 |
 | GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.4.0 |
 | GOV-006 | Metadata Schema | `00-project-governance/standards/metadata-schema.md` | draft | 0.2.0 |
 | GOV-007 | Naming Conventions | `00-project-governance/standards/naming-conventions.md` | draft | 0.1.2 |
@@ -50,7 +50,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`, `CLAUDE.md`, `.claude
 | EDT-003 | Narrative Boundaries | `03-islamic-editorial/narrative-boundaries.md` | draft | 0.1.1 |
 | EDT-004 | Child Safety Guidelines | `03-islamic-editorial/child-safety-guidelines.md` | draft | 0.1.0 |
 | CST-001 | Content Pillars | `04-content-strategy/content-pillars.md` | draft | 0.1.1 |
-| CST-002 | Story Catalog | `04-content-strategy/story-catalog.md` | draft | 0.1.2 |
+| CST-002 | Story Catalog | `04-content-strategy/story-catalog.md` | draft | 0.2.1 |
 | CST-003 | Storytelling Framework | `04-content-strategy/storytelling-framework.md` | draft | 0.1.0 |
 | CST-004 | Editorial Calendar | `04-content-strategy/editorial-calendar.md` | draft | 0.1.0 |
 | CST-005 | Katalog Kurikulum Tauhid dan Rukun Iman | `04-content-strategy/tauhid-curriculum-catalog.md` | draft | 0.2.0 |
@@ -102,6 +102,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`, `CLAUDE.md`, `.claude
 | RSC-001 | Source Index | `08-research/sources/source-index.md` | draft | 0.1.0 |
 | RSC-002 | Audience Research | `08-research/audience/README.md` | placeholder | 0.1.0 |
 | RSC-003 | Competitor Research | `08-research/competitors/README.md` | placeholder | 0.1.0 |
+| RSC-004 | Pemetaan Kisah Al-Qur'an ke Content Pillar | `08-research/quran-stories-mapping.md` | draft | 0.1.2 |
 
 ## Arsip
 

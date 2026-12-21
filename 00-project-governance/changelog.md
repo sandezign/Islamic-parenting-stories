@@ -21,6 +21,12 @@ evidence_status: strategy-decision
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
 
+## 2026-12-21 (gabung main ke setup-agent)
+
+### Diubah
+- `08-research/quran-stories-mapping.md`: RSC-002 → RSC-004, karena RSC-002 sudah dipakai `08-research/audience/README.md`.
+- `04-content-strategy/story-catalog.md` (CST-002) 0.2.0 → 0.2.1: gabungan katalog kandidat dari `main` dengan nama seri baru.
+
 ## 2026-12-21 (tinjauan ulama opsional)
 
 ### Keputusan
@@ -129,6 +135,14 @@ Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog
 - `06-stories/P1-S01-air-di-lembah-kering/short-video.md` 0.2.0 → 0.3.0: 12 adegan, ±94 detik. Hajar diperkenalkan, istilah dijelaskan, adegan sa'i dipindah ke setelah air memancar, penanda masa kini dan pesan rasa aman ditambahkan. Status kembali ke `draft` sampai ditinjau ulang.
 - `qa-review.md` (0.3.0) dan `story-card.md` (0.2.1) di folder yang sama: catatan revisi, durasi, dan versi.
 - `05-production/short-video-guidelines.md` 0.1.0 → 0.1.1: durasi dan jumlah kata video Zamzam.
+
+## 2026-12-20 (riset kisah Al-Qur'an)
+
+### Ditambahkan
+- `08-research/quran-stories-mapping.md` (RSC-004) 0.1.0 — daftar pemetaan 50 baris kisah Al-Qur'an ke pilar P1–P6, dengan usia, sensitivitas, cek tumpang tindih dengan CST-002, dan daftar kisah BPK/tunda. Hanya daftar, bukan outline atau naskah.
+
+### Diubah
+- `04-content-strategy/story-catalog.md` (CST-002) 0.1.0 → 0.2.0 — ditambahkan 29 kandidat kisah Qur'ani (P1-S06 dst.), Kategori A, status `idea`, atas permintaan founder. 30 cerita awal, lima prioritas, dan skor tidak diubah. Kisah BPK/Tunda belum diberi ID.
 
 ## 2026-12-20 (katalog kurikulum tauhid)
 
