@@ -3,7 +3,7 @@ id: GOV-005
 title: Open Decisions
 type: governance
 status: active
-version: 0.4.0
+version: 0.5.0
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -48,4 +48,5 @@ Keputusan yang belum diambil. Jangan memutuskan diam-diam. Rekomendasi boleh dia
 | OD-21 | Batas cakupan KT-29 (Musa dan Khidr, QS 18:60–82) yang bentrok dengan batas P5-S05 (hanya 18:60–70 untuk 6–8). Serta cara menangani topik U+K lain (KT-04, 13, 24, 27, 28) | KT-29 hanya untuk 8–10 dengan catatan orang tua, dan tidak memuat adegan pembunuhan secara rinci. Semua topik U+K ditinjau ulama dan child-safety sebelum outline. | CST-005, CST-002 F3 | open |
 | OD-22 | Bolehkah AI menetapkan status `editorial-reviewed`? `content-lifecycle.md` menyebut "peninjau editorial" tanpa menyatakan manusia atau AI, sedangkan lima cerita pilot ditinjau AI (Fase 5). | `editorial-qa` merekomendasikan, manusia menetapkan, sampai founder memutuskan. | PRD-005, GOV-009 | open |
 | OD-23 | Berkas definisi agen di `.claude/agents/` memakai frontmatter Claude Code, bukan skema GOV-006. | Kecualikan `.claude/` dari aturan frontmatter GOV-006 dan daftarkan di registry sebagai satu entri. | PRD-005, GOV-006 | open |
-| OD-24 | Host sumber hadis yang diizinkan untuk agen di sesi cloud. Jaringan sesi hanya mengizinkan quran.kemenag.go.id dan api.alquran.cloud untuk sumber agama. | Izinkan host hadis yang dipakai di `source-index.md`, atau kerjakan riset hadis di sesi lokal. | PRD-005, EDT-001 | open |
+| OD-24 | Host sumber yang diizinkan untuk agen di sesi cloud. Hadis: situs di `source-index.md` ditolak. Qur'an: teks Kemenag tidak terbaca walau hostnya diizinkan (dimuat lewat JavaScript). | Izinkan host hadis dan API Kemenag, atau kerjakan riset di sesi lokal. | PRD-005, EDT-001 | open |
+| OD-25 | Bolehkah penjelasan umum tentang dunia (latar generik seperti "orang berjual beli di pasar") dipakai di 💬 bila riwayat tidak menyebutnya? | Tidak boleh kecuali ada sumber. `editorial-qa` memakai tafsir ketat sampai diputuskan. | EDT-003, PRD-005 | open |

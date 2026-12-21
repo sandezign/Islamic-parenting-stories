@@ -3,7 +3,7 @@ id: PRD-005
 title: Agent Workflow Proposal
 type: production
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-21
 updated: 2026-12-21
 owner: founder
@@ -75,11 +75,36 @@ Belum dibuat. [REKOMENDASI]
 - Hook: blokir penulisan ke `99-archive/` dan blokir perubahan `lifecycle` ke `scholar-reviewed`, `approved`, atau `published` oleh agen.
 - Satu cerita satu branch dan satu PR. Gerbang manusia berupa review PR.
 
-### 2.5 Urutan uji
+### 2.5 Urutan uji (rencana)
 
 1. Jalankan `story-researcher` pada satu cerita baru dan `editorial-qa` pada satu cerita pilot. Bandingkan hasil dengan tinjauan Fase 5 di `99-archive/phase-docs/fase-5/`.
 2. Perbaiki definisi agen dari temuan uji.
 3. Setelah OD-04 diputuskan, tambahkan tahap 7–8. Setelah OD-06 dan OD-07, rancang agen produksi.
+
+### 2.6 Hasil uji pertama (2026-12-21)
+
+Uji memakai agen umum yang diperintahkan mengikuti berkas definisi, dengan keluaran ke luar repo. Berkas keluaran uji tidak disimpan di repository.
+
+**`story-researcher` pada P1-S04 (QS. Luqman 31:12–19), Kategori A:**
+- Hasil: semua rujukan **PV**, `sources-verified` tidak dicapai. Perilaku ini benar menurut definisi.
+- Sebab: `quran.kemenag.go.id` bisa dibuka tetapi hanya memuat cangkang aplikasi (teks dimuat lewat JavaScript). `web-api.qurankemenag.net` ditolak jaringan (403). `api.alquran.cloud` terbaca, tetapi metadata terjemahannya tidak menyebut Kemenag, jadi tidak dipakai sebagai kutipan.
+- Artinya: host yang diizinkan belum cukup untuk memverifikasi terjemahan Kemenag. Ini menambah cakupan OD-24.
+- Selisih dengan katalog: katalog menulis `VQ` untuk P1-S04, riset menghasilkan `PV`.
+- Agen menandai ayat 14–15 (firman Allah di tengah nasihat), status Luqman, dan ayat 19 untuk tinjauan child-safety. Semuanya PV, bukan klaim.
+
+**`editorial-qa` pada P2-S02 (pilot, Kategori B), dinilai tanpa membaca `qa-review.md` lama:**
+- Hasil: belum lulus. Teks Muslim 102 tidak bisa dibaca ulang (host hadis ditolak), jadi butir sumber 1–3 tidak diberi lulus.
+- Temuan yang tidak tercatat di tinjauan Fase 5, tetapi bisa diperiksa langsung di `read-aloud.md` dan `short-video.md`: penanda 📜 untuk kata "dulu", "suatu hari", dan "jalan keluar"; latar pasar, kurma, dan kain di 💬 padahal sumber tidak menyebut tempat; motif Nabi ("ingin umatnya selalu jujur") dinyatakan sebagai fakta; visual kios, suara pasar, dan "kilas balik hujan" di video.
+- Status P2-S02 saat ini `editorial-reviewed`. Temuan ini belum diverifikasi terhadap teks hadis, jadi saya tidak mengubah status. Keputusan ada pada manusia (lihat `AGENTS.md` bagian 4).
+
+**Perbaikan definisi agen dari uji:**
+- Simbol ❓ untuk butir yang tidak terverifikasi ulang, dan 🔧 tidak dipakai agen.
+- Rekomendasi `needs-revision` bila ada ❌ pada cerita yang sudah ditinjau (menyelesaikan benturan antara definisi agen dan `AGENTS.md` bagian 4).
+- `story-researcher` membuat `story-card.md` dari TPL-003 bila belum ada, dan mengisi `evidence_status` jujur (`hypothesis` selama semua PV).
+- Batas tiga host per sumber. Terjemahan tanpa metadata Kemenag tidak dipakai sebagai kutipan.
+- Agen tidak bisa memanggil `repo-keeper`. Kalimatnya diubah menjadi catatan di laporan.
+
+**Belum teruji:** `repo-keeper`, serta jalur sukses `story-researcher` (sumber terbaca penuh dan status `sources-verified`).
 
 ## 3. Asumsi
 
@@ -93,11 +118,12 @@ Belum dibuat. [REKOMENDASI]
 |---|---|
 | OD-22 | Bolehkah AI menetapkan status `editorial-reviewed`? `content-lifecycle.md` menyebut "peninjau editorial" tanpa menyatakan manusia atau AI, sedangkan lima cerita pilot ditinjau AI (Fase 5). Rekomendasi: `editorial-qa` merekomendasikan, manusia menetapkan, sampai founder memutuskan. |
 | OD-23 | Berkas definisi agen di `.claude/agents/` memakai frontmatter Claude Code (`name`, `description`, `tools`), bukan skema `metadata-schema.md`. Rekomendasi: kecualikan folder `.claude/` dari aturan frontmatter GOV-006 dan daftarkan di registry sebagai satu entri. |
-| OD-24 | Host sumber hadis yang diizinkan untuk agen di sesi cloud. Rekomendasi: minta founder mengizinkan host hadis yang sudah dipakai di `source-index.md`, atau terima bahwa riset hadis dikerjakan di sesi lokal. |
+| OD-24 | Host sumber yang diizinkan untuk agen di sesi cloud. Hadis: situs yang dipakai di `source-index.md` ditolak. Qur'an: teks Kemenag tidak terbaca walau hostnya diizinkan. Rekomendasi: izinkan host hadis dan API Kemenag, atau kerjakan riset di sesi lokal. |
+| OD-25 | Bolehkah penjelasan umum tentang dunia (latar generik seperti "orang berjual beli di pasar") dipakai di 💬 bila riwayat tidak menyebutnya? `narrative-boundaries.md` melarang mengarang latar. Rekomendasi: tidak boleh kecuali ada sumber. `editorial-qa` memakai tafsir ketat sampai diputuskan. |
 
 ## 5. Kriteria penerimaan
 
 - [ ] Founder membaca dan menyetujui atau mengubah prinsip dan pembagian tahap.
-- [ ] OD-22, OD-23, OD-24 diputuskan.
-- [ ] Tiga agen diuji pada minimal satu cerita dan hasilnya dicatat.
+- [ ] OD-22 sampai OD-25 diputuskan.
+- [x] Dua dari tiga agen diuji sekali (bagian 2.6). `repo-keeper` dan jalur sukses riset belum.
 - [ ] `PRD-001` diperbarui bila alur berubah (usulan terpisah).
