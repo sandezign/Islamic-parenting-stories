@@ -3,9 +3,9 @@ id: FND-001
 title: Vision, Mission & Goals
 type: foundation
 status: draft-reconstructed
-version: 0.1.1
+version: 0.2.0
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-21
 owner: founder
 tags:
   - foundation
@@ -98,7 +98,7 @@ Hasil per pilar (contoh: anak bisa menyebut "Allah bersama kita" saat cemas) dir
 
 | Periode | Prioritas | Label |
 |---|---|---|
-| Bulan 1–2 | Menyetujui baseline Step 1 dan arsitektur repository. Memutuskan proses tinjauan ulama (OD-04). Memproduksi lima cerita prioritas yang sudah lolos tinjauan mutu Fase 5. | [REKOMENDASI] |
+| Bulan 1–2 | Menyetujui baseline Step 1 dan arsitektur repository. Memproduksi lima cerita prioritas yang sudah lolos tinjauan mutu Fase 5. | [REKOMENDASI] |
 | Bulan 1–3 | Menerbitkan Tahap 1 peta jalan Fase 1 (cerita minggu 1–10). Memutuskan format distribusi cerita dibacakan (OD-06). | [REKOMENDASI] |
 | Bulan 2–4 | Validasi persona dengan riset kecil ke orang tua (OD-05). Menetapkan target KPI angka setelah ada data awal (OD-03). | [REKOMENDASI] |
 | Bulan 4–7 | Tahap 2 peta jalan (minggu 11–20). Uji coba cerita Kategori C (fiksi sehari-hari) bila disetujui. | [REKOMENDASI] |
@@ -136,7 +136,7 @@ North Star Metric dan indikator keberhasilan dipindah ke `success-metrics.md` (F
 | OD-01 | Nama brand publik | Rekomendasi ada di FND-003 bagian 10. |
 | OD-02 | Logo dan identitas visual | Belum dibahas. |
 | OD-03 | Target KPI angka | Disarankan setelah 8–12 minggu data awal. |
-| OD-04 | Proses tinjauan ulama dan penanggung jawabnya | Tinjauan Fase 5 dikerjakan oleh AI dengan membaca sumber daring, belum oleh ulama. |
+| OD-04 (ditutup, DEC-027) | Tinjauan ulama opsional | Tinjauan Fase 5 dikerjakan oleh AI dengan membaca sumber daring, belum oleh ulama. |
 | OD-05 | Validasi audiens dan riset persona | Persona di FND-002 masih hipotesis. |
 | OD-06 | Format distribusi cerita dibacakan | Website, PDF unduhan, pustaka audio, atau lainnya. |
 | OD-07 | Ritme terbit rinci | Fase 1 mengusulkan Senin video cerita dan Kamis video pertanyaan atau aktivitas. |

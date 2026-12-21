@@ -50,7 +50,7 @@ sensitivity: low
 | **Urutan prioritas** | 1 dari 5 (skor editorial Fase 1: 5,00) |
 | **Rencana minggu terbit** | Minggu 1 (peta jalan Fase 1) |
 | **Durasi** | Cerita dibacakan ±5 menit · video ±60 detik |
-| **Status lifecycle** | `editorial-reviewed`: lolos tinjauan mutu Fase 5. Belum ditinjau ulama (OD-04) dan belum disetujui untuk terbit. |
+| **Status lifecycle** | `editorial-reviewed`: lolos tinjauan mutu Fase 5. Belum ditinjau ulama (opsional, DEC-027) dan belum disetujui untuk terbit. |
 
 ## Sumber utama
 

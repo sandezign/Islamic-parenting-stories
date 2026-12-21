@@ -3,9 +3,9 @@ id: FND-003
 title: Brand Positioning & Differentiation
 type: foundation
 status: draft-reconstructed
-version: 0.2.0
+version: 0.3.0
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-21
 owner: founder
 tags:
   - foundation
@@ -89,7 +89,7 @@ Pembeda tambahan yang diusulkan. **[REKOMENDASI]**
 | 7 | Penanda fakta riwayat (📜) dan narasi penjelas (💬) | Dipakai di semua naskah Fase 3–5. Fase 5 memeriksa ketepatannya kalimat per kalimat. |
 | 8 | Kebijakan visual dan audio yang hati-hati | Tidak ada sosok nabi, malaikat, atau sahabat. Audio tanpa alat musik. |
 
-**Catatan kejujuran:** alasan nomor 1, 6, dan 7 saat ini diperiksa oleh tinjauan editorial berbasis AI di Fase 5, bukan oleh ulama. Sampai OD-04 diputuskan, jangan menyebut konten "ditinjau ulama" di materi publik.
+**Catatan kejujuran:** alasan nomor 1, 6, dan 7 saat ini diperiksa oleh tinjauan editorial berbasis AI di Fase 5, bukan oleh ulama. Tanpa tinjauan ulama yang benar dilakukan (opsional, DEC-027), jangan menyebut konten "ditinjau ulama" di materi publik.
 
 ## 7. Hipotesis posisi terhadap alternatif
 
@@ -152,7 +152,7 @@ Handover juga membolehkan **Kategori C, yaitu fiksi sehari-hari**. Kalau fiksi d
 |---|---|
 | OD-01 | Nama brand publik, dan apakah *Satu Kisah, Satu Kebaikan* menjadi nama brand atau tetap nama seri. |
 | OD-02 | Logo, tagline, dan identitas visual. |
-| OD-04 | Proses tinjauan ulama, yang menentukan klaim kepercayaan yang boleh dipakai. |
+| OD-04 (ditutup, DEC-027) | Tinjauan ulama opsional. Klaim kepercayaan hanya boleh dipakai bila tinjauan benar dilakukan. |
 | OD-10 (baru) | Nama dan label seri untuk cerita Kategori C. |
 | OD-11 (baru) | Audit pesaing sebelum klaim pembeda dipakai di materi publik. |
 

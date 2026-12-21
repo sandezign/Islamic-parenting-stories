@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.11.0
+version: 0.15.0
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -20,6 +20,97 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-21 (gabung usulan alur agen)
+
+### Diubah
+- Cabang usulan alur agen digabung. Nomor `agent-workflow-proposal.md`: PRD-005 → PRD-006, karena PRD-005 dipakai `09-video/README.md`. Entri di bawah yang berasal dari cabang itu memakai nomor baru.
+- `agent-workflow-proposal.md` 0.3.0 → 0.4.0: catatan agen mana yang dipakai.
+- `story-researcher.md` dan `editorial-qa.md` tidak dipakai, karena perannya sudah ada di `peneliti-sumber` dan `pemeriksa-kisah`. Aturan batas tiga situs dan baca ulang sumber dipindah ke dua agent itu.
+- `repo-keeper.md` dipakai. `AGENTS.md` 0.2.0 → 0.3.0.
+
+## 2026-12-21 (audit repo-keeper)
+
+### Diubah
+- `05-production/agent-workflow-proposal.md` (PRD-006) 0.2.1 → 0.3.0: bagian 4 merujuk ke GOV-005 dan tidak lagi menyalin teks OD-22 sampai OD-25; format daftar bagian 2.6 diperbaiki; hasil uji `repo-keeper` ditambahkan.
+- `.claude/agents/repo-keeper.md`: bagian "Kasus khusus" (berkas `.claude/`, aturan versi, penamaan entri changelog, dokumen usulan, duplikasi).
+- `document-registry.md` (GOV-004) 0.2.3 → 0.2.4, `changelog.md` (GOV-003) 0.5.1 → 0.5.2.
+- Entri "hasil uji agen" di atas: butir "Susulan" dipecah ke format lama → baru.
+
+### Status cerita
+- Tidak ada perubahan.
+
+## 2026-12-21 (hasil uji agen)
+
+### Diubah
+- `05-production/agent-workflow-proposal.md` (PRD-006) 0.2.0 → 0.2.1: butir tambahan di bagian 2.6. Catatan: menurut GOV-008 penambahan isi seharusnya MINOR; nomor 0.2.1 tidak ditulis ulang.
+- `.claude/agents/story-researcher.md`: fakta riwayat dikosongkan bila semua PV, entri `source-index.md` sebagai bagian baru.
+- `document-registry.md` (GOV-004) 0.2.2 → 0.2.3, `changelog.md` (GOV-003) 0.5.0 → 0.5.1.
+- `05-production/agent-workflow-proposal.md` (PRD-006) 0.1.0 → 0.2.0: bagian 2.6 hasil uji pertama `story-researcher` (P1-S04) dan `editorial-qa` (P2-S02). `repo-keeper` belum diuji.
+- `.claude/agents/story-researcher.md` dan `editorial-qa.md`: perbaikan dari uji (simbol ❓, rekomendasi `needs-revision`, pembuatan story-card, batas host, `evidence_status`).
+- `open-decisions.md` (GOV-005) 0.4.0 → 0.5.0: OD-24 diperluas, OD-25 ditambahkan. `document-registry.md` (GOV-004) 0.2.1 → 0.2.2, `changelog.md` (GOV-003) 0.4.0 → 0.5.0.
+
+### Status cerita
+- Tidak ada perubahan. P2-S02 tetap `editorial-reviewed`. Uji menemukan masalah yang perlu diputuskan manusia, belum diverifikasi terhadap teks hadis.
+
+## 2026-12-21 (usulan alur agen)
+
+### Ditambahkan
+- `05-production/agent-workflow-proposal.md` (PRD-006) 0.1.0: usulan alur kerja agen untuk produksi konten. Statusnya usulan, belum disetujui founder. `PRD-001` tidak diubah.
+- `.claude/agents/story-researcher.md`, `editorial-qa.md`, `repo-keeper.md`: definisi tiga agen pertama untuk tahap 0–1, tahap 6, dan administrasi repository. Belum pernah dijalankan atau diuji.
+- OD-22, OD-23, OD-24.
+
+### Diubah
+- `open-decisions.md` (GOV-005) 0.3.0 → 0.4.0, `document-registry.md` (GOV-004) 0.2.0 → 0.2.1, `changelog.md` (GOV-003) 0.3.0 → 0.4.0: baris dan entri baru.
+
+## 2026-12-21 (gabung main ke setup-agent)
+
+### Diubah
+- `08-research/quran-stories-mapping.md`: RSC-002 → RSC-004, karena RSC-002 sudah dipakai `08-research/audience/README.md`.
+- `04-content-strategy/story-catalog.md` (CST-002) 0.2.0 → 0.2.1: gabungan katalog kandidat dari `main` dengan nama seri baru.
+
+## 2026-12-21 (tinjauan ulama opsional)
+
+### Keputusan
+- DEC-027: tinjauan ulama opsional dan tidak menjadi syarat tahap mana pun.
+
+### Diubah
+- `00-project-governance/decision-log.md`
+- `00-project-governance/open-decisions.md`
+- `00-project-governance/standards/content-lifecycle.md`
+- `00-project-governance/roadmap.md`
+- `05-production/production-workflow.md`
+- `05-production/publishing-checklist.md`
+- `PROJECT_INSTRUCTIONS.md`
+- `03-islamic-editorial/source-policy.md`
+- `03-islamic-editorial/authenticity-checklist.md`
+- `04-content-strategy/tauhid-curriculum-catalog.md`
+- `01-foundation/brand-positioning.md`
+- `01-foundation/vision-mission.md`
+- `07-templates/qa-review-template.md`
+- `00-project-governance/standards/metadata-schema.md`
+- `00-project-governance/pre-mortem-alur-produksi.md`
+- `/produksi`, `/posisi`, `/storyboard`, dan lima `qa-review.md`: gerbang tinjauan ulama dihapus.
+
+## 2026-12-21 (pre-mortem alur produksi)
+
+### Ditambahkan
+- `00-project-governance/pre-mortem-alur-produksi.md` (GOV-014) 0.1.0: risiko alur produksi dan target Ramadan 2027. Usulan, belum diputuskan founder.
+
+## 2026-12-21 (alur agent dan folder video)
+
+### Keputusan
+- DEC-026: video disimpan di repository ini, dikerjakan dengan agent, dan berhenti di storyboard sampai tinjauan ulama selesai.
+
+### Ditambahkan
+- `09-video/`: tiga folder video dipindah dari luar repository. Kode gambar yang sama disatukan di `_bersama/`, dan skrip tidak lagi bergantung pada folder sementara.
+- `09-video/README.md` (PRD-005) 0.1.0.
+- `CLAUDE.md`, tiga agent, dan empat perintah di `.claude/`.
+
+### Diubah
+- `AGENTS.md` 0.1.0 → 0.2.0: pembagian peran agent.
+- `05-production/production-workflow.md` 0.1.0 → 0.2.0: perintah dan pemeriksa per tahap.
+- `PROJECT_INSTRUCTIONS.md` 0.1.4, `README.md` 0.1.3, `naming-conventions.md` 0.1.2.
 
 ## 2026-12-21 (penggabungan dengan GitHub)
 
@@ -87,6 +178,14 @@ Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog
 - `qa-review.md` (0.3.0) dan `story-card.md` (0.2.1) di folder yang sama: catatan revisi, durasi, dan versi.
 - `05-production/short-video-guidelines.md` 0.1.0 → 0.1.1: durasi dan jumlah kata video Zamzam.
 
+## 2026-12-20 (riset kisah Al-Qur'an)
+
+### Ditambahkan
+- `08-research/quran-stories-mapping.md` (RSC-004) 0.1.0 — daftar pemetaan 50 baris kisah Al-Qur'an ke pilar P1–P6, dengan usia, sensitivitas, cek tumpang tindih dengan CST-002, dan daftar kisah BPK/tunda. Hanya daftar, bukan outline atau naskah.
+
+### Diubah
+- `04-content-strategy/story-catalog.md` (CST-002) 0.1.0 → 0.2.0 — ditambahkan 29 kandidat kisah Qur'ani (P1-S06 dst.), Kategori A, status `idea`, atas permintaan founder. 30 cerita awal, lima prioritas, dan skor tidak diubah. Kisah BPK/Tunda belum diberi ID.
+
 ## 2026-12-20 (katalog kurikulum tauhid)
 
 ### Ditambahkan
@@ -95,7 +194,8 @@ Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog
 - DEC-025. OD-19, OD-20, OD-21.
 
 ### Diubah
-- `04-content-strategy/story-catalog.md` (CST-002) 0.1.0 → 0.2.0 — ditambahkan 29 kandidat kisah Qur'ani (P1-S06 dst.), Kategori A, status `idea`, atas permintaan founder. 30 cerita awal, lima prioritas, dan skor tidak diubah. Kisah BPK/Tunda belum diberi ID.
+- `story-catalog.md` (CST-002) 0.1.1 dan `content-pillars.md` (CST-001) 0.1.1: rujukan silang ke CST-005. Isi tidak berubah.
+- `README.md` 0.1.1, `roadmap.md` 0.1.1: menyebut katalog baru.
 
 ## 2026-12-20 (GitHub)
 

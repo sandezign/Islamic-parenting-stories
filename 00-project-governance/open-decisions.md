@@ -3,7 +3,7 @@ id: GOV-005
 title: Open Decisions
 type: governance
 status: active
-version: 0.3.1
+version: 0.6.0
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -28,7 +28,7 @@ Keputusan yang belum diambil. Jangan memutuskan diam-diam. Rekomendasi boleh dia
 | OD-01 | Nama brand publik | *Satu Kisah, Satu Kebaikan* tetap nama seri untuk Kategori A dan B. Nama brand payung tetap terbuka. | FND-003 bagian 10 | open |
 | OD-02 | Logo dan identitas visual | — | BRD-003 | open |
 | OD-03 | Target KPI angka | Tetapkan setelah 8–12 minggu data awal. | FND-004 | open |
-| OD-04 | Proses tinjauan ulama dan penanggung jawabnya | Perlu sebelum cerita pertama terbit. | EDT-001 bagian 8 | open |
+| OD-04 | Proses tinjauan ulama dan penanggung jawabnya | Diputuskan DEC-027: opsional, bukan syarat. | EDT-001 bagian 8 | closed |
 | OD-05 | Validasi audiens dan riset persona | Wawancara 5–8 orang tua, polling, komentar 10 video pertama. | FND-002 bagian 10 | open |
 | OD-06 | Format distribusi cerita dibacakan | Website, PDF, pustaka audio, atau lainnya. | FND-002 bagian 9 | open |
 | OD-07 | Ritme terbit rinci | Fase 1: Senin video cerita, Kamis video pertanyaan atau aktivitas. | CST-004 | open |
@@ -42,7 +42,11 @@ Keputusan yang belum diambil. Jangan memutuskan diam-diam. Rekomendasi boleh dia
 | OD-15 | Penyesuaian format untuk YouTube Shorts | — | PRD-002 | open |
 | OD-16 | Lokasi akhir repository: lokal, GitHub, atau Google Drive | GitHub privat (DEC-021). | GOV-002 | closed |
 | OD-17 | Persetujuan baseline enam dokumen Step 1 (status sekarang `draft-reconstructed`) | — | 01-foundation, 02-brand-system | open |
-| OD-18 | Persetujuan terbit lima cerita pilot | Setelah OD-04. | 06-stories | open |
+| OD-18 | Persetujuan terbit lima cerita pilot | Cukup persetujuan founder (DEC-027). | 06-stories | open |
 | OD-19 | Apakah audiens diperluas dari 6–8 ke 6–10 tahun (DEC-002) untuk topik berlabel 8–10 di CST-005 | Pertahankan DEC-002. Topik 8–10 tetap di katalog, tidak masuk kalender sampai diputuskan. Bila diperluas, `child-safety-guidelines.md` dan PROJECT_INSTRUCTIONS perlu disesuaikan. | CST-005 bagian 1.3 | open |
 | OD-20 | Cara menangani 7 tumpang tindih CST-005 dengan CST-002 (KT-03, 05, 06, 16, 20, 21, 29) | Satu kisah, satu cerita. Bila ditulis, KT menjadi sudut tauhid dari cerita yang ada, bukan cerita kedua. Putuskan sebelum outline. | CST-005 bagian 2.3 | open |
-| OD-21 | Batas cakupan KT-29 (Musa dan Khidr, QS 18:60–82) yang bentrok dengan batas P5-S05 (hanya 18:60–70 untuk 6–8). Serta cara menangani topik U+K lain (KT-04, 13, 24, 27, 28) | KT-29 hanya untuk 8–10 dengan catatan orang tua, dan tidak memuat adegan pembunuhan secara rinci. Semua topik U+K ditinjau ulama dan child-safety sebelum outline. | CST-005, CST-002 F3 | open |
+| OD-21 | Batas cakupan KT-29 (Musa dan Khidr, QS 18:60–82) yang bentrok dengan batas P5-S05 (hanya 18:60–70 untuk 6–8). Serta cara menangani topik U+K lain (KT-04, 13, 24, 27, 28) | KT-29 hanya untuk 8–10 dengan catatan orang tua, dan tidak memuat adegan pembunuhan secara rinci. Semua topik U+K ditinjau child-safety sebelum outline; tinjauan ulama opsional (DEC-027). | CST-005, CST-002 F3 | open |
+| OD-22 | Bolehkah AI menetapkan status `editorial-reviewed`? `content-lifecycle.md` menyebut "peninjau editorial" tanpa menyatakan manusia atau AI, sedangkan lima cerita pilot ditinjau AI (Fase 5). | `editorial-qa` merekomendasikan, manusia menetapkan, sampai founder memutuskan. | PRD-006, GOV-009 | open |
+| OD-23 | Berkas definisi agen di `.claude/agents/` memakai frontmatter Claude Code, bukan skema GOV-006. | Kecualikan `.claude/` dari aturan frontmatter GOV-006 dan daftarkan di registry sebagai satu entri. | PRD-006, GOV-006 | open |
+| OD-24 | Host sumber yang diizinkan untuk agen di sesi cloud. Hadis: situs di `source-index.md` ditolak. Qur'an: teks Kemenag tidak terbaca walau hostnya diizinkan (dimuat lewat JavaScript). | Izinkan host hadis dan API Kemenag, atau kerjakan riset di sesi lokal. | PRD-006, EDT-001 | open |
+| OD-25 | Bolehkah penjelasan umum tentang dunia (latar generik seperti "orang berjual beli di pasar") dipakai di 💬 bila riwayat tidak menyebutnya? | Tidak boleh kecuali ada sumber. `editorial-qa` memakai tafsir ketat sampai diputuskan. | EDT-003, PRD-006 | open |

@@ -21,7 +21,7 @@ evidence_status: verified-source
 # P1-S01 — Tinjauan Mutu
 
 **Tinjauan editorial:** 19 Desember 2026, tinjauan mutu Fase 5 oleh AI dengan membaca sumber daring.
-**Tinjauan ulama:** belum dilakukan (menunggu OD-04).
+**Tinjauan ulama:** belum dilakukan (opsional, DEC-027).
 **Persetujuan founder untuk terbit:** belum.
 
 ## 1. Checklist (laporan Fase 5 bagian 4)
@@ -77,6 +77,5 @@ Laporan Fase 5 bagian 6 tidak memuat catatan khusus untuk cerita ini. Dari revis
 ## 5. Langkah sebelum terbit
 
 - [ ] Tinjauan editorial ulang untuk `short-video.md` versi 0.7.0, termasuk mendengarkan ucapan istilah Arab di rekaman suara.
-- [ ] Tinjauan ulama sesuai proses OD-04.
 - [ ] Founder menyetujui naskah (status menjadi `approved`, versi 1.0.0).
 - [ ] Cek sebelum unggah (`05-production/publishing-checklist.md`).

@@ -3,9 +3,9 @@ id: EDT-001
 title: Source Policy
 type: editorial
 status: draft
-version: 0.1.1
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - editorial
@@ -99,15 +99,15 @@ Daftar kisah populer yang dikeluarkan beserta alasannya ada di `04-content-strat
 
 ## 8. Peninjau
 
-Proses tinjauan ulama dan penanggung jawabnya belum diputuskan (OD-04). Sampai saat itu:
+Tinjauan ulama bersifat opsional dan tidak menahan produksi atau terbit (DEC-027). Founder bertanya langsung bila perlu.
 
 - tinjauan editorial dilakukan dengan `authenticity-checklist.md`,
-- status cerita paling tinggi `editorial-reviewed`,
-- materi publik tidak boleh menyebut konten "ditinjau ulama".
+- status `scholar-reviewed` hanya dipakai bila tinjauan benar dilakukan,
+- materi publik tidak boleh menyebut konten "ditinjau ulama" tanpa tinjauan itu.
 
 ## 9. Kriteria penerimaan
 
 - [ ] Urutan sumber, terjemahan, penomoran, dan rujukan fikih tercantum.
 - [ ] Ketiga kategori konten dan sumber yang diterima didefinisikan.
 - [ ] Kewajiban handover bagian 5 tercantum.
-- [ ] Peran peninjau dan batas klaim sebelum OD-04 tercantum.
+- [ ] Peran peninjau dan batas klaim tinjauan tercantum.

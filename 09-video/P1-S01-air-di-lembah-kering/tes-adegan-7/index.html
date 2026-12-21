@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tes gerak adegan 7: Shafa dan Marwah</title>
+<!-- Motion Format · mesin adegan. File ini DIRAKIT oleh `python3 scripts/mf.py rakit <proyek>`
+     dari scene.html + assets/mesin/core.html. Jangan edit index.html langsung: edit scene.html lalu rakit ulang.
+     Buka di browser: autoplay + loop. ?debug=1 = penggeser waktu · ?t=4.2 = berhenti di detik 4,2 ·
+     ?clean=1 = diam untuk render. Tombol: R = ulang, Spasi = jeda. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Baloo+2:wght@800&family=Nunito:wght@800&display=block">
+<style>
+#stage{background:#F3C88C}#s{position:absolute;inset:0}.t,.judul{font-family:'Baloo 2';font-weight:800}.s{font-family:Nunito;font-weight:800}
+#mfSub{text-shadow:0 0 10px #FFF1D4,0 0 22px #FFF1D4!important}
+.judul{position:absolute;left:70px;width:860px;top:585px;text-align:center;font-size:84px;line-height:1.1;color:#1F2A2C;opacity:0;text-shadow:0 0 22px #FFF1D4}
+</style>
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1080px;height:1920px;transform-origin:50% 50%;overflow:hidden;-webkit-font-smoothing:antialiased}
+#stage *{box-sizing:border-box}
+.abs{position:absolute}
+.wd{display:inline-block;white-space:nowrap}.wi{display:inline-block;will-change:transform}
+#grain{position:absolute;inset:-64px;pointer-events:none;z-index:90;mix-blend-mode:overlay;opacity:0}
+#mfSub{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:80;text-align:center}
+#mfSub .sw{display:inline-block;margin:0 .14em;transform-origin:50% 85%}
+#mfLab{position:absolute;inset:0;pointer-events:none;z-index:70;overflow:visible}
+#dbg{position:fixed;left:0;right:0;bottom:0;display:none;gap:10px;align-items:center;padding:8px 12px;background:rgba(0,0,0,.75);color:#fff;font:13px/1 monospace;z-index:999}
+#dbg input{flex:1}
+</style>
+</head>
+<body>
+<div id="stage">
+<svg id="s" viewBox="0 0 1080 1920" width="1080" height="1920"><defs><radialGradient id="halo"><stop offset=".5" stop-color="#FFF3CF" stop-opacity=".95"/><stop offset="1" stop-color="#FFF3CF" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD3A3"/><stop offset=".45" stop-color="#FFF0D2"/><stop offset="1" stop-color="#FFF6E6"/></linearGradient>
+<clipPath id="depan"><polygon points="-110,1800 60,1800 290,1850 400,1990 420,2050 560,2010 760,1880 900,1890 1190,1960 1190,2200 -110,2200"/></clipPath></defs>
+<g id="kam"><g id="jauh"><image href="assets/gambar/lembah.png" x="-110" y="-120" width="1300" height="2310" preserveAspectRatio="xMidYMid slice" style="filter:saturate(1.55) brightness(1.1) contrast(.94)" /><rect x="-200" y="-200" width="1480" height="2500" fill="url(#sky)" style="mix-blend-mode:multiply"/></g>
+<g id="mat" ><g transform="translate(520 330)"><ellipse cx="0" cy="0" rx="118.89999999999999" ry="118.89999999999999" fill="#FFE2A0" opacity="0.5" transform="rotate(0 0 0)"/><ellipse cx="0" cy="0" rx="82" ry="82" fill="#FFC95C" opacity="1" transform="rotate(0 0 0)"/><ellipse cx="-20.5" cy="-20.5" rx="36.9" ry="32.800000000000004" fill="#FFDD8E" opacity="1" transform="rotate(0 -20.5 -20.5)"/></g></g><g id="aw1" ><g transform="translate(170 420)"><g transform="translate(0 0) scale(0.75)" opacity="0.95"><path d="M-150,40 Q-195,40 -190,0 Q-180,-42 -130,-34 Q-110,-95 -45,-82 Q0,-130 60,-88 Q120,-95 128,-36 Q185,-38 188,6 Q186,40 145,40 Z" fill="#FFFDF6"/><path d="M-150,40 Q-195,40 -190,6 Q-120,30 0,18 Q110,30 188,6 Q186,40 145,40 Z" fill="#F3DFC0"/></g></g></g><g id="aw2" ><g transform="translate(870 500)"><g transform="translate(0 0) scale(0.6)" opacity="0.95"><path d="M-150,40 Q-195,40 -190,0 Q-180,-42 -130,-34 Q-110,-95 -45,-82 Q0,-130 60,-88 Q120,-95 128,-36 Q185,-38 188,6 Q186,40 145,40 Z" fill="#FFFDF6"/><path d="M-150,40 Q-195,40 -190,6 Q-120,30 0,18 Q110,30 188,6 Q186,40 145,40 Z" fill="#F3DFC0"/></g></g></g><g id="aw3" ><g transform="translate(900 330)"><g transform="translate(0 0) scale(0.4)" opacity="0.8"><path d="M-150,40 Q-195,40 -190,0 Q-180,-42 -130,-34 Q-110,-95 -45,-82 Q0,-130 60,-88 Q120,-95 128,-36 Q185,-38 188,6 Q186,40 145,40 Z" fill="#FFFDF6"/><path d="M-150,40 Q-195,40 -190,6 Q-120,30 0,18 Q110,30 188,6 Q186,40 145,40 Z" fill="#F3DFC0"/></g></g></g>
+<g id="tanah"><g id="krk" ><g transform="translate(0 0)"><ellipse cx="697" cy="1676" rx="65.52000000000001" ry="4.6000000000000005" fill="#1F2A2C" opacity="0.22" transform="rotate(0 697 1676)"/><path d="M638.5,1672 Q636.16,1653.6 682.96,1649 Q746.14,1649.46 755.5,1672 Z" fill="#A08A6C" opacity="1"/><path d="M699.34,1649 Q746.14,1649.46 755.5,1672 L687.64,1672 Q720.4,1660.5 699.34,1649 Z" fill="#4A5654" opacity="0.75"/><ellipse cx="920" cy="1703" rx="66.64" ry="4.2" fill="#1F2A2C" opacity="0.22" transform="rotate(0 920 1703)"/><path d="M860.5,1699 Q858.12,1682.2 905.72,1678 Q969.98,1678.42 979.5,1699 Z" fill="#A08A6C" opacity="1"/><path d="M922.38,1678 Q969.98,1678.42 979.5,1699 L910.48,1699 Q943.8,1688.5 922.38,1678 Z" fill="#4A5654" opacity="0.75"/><ellipse cx="982" cy="1664" rx="43.120000000000005" ry="4.6000000000000005" fill="#1F2A2C" opacity="0.22" transform="rotate(0 982 1664)"/><path d="M943.5,1660 Q941.96,1641.6 972.76,1637 Q1014.34,1637.46 1020.5,1660 Z" fill="#B59F7C" opacity="1"/><path d="M983.54,1637 Q1014.34,1637.46 1020.5,1660 L975.84,1660 Q997.4,1648.5 983.54,1637 Z" fill="#4A5654" opacity="0.75"/><ellipse cx="449" cy="1713" rx="42.56" ry="5.4" fill="#1F2A2C" opacity="0.22" transform="rotate(0 449 1713)"/><path d="M411.0,1709 Q409.48,1687.4 439.88,1682 Q480.92,1682.54 487.0,1709 Z" fill="#8C8A7C" opacity="1"/><path d="M450.52,1682 Q480.92,1682.54 487.0,1709 L442.92,1709 Q464.2,1695.5 450.52,1682 Z" fill="#4A5654" opacity="0.75"/><ellipse cx="808" cy="1671" rx="53.760000000000005" ry="4.4" fill="#1F2A2C" opacity="0.22" transform="rotate(0 808 1671)"/><path d="M760.0,1667 Q758.08,1649.4 796.48,1645 Q848.32,1645.44 856.0,1667 Z" fill="#8C8A7C" opacity="1"/><path d="M809.92,1645 Q848.32,1645.44 856.0,1667 L800.32,1667 Q827.2,1656.0 809.92,1645 Z" fill="#7C6A52" opacity="0.75"/><ellipse cx="223" cy="1741" rx="41.440000000000005" ry="4.0" fill="#1F2A2C" opacity="0.22" transform="rotate(0 223 1741)"/><path d="M186.0,1737 Q184.51999999999998,1721.0 214.12,1717 Q254.07999999999998,1717.4 260.0,1737 Z" fill="#A08A6C" opacity="1"/><path d="M224.48,1717 Q254.07999999999998,1717.4 260.0,1737 L217.08,1737 Q237.8,1727.0 224.48,1717 Z" fill="#7C6A52" opacity="0.75"/><ellipse cx="189" cy="1660" rx="39.2" ry="3.6" fill="#1F2A2C" opacity="0.22" transform="rotate(0 189 1660)"/><path d="M154.0,1656 Q152.6,1641.6 180.6,1638 Q218.4,1638.36 224.0,1656 Z" fill="#8C8A7C" opacity="1"/><path d="M190.4,1638 Q218.4,1638.36 224.0,1656 L183.4,1656 Q203.0,1647.0 190.4,1638 Z" fill="#4A5654" opacity="0.75"/><ellipse cx="229" cy="1755" rx="44.800000000000004" ry="4.4" fill="#1F2A2C" opacity="0.22" transform="rotate(0 229 1755)"/><path d="M189.0,1751 Q187.4,1733.4 219.4,1729 Q262.6,1729.44 269.0,1751 Z" fill="#B59F7C" opacity="1"/><path d="M230.6,1729 Q262.6,1729.44 269.0,1751 L222.6,1751 Q245.0,1740.0 230.6,1729 Z" fill="#4A5654" opacity="0.75"/><ellipse cx="612" cy="1756" rx="63.28000000000001" ry="5.6000000000000005" fill="#1F2A2C" opacity="0.22" transform="rotate(0 612 1756)"/><path d="M555.5,1752 Q553.24,1729.6 598.44,1724 Q659.46,1724.56 668.5,1752 Z" fill="#8C8A7C" opacity="1"/><path d="M614.26,1724 Q659.46,1724.56 668.5,1752 L602.96,1752 Q634.6,1738.0 614.26,1724 Z" fill="#4A5654" opacity="0.75"/></g></g><g id="jalur"></g><g id="pS" ><g transform="translate(200 1185)"><rect x="-8" y="20" width="16" height="112" fill="#7A4526"/><ellipse cx="0" cy="132" rx="52" ry="9" fill="#1F2A2C" opacity="0.25" transform="rotate(0 0 132)"/><rect x="-112" y="-40" width="224" height="80" rx="24" fill="#C17A45"/><rect x="-112" y="22" width="224" height="18" rx="9" fill="#98592E"/><text class="t" x="0" y="16" font-size="50" fill="#FFF8E8" text-anchor="middle">Shafa</text></g></g><g id="pM" ><g transform="translate(810 1185)"><rect x="-8" y="20" width="16" height="112" fill="#7A4526"/><ellipse cx="0" cy="132" rx="52" ry="9" fill="#1F2A2C" opacity="0.25" transform="rotate(0 0 132)"/><rect x="-112" y="-40" width="224" height="80" rx="24" fill="#C17A45"/><rect x="-112" y="22" width="224" height="18" rx="9" fill="#98592E"/><text class="t" x="0" y="16" font-size="50" fill="#FFF8E8" text-anchor="middle">Marwah</text></g></g><g id="debu"></g><ellipse id="bay" rx="84" ry="15" fill="#1F2A2C"/><g id="riak"></g>
+<g id="med"><g id="hal"><ellipse cx="0" cy="0" rx="187.0" ry="187.0" fill="url(#halo)" opacity="1" transform="rotate(0 0 0)"/></g><ellipse cx="132.0" cy="0.0" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 132.0 0.0)"/><ellipse cx="125.53946015096025" cy="40.79024325749305" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 125.53946015096025 40.79024325749305)"/><ellipse cx="106.79024325749306" cy="77.58765330260645" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 106.79024325749306 77.58765330260645)"/><ellipse cx="77.58765330260645" cy="106.79024325749306" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 77.58765330260645 106.79024325749306)"/><ellipse cx="40.79024325749307" cy="125.53946015096025" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 40.79024325749307 125.53946015096025)"/><ellipse cx="8.082668874372531e-15" cy="132.0" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 8.082668874372531e-15 132.0)"/><ellipse cx="-40.790243257493046" cy="125.53946015096028" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 -40.790243257493046 125.53946015096028)"/><ellipse cx="-77.58765330260644" cy="106.79024325749306" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 -77.58765330260644 106.79024325749306)"/><ellipse cx="-106.79024325749306" cy="77.58765330260647" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 -106.79024325749306 77.58765330260647)"/><ellipse cx="-125.53946015096025" cy="40.790243257493074" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 -125.53946015096025 40.790243257493074)"/><ellipse cx="-132.0" cy="1.6165337748745062e-14" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 -132.0 1.6165337748745062e-14)"/><ellipse cx="-125.5394601509603" cy="-40.79024325749299" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 -125.5394601509603 -40.79024325749299)"/><ellipse cx="-106.79024325749306" cy="-77.58765330260644" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 -106.79024325749306 -77.58765330260644)"/><ellipse cx="-77.58765330260647" cy="-106.79024325749306" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 -77.58765330260647 -106.79024325749306)"/><ellipse cx="-40.790243257493074" cy="-125.53946015096025" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 -40.790243257493074 -125.53946015096025)"/><ellipse cx="-2.4248006623117594e-14" cy="-132.0" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 -2.4248006623117594e-14 -132.0)"/><ellipse cx="40.79024325749303" cy="-125.53946015096028" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 40.79024325749303 -125.53946015096028)"/><ellipse cx="77.58765330260643" cy="-106.79024325749307" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 77.58765330260643 -106.79024325749307)"/><ellipse cx="106.79024325749306" cy="-77.58765330260647" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 106.79024325749306 -77.58765330260647)"/><ellipse cx="125.53946015096025" cy="-40.79024325749309" rx="3.8500000000000005" ry="3.8500000000000005" fill="#FFF8E8" opacity="1" transform="rotate(0 125.53946015096025 -40.79024325749309)"/><ellipse cx="0" cy="0" rx="110" ry="110" fill="#B5532E" opacity="1" transform="rotate(0 0 0)"/><ellipse cx="0" cy="0" rx="99.0" ry="99.0" fill="#FFF8E8" opacity="1" transform="rotate(0 0 0)"/><circle cx="0" cy="0" r="89.10000000000001" fill="none" stroke="#B5532E" stroke-width="3.3"/><text x="0" y="22.0" font-family="Amiri" font-weight="700" font-size="79.2" fill="#1F2A2C" text-anchor="middle" direction="rtl" lang="ar">هاجر</text><text class="s" x="0" y="160.0" font-size="44" fill="#1F2A2C" text-anchor="middle" stroke="#FFF8E8" stroke-width="9" stroke-linejoin="round" paint-order="stroke">Hajar</text></g></g>
+<g id="pasir"></g><g id="batu" ><g transform="translate(0 0)"><ellipse cx="40" cy="1964" rx="257.6" ry="50.0" fill="#1F2A2C" opacity="0.22" transform="rotate(0 40 1964)"/><path d="M-190.0,1960 Q-199.20000000000002,1760.0 -15.199999999999996,1710 Q233.2,1715.0 270.0,1960 Z" fill="#6E7770" opacity="1"/><path d="M49.2,1710 Q233.2,1715.0 270.0,1960 L3.1999999999999957,1960 Q132.0,1835.0 49.2,1710 Z" fill="#4A5654" opacity="0.75"/><ellipse cx="1060" cy="1964" rx="235.20000000000002" ry="44.0" fill="#1F2A2C" opacity="0.22" transform="rotate(0 1060 1964)"/><path d="M850.0,1960 Q841.6,1784.0 1009.6,1740 Q1236.4,1744.4 1270.0,1960 Z" fill="#6E7770" opacity="1"/><path d="M1068.4,1740 Q1236.4,1744.4 1270.0,1960 L1026.4,1960 Q1144.0,1850.0 1068.4,1740 Z" fill="#4A5654" opacity="0.75"/><ellipse cx="310" cy="1954" rx="123.20000000000002" ry="19.200000000000003" fill="#1F2A2C" opacity="0.22" transform="rotate(0 310 1954)"/><path d="M200.0,1950 Q195.6,1873.2 283.6,1854 Q402.4,1855.92 420.0,1950 Z" fill="#8C8A7C" opacity="1"/><path d="M314.4,1854 Q402.4,1855.92 420.0,1950 L292.4,1950 Q354.0,1902.0 314.4,1854 Z" fill="#4A5654" opacity="0.75"/></g></g></g>
+<g id="angka"><g id="n1" ><g transform="translate(110 1482)"><ellipse cx="0" cy="6" rx="54" ry="54" fill="#1F2A2C" opacity="0.22" transform="rotate(0 0 6)"/><ellipse cx="0" cy="0" rx="54" ry="54" fill="#FFF8E8" opacity="1" transform="rotate(0 0 0)"/><ellipse cx="-17" cy="-25" rx="14" ry="8" fill="#fff" opacity="0.85" transform="rotate(-30 -17 -25)"/><text class="t" x="0" y="20" font-size="58" fill="#1F2A2C" text-anchor="middle">1</text></g></g><g id="n2" ><g transform="translate(240 1458)"><ellipse cx="0" cy="6" rx="54" ry="54" fill="#1F2A2C" opacity="0.22" transform="rotate(0 0 6)"/><ellipse cx="0" cy="0" rx="54" ry="54" fill="#FFF8E8" opacity="1" transform="rotate(0 0 0)"/><ellipse cx="-17" cy="-25" rx="14" ry="8" fill="#fff" opacity="0.85" transform="rotate(-30 -17 -25)"/><text class="t" x="0" y="20" font-size="58" fill="#1F2A2C" text-anchor="middle">2</text></g></g><g id="n3" ><g transform="translate(370 1482)"><ellipse cx="0" cy="6" rx="54" ry="54" fill="#1F2A2C" opacity="0.22" transform="rotate(0 0 6)"/><ellipse cx="0" cy="0" rx="54" ry="54" fill="#FFF8E8" opacity="1" transform="rotate(0 0 0)"/><ellipse cx="-17" cy="-25" rx="14" ry="8" fill="#fff" opacity="0.85" transform="rotate(-30 -17 -25)"/><text class="t" x="0" y="20" font-size="58" fill="#1F2A2C" text-anchor="middle">3</text></g></g><g id="n4" ><g transform="translate(500 1458)"><ellipse cx="0" cy="6" rx="54" ry="54" fill="#1F2A2C" opacity="0.22" transform="rotate(0 0 6)"/><ellipse cx="0" cy="0" rx="54" ry="54" fill="#FFF8E8" opacity="1" transform="rotate(0 0 0)"/><ellipse cx="-17" cy="-25" rx="14" ry="8" fill="#fff" opacity="0.85" transform="rotate(-30 -17 -25)"/><text class="t" x="0" y="20" font-size="58" fill="#1F2A2C" text-anchor="middle">4</text></g></g><g id="n5" ><g transform="translate(630 1482)"><ellipse cx="0" cy="6" rx="54" ry="54" fill="#1F2A2C" opacity="0.22" transform="rotate(0 0 6)"/><ellipse cx="0" cy="0" rx="54" ry="54" fill="#FFF8E8" opacity="1" transform="rotate(0 0 0)"/><ellipse cx="-17" cy="-25" rx="14" ry="8" fill="#fff" opacity="0.85" transform="rotate(-30 -17 -25)"/><text class="t" x="0" y="20" font-size="58" fill="#1F2A2C" text-anchor="middle">5</text></g></g><g id="n6" ><g transform="translate(760 1458)"><ellipse cx="0" cy="6" rx="54" ry="54" fill="#1F2A2C" opacity="0.22" transform="rotate(0 0 6)"/><ellipse cx="0" cy="0" rx="54" ry="54" fill="#FFF8E8" opacity="1" transform="rotate(0 0 0)"/><ellipse cx="-17" cy="-25" rx="14" ry="8" fill="#fff" opacity="0.85" transform="rotate(-30 -17 -25)"/><text class="t" x="0" y="20" font-size="58" fill="#1F2A2C" text-anchor="middle">6</text></g></g><g id="n7" ><g transform="translate(890 1482)"><ellipse cx="0" cy="6" rx="54" ry="54" fill="#1F2A2C" opacity="0.22" transform="rotate(0 0 6)"/><ellipse cx="0" cy="0" rx="54" ry="54" fill="#1FA2C4" opacity="1" transform="rotate(0 0 0)"/><ellipse cx="-17" cy="-25" rx="14" ry="8" fill="#fff" opacity="0.85" transform="rotate(-30 -17 -25)"/><text class="t" x="0" y="20" font-size="58" fill="#fff" text-anchor="middle">7</text></g></g></g><g id="gel"></g></svg>
+<div class="judul" id="tJudul">Hitung bersama!</div>
+<svg id="mfLab" viewBox="0 0 1080 1920"></svg>
+<div id="mfSub"></div>
+<div id="grain"></div>
+</div>
+<div id="dbg"><button id="dPlay">⏯</button><input id="dScrub" type="range" min="0" max="1000" value="0"><span id="dClock">0.00</span></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="kata.js" onerror="window.KATA=window.KATA||null"></script>
+<script>
+/* ================= MESIN MOTION FORMAT =================
+   Aturan emas: semua gerak adalah fungsi dari waktu t (detik). Jangan pakai Date, performance.now,
+   requestAnimationFrame, setTimeout, atau Math.random tanpa benih: render MP4 = lompat ke tiap frame. */
+window.__errs=[];addEventListener('error',e=>__errs.push(String(e.message)));addEventListener('unhandledrejection',e=>__errs.push('Promise: '+String(e.reason&&e.reason.stack||e.reason)));
+const W=1080,H=1920,RASIO='9:16',TEGAK=H>W,q=new URLSearchParams(location.search);
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+function fit(){const s=Math.min(innerWidth/W,innerHeight/H);$('#stage').style.transform=`translate(-50%,-50%) scale(${s})`;}
+addEventListener('resize',fit);fit();
+
+/* ---------- matematika kecil ---------- */
+const lerp=(a,b,k)=>a+(b-a)*k,clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const sstep=(a,b,x)=>{const k=clamp((x-a)/(b-a));return k*k*(3-2*k);};
+const seg=(t,a,b)=>clamp((t-a)/(b-a));                 // 0..1 di rentang [a,b]
+const E={lin:k=>k,out:k=>1-Math.pow(1-k,3),in:k=>k*k*k,io:k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,
+  s:k=>k*k*(3-2*k),ox:k=>k>=1?1:1-Math.pow(2,-10*k),
+  back:k=>{const c1=1.6,c3=c1+1;return 1+c3*Math.pow(k-1,3)+c1*Math.pow(k-1,2);},
+  pegas:k=>k>=1?1:1-Math.exp(-6*k)*Math.cos(12*k)};
+const nz=(t,s=0)=>Math.sin(t*1.31+s*7.13)*.5+Math.sin(t*2.71+s*3.37)*.3+Math.sin(t*.613+s*1.71)*.2; // goyang halus -1..1
+function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+const hash=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s);};
+
+/* ---------- DOM & SVG ---------- */
+function mk(tag,cls,parent,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;(parent||$('#stage')).appendChild(e);return e;}
+function svgEl(tag,attrs,parent){const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+function kanvas(w=W,h=H,parent){const c=document.createElement('canvas');c.width=w;c.height=h;if(parent){c.style.cssText=`position:absolute;left:0;top:0;width:${w}px;height:${h}px`;parent.appendChild(c);}return c;}
+
+/* ---------- teks per kata: masuk/keluar dengan blur berarah ---------- */
+function split(el){const out=[];(function walk(n){[...n.childNodes].forEach(c=>{if(c.nodeType===3){const parts=c.textContent.split(/(\s+)/);const frag=document.createDocumentFragment();parts.forEach(p=>{if(!p)return;if(/^\s+$/.test(p)){frag.appendChild(document.createTextNode(' '));return;}const wd=document.createElement('span');wd.className='wd';const wi=document.createElement('span');wi.className='wi';wi.textContent=p;wd.appendChild(wi);frag.appendChild(wd);out.push(wi);});c.replaceWith(frag);}else if(c.nodeType===1&&!c.classList.contains('wd'))walk(c);});})(el);return out;}
+const W8=el=>el._w||(el._w=split(el));
+function wIn(tl,el,at,o={}){const ws=W8(el);tl.set(el,{autoAlpha:1},at);tl.fromTo(ws,{yPercent:o.y??80,xPercent:o.x??0,opacity:0,filter:`blur(${o.b??12}px)`,scaleY:o.sy??1.25},{yPercent:0,xPercent:0,opacity:1,filter:'blur(0px)',scaleY:1,duration:o.d??.6,ease:o.ease??'power3.out',stagger:o.st??.07},at);return tl;}
+function wOut(tl,el,at,o={}){const ws=W8(el);tl.to(ws,{yPercent:o.y??-70,xPercent:o.x??0,opacity:0,filter:`blur(${o.b??10}px)`,duration:o.d??.35,ease:'power2.in',stagger:o.st??.025},at);tl.set(el,{autoAlpha:0},at+(o.d??.35)+ws.length*(o.st??.025));return tl;}
+
+/* ---------- butiran film ---------- */
+function grainOn(opacity=.3,blend='overlay'){const c=kanvas(220,220),x=c.getContext('2d'),d=x.createImageData(220,220),r=rng(7);for(let i=0;i<d.data.length;i+=4){const v=r()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255;}x.putImageData(d,0,0);const g=$('#grain');g.style.backgroundImage=`url(${c.toDataURL()})`;g.style.opacity=opacity;g.style.mixBlendMode=blend;}
+function grainFrame(t){const k=Math.floor(t*12);$('#grain').style.transform=`translate(${(k*37)%64-32}px,${(k*53)%64-32}px)`;}
+
+/* ---------- zona aman: tempat teks penting boleh berada ---------- */
+const AMAN=TEGAK?{atas:180,bawah:H-300,kiri:70,kanan:W-150}:{atas:70,bawah:H-90,kiri:110,kanan:W-110};
+
+/* ---------- LABEL PENUNJUK: titik + garis + teks, tanpa kotak ----------
+   const L=label({x:540,y:900,dx:180,dy:-160,teks:'pompa air',warna:'#FFD27A'});
+   di frame(t): L.atur(t, muncul, hilang)            -> garis menggambar, teks masuk
+   objek bergerak / 3D: L.atur(t, muncul, hilang, xLayar, yLayar)  -> titik ikut objek, sisi teks dijaga di zona aman */
+function label(o){const g=svgEl('g',{opacity:0},$('#mfLab'));const w=o.warna||'#FFE7B0',fs=o.ukuran||(TEGAK?54:44);
+  const halo=svgEl('circle',{r:22,fill:w,opacity:.25},g),dot=svgEl('circle',{r:8,fill:w},g);
+  const ln=svgEl('polyline',{fill:'none',stroke:w,'stroke-width':4,'stroke-linecap':'round','stroke-linejoin':'round'},g);
+  const tt=svgEl('text',{fill:o.warnaTeks||'#FFFFFF','font-size':fs,'font-weight':o.tebal||800,style:'paint-order:stroke;stroke:rgba(0,0,0,.55);stroke-width:10px;stroke-linejoin:round'},g);tt.textContent=o.teks;
+  let len=0,kunci='';
+  function tata(x,y){const kk=Math.round(x)+','+Math.round(y);if(kk===kunci)return;kunci=kk;
+    const d0=Math.abs(o.dx??160),lebar=fs*.58*String(o.teks).length+56;
+    const muatKanan=x+d0+lebar<=AMAN.kanan,muatKiri=x-d0-lebar>=AMAN.kiri;
+    let kanan=(o.dx??160)>=0?(muatKanan||!muatKiri&&AMAN.kanan-x>=x-AMAN.kiri):!(muatKiri||!muatKanan&&x-AMAN.kiri>=AMAN.kanan-x);
+    let tx=kanan?Math.min(x+d0,AMAN.kanan-lebar):Math.max(x-d0,AMAN.kiri+lebar);   // tak ada sisi lega: siku digeser ke dalam
+    const ty=clamp(y+(o.dy??-140),AMAN.atas+fs,AMAN.bawah-fs);
+    halo.setAttribute('cx',x);halo.setAttribute('cy',y);dot.setAttribute('cx',x);dot.setAttribute('cy',y);
+    ln.setAttribute('points',`${x},${y} ${tx},${ty} ${tx+(kanan?40:-40)},${ty}`);len=Math.hypot(tx-x,ty-y)+40;ln.setAttribute('stroke-dasharray',len);
+    tt.setAttribute('x',tx+(kanan?56:-56));tt.setAttribute('y',ty+fs*.35);tt.setAttribute('text-anchor',kanan?'start':'end');}
+  tata(o.x??W/2,o.y??H/2);
+  return{g,atur(t,a,b=1e9,x,y){if(!tt._f){tt._f=1;tt.setAttribute('font-family',o.font||(SUB.cfg?SUB.cfg.font.replace(/^.*?\d+px\s*/,''):'system-ui,sans-serif'));}
+    if(x!=null)tata(x,y);const k=E.out(seg(t,a,a+.5)),h=1-seg(t,b,b+.3);g.setAttribute('opacity',Math.min(1,k*3)*h);
+    ln.setAttribute('stroke-dashoffset',len*(1-k));tt.setAttribute('opacity',E.out(seg(t,a+.25,a+.6)));halo.setAttribute('r',22+8*Math.sin(t*4));}};}
+
+const MFlabel=label;   // nama cadangan bila adegan memakai nama `label` sendiri
+
+/* ---------- SUBTITLE dinamis per kata ----------
+   Sumber kata: SCENE.kata, atau window.KATA dari kata.js (dibuat `mf.py kata`). Format [{w,t0,t1}] detik layar.
+   SCENE.sub = { gaya:'polos'|'pil'|'mati', maks:4, y:0.68 (pecahan tinggi) atau fungsi(t,frasa)->{x,y},
+                 font:"800 64px 'Plus Jakarta Sans'", warna:'#fff', aksen:'#FFB547', kunci:['kata','kunci'] } */
+const SUB={frasa:[],cfg:null};
+function subSiapkan(kata,cfg){SUB.cfg=Object.assign({gaya:'polos',maks:TEGAK?4:6,y:TEGAK?.68:.84,warna:'#FFFFFF',aksen:'#FFB547',kunci:[],
+  font:`800 ${TEGAK?64:52}px system-ui,sans-serif`},cfg||{});if(!kata||!kata.length||SUB.cfg.gaya==='mati')return;
+  const c=SUB.cfg,box=$('#mfSub');box.style.font=c.font;box.style.color=c.warna;
+  if(c.gaya==='pil'){box.style.textShadow='none';}else{box.style.textShadow='0 2px 2px rgba(0,0,0,.9),0 0 14px rgba(0,0,0,.75),0 0 40px rgba(0,0,0,.5)';}
+  const norm=w=>String(w).toLowerCase().replace(/[^\p{L}\p{N}]/gu,''),kunci=new Set(c.kunci.map(norm));let cur=[];
+  const tutup=()=>{if(cur.length)SUB.frasa.push(cur);cur=[];};
+  kata.forEach((k,i)=>{const prev=kata[i-1];if(cur.length&&(cur.length>=c.maks||/[.,!?;:…]$/.test(prev.w)||k.t0-prev.t1>.35))tutup();cur.push(k);});tutup();
+  SUB.frasa=SUB.frasa.map((ws,i)=>{const el=mk('div','sf',box);el.style.cssText=`position:absolute;left:0;width:100%;opacity:0;padding:0 ${W-AMAN.kanan}px 0 ${AMAN.kiri}px`;
+    const inner=c.gaya==='pil'?mk('span','',el):el;if(c.gaya==='pil')inner.style.cssText='display:inline-block;padding:.12em .5em .18em;border-radius:.6em;background:rgba(12,12,20,.72)';
+    const spans=ws.map(k=>{const s=mk('span','sw',inner);s.textContent=k.w;if(kunci.has(norm(k.w)))s.style.color=c.aksen;return s;});
+    const nxt=kata.indexOf(ws[ws.length-1])+1;const akhir=Math.min(ws[ws.length-1].t1+.35,kata[nxt]?kata[nxt].t0-.07:1e9);
+    return{el,spans,ws,a:ws[0].t0-.06,b:akhir};});}
+function subFrame(t){if(!SUB.frasa.length)return;const c=SUB.cfg;SUB.frasa.forEach(f=>{const on=t>=f.a&&t<f.b;f.el.style.opacity=on?1:0;if(!on)return;
+  let p=typeof c.y==='function'?c.y(t,f):{x:W/2,y:H*c.y};f.el.style.top=(p.y-f.el.offsetHeight/2)+'px';
+  if(p.x!=null&&p.x!==W/2){f.el.style.left=(p.x-W/2)+'px';}else f.el.style.left='0px';
+  f.spans.forEach((s,i)=>{const k=f.ws[i],m=E.back(seg(t,k.t0-.04,k.t0+.14));s.style.opacity=t<k.t0-.04?(c.gaya==='pil'?.35:0):1;s.style.transform=`translateY(${(1-m)*18}px) scale(${.86+.14*m})`;});});}
+</script>
+<script>
+/* ===== TES GERAK ADEGAN 7: Hajar, Shafa dan Marwah. Semua posisi dihitung dari t. ===== */
+const WAKTU={shafa:[2.2,3.7],perjalanan:[[5.2,6.6],...Array.from({length:6},(_,i)=>[7.1+i*1.04,7.1+i*1.04+.84])],judul:8.9};
+const S={x:205,y:905},M={x:805,y:880},AWAL={x:505,y:1060},DALAM=250;
+const id=i=>document.getElementById(i),tr=(e,x=0,y=0,s=1,r=0,cx=0,cy=0)=>e.setAttribute('transform',`translate(${x} ${y}) translate(${cx} ${cy}) rotate(${r}) scale(${s}) translate(${-cx} ${-cy})`);
+const lengkung=k=>({x:lerp(S.x,M.x,k),y:lerp(S.y,M.y,k)+DALAM*Math.pow(Math.sin(Math.PI*k),2)});
+function posisi(t){
+  const [a,b]=WAKTU.shafa; if(t<a)return AWAL;
+  if(t<b){const k=E.s(seg(t,a,b));return{x:lerp(AWAL.x,S.x,k),y:lerp(AWAL.y,S.y,k)+60*Math.sin(Math.PI*k)};}
+  let p=S; WAKTU.perjalanan.forEach(([u,v],i)=>{if(t>=u){const k=E.s(seg(t,u,v));p=lengkung(i%2?1-k:k);}}); return p;
+}
+const rata=t=>{let x=0,y=0,n=0;for(let d=-.6;d<=.61;d+=.1){const p=posisi(t+d);x+=p.x;y+=p.y;n++;}return{x:x/n,y:y/n};};
+const JL=Array.from({length:19},(_,i)=>{const p=lengkung(i/18);return{k:i/18,e:svgEl('ellipse',{cx:p.x,cy:p.y+178,rx:8,ry:6,fill:'#FFF8E8'},id('jalur'))};});
+const DB=Array.from({length:8},()=>svgEl('circle',{fill:'#FFE9C2'},id('debu')));
+const RK=svgEl('circle',{r:100,fill:'none',stroke:'#FFF8E8'},id('riak'));
+const R=rng(11),PS=Array.from({length:16},()=>({e:svgEl('ellipse',{ry:3,fill:'#FFF0CF'},id('pasir')),x:R()*1300,y:1240+R()*500,v:26+R()*46,w:14+R()*26,f:R()*6}));
+const GL=Array.from({length:9},(_,i)=>({e:svgEl('circle',{fill:'#D8F3F8'},id('gel')),x:830+R()*120,d:i*.11,v:90+R()*90,r:6+R()*11}));
+const TIBA=WAKTU.perjalanan.map(p=>p[1]);
+const tiba=(t,b)=>t<b?0:Math.exp(-3.4*(t-b))*Math.sin(15*(t-b));
+const JD=$('#tJudul');
+const SCENE={dur:15,
+ kata:[['Hajar',.35,.75],['tidak',.75,1.05],['hanya',1.05,1.4],['menunggu.',1.4,2.0],['Ia',2.35,2.55],['naik',2.55,2.85],['ke',2.85,3.0],['bukit',3.0,3.35],['Shafa,',3.35,3.85],['mencari',4.05,4.45],['orang.',4.45,4.95],['Lalu',5.25,5.5],['ke',5.5,5.65],['bukit',5.65,6.0],['Marwah.',6.0,6.6],['Bolak-balik,',7.05,7.75],['tujuh',7.85,8.15],['kali.',8.15,8.6]].map(([w,t0,t1])=>({w,t0,t1})),
+ sub:{gaya:'polos',font:"800 64px 'Nunito'",warna:'#1F2A2C',aksen:'#A3431F',kunci:['Hajar','Shafa','Marwah','tujuh'],y:.335},
+ build(tl){wIn(tl,JD,WAKTU.judul,{st:.08});},
+ frame(t){
+  const p=posisi(t),q=rata(t),z=lerp(1.3,1.03,E.io(seg(t,1.6,4.0)))+.05*E.s(seg(t,12.2,15));
+  const kx=-(q.x-505)*.16+nz(t*.35,1)*6,ky=lerp(-60,0,E.io(seg(t,1.6,4)))+nz(t*.35,2)*5;
+  tr(id('kam'),kx*.35,ky,z,0,540,1100);
+  tr(id('jauh'),kx*.1,0);tr(id('tanah'),kx*.35,0);tr(id('batu'),kx*1.1,0,1);
+  tr(id('mat'),0,nz(t*.4,5)*4,1+.02*Math.sin(t*1.6),0,520,330);
+  tr(id('aw1'),t*9-40,0);tr(id('aw2'),-t*7+40,0);tr(id('aw3'),t*13-70,0);
+  // lingkaran nama: melayang dan bergeser halus, tanpa pantulan atau gerak tubuh
+  const my=Math.sin(t*1.9)*5,jalan=Math.hypot(posisi(t+.04).x-posisi(t-.04).x,posisi(t+.04).y-posisi(t-.04).y)/.08;
+  tr(id('med'),p.x,p.y+my);tr(id('hal'),0,0,1+.05*Math.sin(t*2.4)+.16*E.out(seg(t,.2,.8))*(1-seg(t,.8,1.6)));
+  const b=id('bay');b.setAttribute('cx',p.x);b.setAttribute('cy',p.y+188);b.setAttribute('opacity',.2);
+  DB.forEach((e,i)=>{const h=posisi(t-.05*(i+1));e.setAttribute('cx',h.x);e.setAttribute('cy',h.y+176-i*2);e.setAttribute('r',Math.max(1,15-i*1.5));e.setAttribute('opacity',clamp(jalan/700)*.6*(1-i/8));});
+  const [u,v]=WAKTU.perjalanan[0],maju=E.s(seg(t,u,v));
+  JL.forEach(o=>{const on=t>=u?clamp((maju-o.k)*12+.2):0;o.e.setAttribute('opacity',.9*on);});
+  // riak lembut saat sampai, dan saat mencari dari Shafa
+  let r=-1;[WAKTU.shafa[1],WAKTU.shafa[1]+.65,...TIBA].forEach(x=>{if(t>=x&&t<x+.8)r=(t-x)/.8;});
+  RK.setAttribute('cx',p.x);RK.setAttribute('cy',p.y+my);RK.setAttribute('r',112+90*E.out(Math.max(0,r)));RK.setAttribute('stroke-width',r<0?0:10*(1-r));RK.setAttribute('opacity',r<0?0:.8*(1-r));
+  let gs=tiba(t,WAKTU.shafa[1]),gm=0;TIBA.forEach((x,i)=>{if(t>=x){if(i%2)gs=tiba(t,x);else gm=tiba(t,x);}});
+  tr(id('pS'),0,0,1,gs*5,200,1317);tr(id('pM'),0,0,1,gm*5,810,1317);
+  TIBA.forEach((x,i)=>{const e=id('n'+(i+1)),k=seg(t,x-.06,x+.34),cx=110+i*130,cy=1470+(i%2?-12:12);e.setAttribute('opacity',clamp(k*4));
+    tr(e,0,(1-E.out(k))*50+(t>x+.4?Math.sin(t*2.2+i*.8)*4:0),Math.max(.01,E.back(k)),0,cx,cy);});
+  const t7=TIBA[6];GL.forEach(o=>{const a=t-t7-.15-o.d,k=clamp(a/1.7);o.e.setAttribute('cx',o.x+Math.sin(a*4+o.d*20)*10);o.e.setAttribute('cy',1430-o.v*Math.max(0,a));o.e.setAttribute('r',o.r);o.e.setAttribute('opacity',a<0?0:.85*(1-k));});
+  PS.forEach(o=>{const x=((o.x+t*o.v)%1300)-110;o.e.setAttribute('cx',x);o.e.setAttribute('cy',o.y+Math.sin(t*1.2+o.f)*8);o.e.setAttribute('rx',o.w);o.e.setAttribute('opacity',.35+.2*Math.sin(t+o.f));});
+ }};
+grainOn(.1);
+</script>
+<script>
+/* ---------- boot: timeline, audio pratinjau, autoplay + loop, penggeser debug, API render ---------- */
+(function(){
+const DUR=SCENE.dur;const tl=gsap.timeline({paused:true});
+if(SCENE.build)SCENE.build(tl);tl.set({},{},DUR);
+window.AUDIO_PLAN=Object.assign({dur:DUR,vo:[],sfx:[],music:null,loops:[]},SCENE.audio||{});
+subSiapkan(SCENE.kata||window.KATA,SCENE.sub);
+const P=window.AUDIO_PLAN,EV=[];const A=src=>{const a=new Audio(src);a.preload='auto';return a;};
+P.vo.forEach(v=>EV.push({at:v.at,el:A(v.src),vol:v.vol??1}));
+if(P.music)EV.push({at:P.music.at||0,el:A(P.music.src),vol:Math.min(1,P.music.vol??.15),music:1});
+P.sfx.forEach(s=>EV.push({at:s.at,el:A(s.src),vol:Math.min(1,s.vol??.5)}));
+let live=false,lastT=0;const dbgOn=q.has('debug');
+function frame(t){SCENE.frame&&SCENE.frame(t);subFrame(t);grainFrame(t);}
+tl.eventCallback('onUpdate',()=>{const t=tl.time();frame(t);
+  if(live&&!tl.paused())EV.forEach(e=>{if(e.at>=lastT&&e.at<t&&t-e.at<.25){e.el.volume=e.vol;e.el.currentTime=0;e.el.play().catch(()=>{});}});
+  lastT=t;if(dbgOn){$('#dScrub').value=t/DUR*1000;$('#dClock').textContent=t.toFixed(2);}});
+const stopAudio=()=>EV.forEach(e=>e.el.pause());
+function start(){stopAudio();lastT=-1;live=true;tl.play(0);}
+tl.eventCallback('onComplete',()=>start());
+async function seek(t){live=false;tl.pause(t,true);frame(t);if(SCENE.siap)await SCENE.siap(t);}
+window.MF={W,H,RASIO,DURATION:DUR,tl,ready:false,seek,play:start};
+addEventListener('keydown',e=>{if(/^[rR]$/.test(e.key))start();if(e.code==='Space'){e.preventDefault();if(tl.paused())tl.play();else{tl.pause();stopAudio();}}});
+if(dbgOn){$('#dbg').style.display='flex';const sc=$('#dScrub');sc.addEventListener('input',()=>{live=false;stopAudio();tl.pause();tl.time(sc.value/1000*DUR);frame(tl.time());});$('#dPlay').onclick=()=>{if(tl.paused()){live=true;lastT=tl.time();tl.play();}else{tl.pause();stopAudio();}};}
+const muatAwal=SCENE.muat?Promise.resolve(SCENE.muat()):Promise.resolve();
+Promise.all([document.fonts.ready,muatAwal]).then(()=>new Promise(r=>setTimeout(r,80))).then(()=>{
+  try{tl.pause(0,true);frame(0);}catch(err){__errs.push('frame(0): '+String(err&&err.stack||err));}window.MF.ready=true;
+  if(q.has('t')){seek(parseFloat(q.get('t'))||0);return;}
+  if(q.has('clean'))return;
+  const probe=EV.find(e=>e.music)||EV[0];if(!probe){start();return;}
+  probe.el.volume=0;probe.el.play().then(()=>{probe.el.pause();start();}).catch(()=>{const go=()=>{removeEventListener('pointerdown',go);removeEventListener('keydown',go);start();};addEventListener('pointerdown',go);addEventListener('keydown',go);});
+});
+})();
+</script>
+</body>
+</html>
