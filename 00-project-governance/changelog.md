@@ -73,13 +73,10 @@ Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog
 ## 2026-12-20 (katalog kurikulum tauhid)
 
 ### Ditambahkan
-- `04-content-strategy/tauhid-curriculum-catalog.md` (CST-005) 0.1.0: 30 topik KT-01 sampai KT-30 dari kurikulum tauhid dan rukun iman, dengan label usia 6–7 atau 8–10, pilar P1–P6, lima fase, penanda [Q]/[H]/[T]/[P], tanda tumpang tindih dengan CST-002, dan tanda tinjauan U+K atau K. Hanya katalog, belum ada outline atau story card. `evidence_status: hypothesis` karena ayat belum diverifikasi ulang di repository.
-- Prefiks ID `KT-` di `naming-conventions.md`.
-- DEC-022. OD-19, OD-20, OD-21.
+- `08-research/quran-stories-mapping.md` (RSC-002) 0.1.0 — daftar pemetaan 50 baris kisah Al-Qur'an ke pilar P1–P6, dengan usia, sensitivitas, cek tumpang tindih dengan CST-002, dan daftar kisah BPK/tunda. Hanya daftar, bukan outline atau naskah.
 
 ### Diubah
-- `story-catalog.md` (CST-002) 0.1.1 dan `content-pillars.md` (CST-001) 0.1.1: rujukan silang ke CST-005. Isi tidak berubah.
-- `README.md` 0.1.1, `roadmap.md` 0.1.1: menyebut katalog baru.
+- `04-content-strategy/story-catalog.md` (CST-002) 0.1.0 → 0.2.0 — ditambahkan 29 kandidat kisah Qur'ani (P1-S06 dst.), Kategori A, status `idea`, atas permintaan founder. 30 cerita awal, lima prioritas, dan skor tidak diubah. Kisah BPK/Tunda belum diberi ID.
 
 ## 2026-12-20 (GitHub)
 

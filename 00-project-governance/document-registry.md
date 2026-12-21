@@ -48,8 +48,8 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | EDT-002 | Authenticity Checklist | `03-islamic-editorial/authenticity-checklist.md` | draft | 0.1.0 |
 | EDT-003 | Narrative Boundaries | `03-islamic-editorial/narrative-boundaries.md` | draft | 0.1.0 |
 | EDT-004 | Child Safety Guidelines | `03-islamic-editorial/child-safety-guidelines.md` | draft | 0.1.0 |
-| CST-001 | Content Pillars | `04-content-strategy/content-pillars.md` | draft | 0.1.1 |
-| CST-002 | Story Catalog | `04-content-strategy/story-catalog.md` | draft | 0.1.1 |
+| CST-001 | Content Pillars | `04-content-strategy/content-pillars.md` | draft | 0.1.0 |
+| CST-002 | Story Catalog | `04-content-strategy/story-catalog.md` | draft | 0.2.0 |
 | CST-003 | Storytelling Framework | `04-content-strategy/storytelling-framework.md` | draft | 0.1.0 |
 | CST-004 | Editorial Calendar | `04-content-strategy/editorial-calendar.md` | draft | 0.1.0 |
 | CST-005 | Katalog Kurikulum Tauhid dan Rukun Iman | `04-content-strategy/tauhid-curriculum-catalog.md` | draft | 0.1.0 |
@@ -99,6 +99,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | TPL-009 | Fiction Story Template (Category C) | `07-templates/fiction-story-template.md` | draft | 0.1.0 |
 | TPL-010 | Changelog Entry Template | `07-templates/changelog-entry-template.md` | draft | 0.1.0 |
 | RSC-001 | Source Index | `08-research/sources/source-index.md` | draft | 0.1.0 |
+| RSC-002 | Pemetaan Kisah Al-Qur'an ke Content Pillar | `08-research/quran-stories-mapping.md` | draft | 0.1.0 |
 | RSC-002 | Audience Research | `08-research/audience/README.md` | placeholder | 0.1.0 |
 | RSC-003 | Competitor Research | `08-research/competitors/README.md` | placeholder | 0.1.0 |
 
