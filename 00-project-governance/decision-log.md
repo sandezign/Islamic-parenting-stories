@@ -3,9 +3,9 @@ id: GOV-002
 title: Decision Log
 type: governance
 status: active
-version: 0.5.0
+version: 0.6.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - governance
@@ -56,5 +56,6 @@ Catatan keputusan yang sudah diambil. Keputusan yang belum diambil ada di `open-
 | DEC-022 | 2026-12-20 | Nama seri diganti menjadi *Satu Kisah, Satu Kebaikan*, menggantikan DEC-009. Hubungannya dengan nama brand masih OD-01. | Pesan founder | aktif |
 | DEC-023 | 2026-12-20 | Nabi, sahabat, dan tokoh riwayat boleh tampil sebagai tulisan nama, bukan karakter. Melengkapi DEC-012, yang tetap berlaku. Rincian di `02-brand-system/illustration-guidelines.md`. | Pesan founder | aktif |
 | DEC-024 | 2026-12-20 | Lingkaran nama Arab hanya untuk nabi dan istri nabi. Sahabat digambar dari belakang tanpa wajah dengan nama Latin. Tokoh umum tanpa nama digambar dengan wajah sederhana. Penggambaran sahabat perlu ditanyakan ke peninjau agama. | Pesan founder | aktif |
+| DEC-025 | 2026-12-20 | Kurikulum 30 kisah tauhid dan rukun iman ditambahkan sebagai katalog terpisah `tauhid-curriculum-catalog.md` (CST-005), bukan digabung ke `story-catalog.md`. Tiap topik diberi label usia (6–7 atau 8–10), dipetakan ke pilar P1–P6 dengan lima fase sebagai label tambahan, tumpang tindih dengan katalog lama ditandai, topik berat ditandai perlu tinjauan ulama dan child-safety. Isi hanya katalog, belum outline. DEC-002 (audiens 6–8 tahun) tidak diubah. Semula bernomor DEC-022 di `main`, dinomori ulang 2026-12-21. | Pesan founder di thread "Tambah katalog kurikulum tauhid 30 kisah" | aktif |
 
 **Catatan sumber:** DEC-001 sampai DEC-006 diambil dari handover Step 1. DEC-007 sampai DEC-014 diambil dari dokumen Fase 1–5 dan catatan kerja; teks persetujuan asli untuk Fase 1–4 ada di project lama dan tidak dibaca ulang saat log ini dibuat.

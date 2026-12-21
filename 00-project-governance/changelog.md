@@ -3,9 +3,9 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.10.0
+version: 0.11.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - governance
@@ -20,6 +20,12 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-21 (penggabungan dengan GitHub)
+
+### Diubah
+- Perubahan lokal (video Zamzam, nama seri, aturan tokoh) digabung dengan `main` (katalog kurikulum tauhid).
+- Keputusan katalog kurikulum tauhid dinomori ulang dari DEC-022 menjadi **DEC-025**, karena dua salinan kerja memakai DEC-022 pada waktu yang sama. DEC-022 tetap untuk nama seri. Isi kedua keputusan tidak berubah.
 
 ## 2026-12-20 (cara menampilkan tokoh)
 
@@ -80,6 +86,17 @@ Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog
 - `06-stories/P1-S01-air-di-lembah-kering/short-video.md` 0.2.0 → 0.3.0: 12 adegan, ±94 detik. Hajar diperkenalkan, istilah dijelaskan, adegan sa'i dipindah ke setelah air memancar, penanda masa kini dan pesan rasa aman ditambahkan. Status kembali ke `draft` sampai ditinjau ulang.
 - `qa-review.md` (0.3.0) dan `story-card.md` (0.2.1) di folder yang sama: catatan revisi, durasi, dan versi.
 - `05-production/short-video-guidelines.md` 0.1.0 → 0.1.1: durasi dan jumlah kata video Zamzam.
+
+## 2026-12-20 (katalog kurikulum tauhid)
+
+### Ditambahkan
+- `04-content-strategy/tauhid-curriculum-catalog.md` (CST-005) 0.1.0: 30 topik KT-01 sampai KT-30 dari kurikulum tauhid dan rukun iman, dengan label usia 6–7 atau 8–10, pilar P1–P6, lima fase, penanda [Q]/[H]/[T]/[P], tanda tumpang tindih dengan CST-002, dan tanda tinjauan U+K atau K. Hanya katalog, belum ada outline atau story card. `evidence_status: hypothesis` karena ayat belum diverifikasi ulang di repository.
+- Prefiks ID `KT-` di `naming-conventions.md`.
+- DEC-025. OD-19, OD-20, OD-21.
+
+### Diubah
+- `story-catalog.md` (CST-002) 0.1.1 dan `content-pillars.md` (CST-001) 0.1.1: rujukan silang ke CST-005. Isi tidak berubah.
+- `README.md` 0.1.1, `roadmap.md` 0.1.1: menyebut katalog baru.
 
 ## 2026-12-20 (GitHub)
 
