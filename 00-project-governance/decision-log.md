@@ -3,9 +3,9 @@ id: GOV-002
 title: Decision Log
 type: governance
 status: active
-version: 0.3.0
+version: 0.4.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - governance
@@ -54,5 +54,6 @@ Catatan keputusan yang sudah diambil. Keputusan yang belum diambil ada di `open-
 | DEC-020 | 2026-12-20 | Usulan arsitektur Step 2 disetujui ("Buat strukturnya"): nama berkas deskriptif tanpa prefiks dengan ID di frontmatter, empat dokumen Step 1 dibagi menjadi enam berkas (FND-004 dan BRD-002 baru), satu berkas `short-video.md` per cerita, dan folder 05–08 serta 99-archive. | Pesan founder, menjawab STEP-2-PROPOSAL | aktif |
 | DEC-021 | 2026-12-20 | Repository disimpan di GitHub privat `sandezign/islamic-parenting-stories` (branch `main`). Folder di channel islamic-stories tetap ada sebagai salinan kerja. Menutup OD-16. | Pesan founder (tautan repository) | aktif |
 | DEC-022 | 2026-12-20 | Kurikulum 30 kisah tauhid dan rukun iman ditambahkan sebagai katalog terpisah `tauhid-curriculum-catalog.md` (CST-005), bukan digabung ke `story-catalog.md`. Tiap topik diberi label usia (6–7 atau 8–10), dipetakan ke pilar P1–P6 dengan lima fase sebagai label tambahan, tumpang tindih dengan katalog lama ditandai, topik berat ditandai perlu tinjauan ulama dan child-safety. Isi hanya katalog, belum outline. DEC-002 (audiens 6–8 tahun) tidak diubah. | Pesan founder di thread "Tambah katalog kurikulum tauhid 30 kisah" | aktif |
+| DEC-023 | 2026-12-21 | `equran.id` (Al-Quran API v2, yang menyatakan "Sumber data Al-Quran: Kementerian Agama Republik Indonesia") boleh dipakai agen sebagai sumber bacaan terjemahan Kemenag, dengan label **VO**, bukan VQ. Teks Arab dicocokkan dengan `api.quran.com` atau `api.alquran.cloud`. Satu atau dua ayat dicek manusia di `quran.kemenag.go.id` sebelum kutipan masuk naskah. VQ hanya bila teks terbaca langsung dari situs Kemenag. Edisi terjemahan dari `api.alquran.cloud` dan `api.quran.com` tidak dipakai sebagai kutipan. Menutup OD-26. Tidak mengubah DEC-007 (terjemahan tetap Kemenag). | Pesan founder: "Setujui, lanjut OD-26 dan uji P1-S04" | aktif |
 
 **Catatan sumber:** DEC-001 sampai DEC-006 diambil dari handover Step 1. DEC-007 sampai DEC-014 diambil dari dokumen Fase 1–5 dan catatan kerja; teks persetujuan asli untuk Fase 1–4 ada di project lama dan tidak dibaca ulang saat log ini dibuat.

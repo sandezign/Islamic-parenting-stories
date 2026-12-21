@@ -3,7 +3,7 @@ id: PRD-005
 title: Agent Workflow Proposal
 type: production
 status: draft
-version: 0.3.0
+version: 0.4.0
 created: 2026-12-21
 updated: 2026-12-21
 owner: founder
@@ -109,7 +109,11 @@ Uji memakai agen umum yang diperintahkan mengikuti berkas definisi, dengan kelua
 
 **Uji `repo-keeper` (mode audit, 2026-12-21):** menemukan lima ketidaksesuaian administratif (definisi agen belum di registry karena OD-23, duplikasi OD di dokumen ini, format daftar, penomoran versi, format entri changelog) dan menahan diri dari tiga perbaikan di luar wewenangnya. Definisinya diperjelas untuk berkas `.claude/`, aturan versi, penamaan entri changelog, dan batas mengedit dokumen usulan.
 
-**Belum teruji:** jalur sukses `story-researcher` (sumber terbaca penuh dan status `sources-verified`), dan `repo-keeper` dalam mode memperbaiki.
+**Uji jalur sukses `story-researcher` pada P1-S04 (2026-12-21, setelah DEC-023):** tidak tercapai. Agen gagal membaca `equran.id` dan `api.quran.com` dengan galat `ENOTFOUND`, padahal dari sesi utama ketiganya terbaca (HTTP 200) lewat `curl`. Sebabnya `WebFetch` tidak memakai jalur proxy sesi, sedangkan agen tidak punya Bash. Hasilnya tetap benar menurut definisi: semua PV, fakta riwayat kosong, `evidence_status: hypothesis`, status `researching`. Perilaku menahan diri teruji lagi, jalur sukses belum.
+
+Temuan definisi dari uji: nomor bagian baru di `source-index.md` bertabrakan dengan bagian "Cara menambah entri" (RSC-001 bagian 3); TPL-004 tidak punya bagian "Dikeluarkan" dan "Cek manusia"; belum ada aturan penilaian `sensitivity` bila teks belum terbaca; WebFetch merangkum lewat model, jadi bukan teks kata per kata.
+
+**Belum teruji:** jalur sukses `story-researcher`, dan `repo-keeper` dalam mode memperbaiki.
 
 ## 3. Asumsi
 

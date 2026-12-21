@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.5.2
+version: 0.5.3
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -20,6 +20,21 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-21 (OD-26 dan uji jalur sukses)
+
+### Keputusan
+- DEC-023: `equran.id` boleh dipakai agen sebagai sumber bacaan terjemahan Kemenag dengan label VO, dengan cek manusia atas satu atau dua ayat di `quran.kemenag.go.id`. Menutup OD-26. Pesan founder.
+
+### Diubah
+- `decision-log.md` (GOV-002) 0.3.0 → 0.4.0: DEC-023.
+- `open-decisions.md` (GOV-005) 0.5.0 → 0.6.0: OD-26 ditambahkan dan ditutup; OD-24 dipersempit ke hadis.
+- `.claude/agents/story-researcher.md`: urutan sumber Qur'an (Kemenag, lalu equran.id berlabel VO), aturan cek manusia, dan larangan memakai terjemahan alquran.cloud dan quran.com sebagai kutipan.
+- `05-production/agent-workflow-proposal.md` (PRD-005) 0.3.0 → 0.4.0: hasil uji jalur sukses. Tidak tercapai karena `WebFetch` agen tidak terjangkau proxy.
+- `document-registry.md` (GOV-004) 0.2.4 → 0.2.5, `changelog.md` (GOV-003) 0.5.2 → 0.5.3.
+
+### Status cerita
+- Tidak ada perubahan. Folder P1-S04 belum dibuat di repo.
 
 ## 2026-12-21 (audit repo-keeper)
 
