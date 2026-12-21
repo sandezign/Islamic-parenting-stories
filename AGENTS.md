@@ -61,8 +61,8 @@ Aturan proyek ada di `PROJECT_INSTRUCTIONS.md`. Berkas ini hanya menjelaskan car
 | Jenis pekerjaan | Tempat |
 |---|---|
 | Cerita baru | `06-stories/{story-id}-{slug}/` dari template TPL-003 sampai TPL-008 |
-| Naskah video, storyboard, dan aset video | `09-video/{story-id}-{slug}/`, lihat `09-video/README.md` |
 | Cerita fiksi | Sama, dengan TPL-009 |
+| Naskah video, storyboard, dan aset video | `09-video/{story-id}-{slug}/`, lihat `09-video/README.md` |
 | Catatan sumber | `08-research/sources/source-index.md` |
 | Riset audiens atau pesaing | `08-research/audience/`, `08-research/competitors/` |
 | Usulan perubahan strategi | Dokumen usulan baru, lalu minta persetujuan. Jangan langsung mengubah dokumen fondasi. |

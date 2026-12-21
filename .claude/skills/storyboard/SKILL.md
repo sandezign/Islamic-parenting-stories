@@ -14,7 +14,7 @@ Baca `09-video/README.md`, `09-video/P1-S01-air-di-lembah-kering/gaya.md`, `illu
 2. **Periksa naskah** dengan agent `pemeriksa-kisah`, lalu perbaiki. Gambar dibuat setelah naskah lolos, supaya tidak dikerjakan dua kali.
 3. **Gambar.** Buat `09-video/{folder-cerita}/sumber/{slug}.py`. Contoh terbaru: `09-video/P4-S02-sepatu-penuh-air/sumber/sepatu.py`. Pakai ulang fungsi di `09-video/_bersama/`. Hewan dan tokoh yang bisa dipakai lagi ditaruh di sana.
 4. **Potret** dengan `python3 09-video/_bersama/potret_storyboard.py 09-video/{folder-cerita}`. Lihat sendiri hasilnya.
-5. **Periksa gambar** dengan agent `pemeriksa-visual`, perbaiki, lalu potret ulang. Paling banyak tiga putaran.
+5. **Periksa gambar.** Kirim tiga agent `pemeriksa-visual` sekaligus, masing-masing empat adegan (1–4, 5–8, 9–12), lalu gabungkan temuannya. Perbaiki, lalu potret ulang. Paling banyak tiga putaran.
 6. **BERHENTI.** Kirim `storyboard.png`, sebut hal yang belum pasti, dan minta persetujuan.
 7. **Setelah disetujui.** Ubah status di naskah menjadi disetujui beserta tanggalnya, salin naskah ke `short-video.md`, dan catat di `qa-review.md` serta `changelog.md`.
 

@@ -5,6 +5,7 @@ __pycache__/
 # Hasil video besar dan versi lama hanya disimpan di laptop
 09-video/**/*.mp4
 09-video/**/_simpanan/
+09-video/**/.adegan/
 09-video/**/.potret/
 09-video/**/.riwayat/
 09-video/**/lembar.jpg

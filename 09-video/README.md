@@ -46,6 +46,8 @@ python3 09-video/_bersama/board3.py
 python3 09-video/_bersama/potret_storyboard.py 09-video/P5-S04-teka-teki-pohon-kurma
 ```
 
+Perintah itu juga membuat gambar besar per adegan di `.adegan/` untuk agent `pemeriksa-visual`. Butuh Google Chrome dan ffmpeg.
+
 ## Hal yang perlu diketahui
 
 - **`naskah.md` pohon kurma dan sepatu ditulis oleh skripnya.** Ubah naskah di `sumber/*.py`. Perubahan langsung di `naskah.md` akan tertimpa.
