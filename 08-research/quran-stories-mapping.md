@@ -232,5 +232,5 @@ Tidak ada yang dibuang. Tabel ini memuat bagian yang berat dan saran penanganann
 
 - Founder memilih kandidat mana yang dilanjutkan (29 kandidat sudah ada di CST-002 versi 0.2.0 dengan ID P#-S06 dst.) dan apakah kisah BPK perlu ID.
 - Untuk kisah terpilih: baca teks Kemenag per ayat, buat `research.md` (template TPL-005), lalu `story-card.md`.
-- Tentukan bagaimana BPK ditangani: tinjauan ulama (OD-04) sebelum ada cerita BPK yang terbit.
+- Tentukan bagaimana BPK ditangani: tinjauan child-safety sebelum ada cerita BPK yang terbit; tinjauan ulama opsional (DEC-027).
 - Usulan keputusan terbuka baru: apakah kisah dengan ayat yang diperselisihkan penafsirannya (QSM-056, QSM-061, Sulaiman dan kuda) boleh masuk Kategori A.

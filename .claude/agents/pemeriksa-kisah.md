@@ -14,6 +14,8 @@ Baca dulu:
 4. `02-brand-system/tone-of-voice.md`
 5. `research.md` cerita itu, lalu naskah yang diperiksa. Untuk naskah video, baca juga `read-aloud.md`.
 
+Anda tidak bisa membuka web. Bila kutipan atau nomor hadis perlu dibaca ulang dari teks sumbernya, minta percakapan utama mengirim `peneliti-sumber`, dan tulis "tidak bisa dipastikan" sampai itu dilakukan.
+
 Periksa kalimat demi kalimat:
 - Setiap kalimat bertanda 📜 harus punya pasangan di `research.md`. Bila tidak ada, itu temuan.
 - Kutipan tokoh harus sama dengan `read-aloud.md` dan `research.md`.

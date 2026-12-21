@@ -3,7 +3,7 @@ id: GOV-004
 title: Document Registry
 type: governance
 status: active
-version: 0.2.3
+version: 0.2.4
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -25,16 +25,16 @@ Daftar semua dokumen di repository, kecuali `99-archive/`, `CLAUDE.md`, `.claude
 |---|---|---|---|---|
 | GOV-001 | Project Roadmap | `00-project-governance/roadmap.md` | draft | 0.2.0 |
 | GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.8.0 |
-| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.14.0 |
-| GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.2.3 |
-| GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.4.0 |
+| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.15.0 |
+| GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.2.4 |
+| GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.6.0 |
 | GOV-006 | Metadata Schema | `00-project-governance/standards/metadata-schema.md` | draft | 0.2.0 |
 | GOV-007 | Naming Conventions | `00-project-governance/standards/naming-conventions.md` | draft | 0.1.2 |
 | GOV-008 | Versioning Standards | `00-project-governance/standards/versioning.md` | draft | 0.1.0 |
 | GOV-009 | Content Lifecycle | `00-project-governance/standards/content-lifecycle.md` | draft | 0.2.0 |
 | GOV-010 | Repository Maintenance | `00-project-governance/standards/repository-maintenance.md` | draft | 0.1.0 |
 | GOV-011 | Project Instructions | `PROJECT_INSTRUCTIONS.md` | draft | 0.2.0 |
-| GOV-012 | Agent Operating Procedure | `AGENTS.md` | draft | 0.2.0 |
+| GOV-012 | Agent Operating Procedure | `AGENTS.md` | draft | 0.3.0 |
 | GOV-013 | README | `README.md` | draft | 0.1.3 |
 | GOV-014 | Pre-Mortem Alur Produksi | `00-project-governance/pre-mortem-alur-produksi.md` | draft | 0.2.0 |
 | FND-001 | Vision, Mission & Goals | `01-foundation/vision-mission.md` | draft-reconstructed | 0.2.0 |
@@ -59,6 +59,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`, `CLAUDE.md`, `.claude
 | PRD-003 | Audio Guidelines | `05-production/audio-guidelines.md` | draft | 0.1.0 |
 | PRD-004 | Publishing Checklist | `05-production/publishing-checklist.md` | draft | 0.2.0 |
 | PRD-005 | Folder Video | `09-video/README.md` | draft | 0.1.0 |
+| PRD-006 | Agent Workflow Proposal | `05-production/agent-workflow-proposal.md` | draft | 0.4.0 |
 | P1-S01 | Air yang Memancar di Lembah Kering | `06-stories/P1-S01-air-di-lembah-kering/story-card.md` | editorial-reviewed | 0.2.6 |
 | P1-S01-OL | Story Outline | `06-stories/P1-S01-air-di-lembah-kering/outline.md` | superseded | 0.1.0 |
 | P1-S01-QA | QA Review | `06-stories/P1-S01-air-di-lembah-kering/qa-review.md` | editorial-reviewed | 0.3.4 |

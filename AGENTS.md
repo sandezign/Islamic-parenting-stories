@@ -3,7 +3,7 @@ id: GOV-012
 title: Agent Operating Procedure
 type: governance
 status: draft
-version: 0.2.0
+version: 0.3.0
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -75,6 +75,7 @@ Aturan proyek ada di `PROJECT_INSTRUCTIONS.md`. Berkas ini hanya menjelaskan car
 | `peneliti-sumber` | Mencari dan mencocokkan ayat atau hadis | Tidak |
 | `pemeriksa-kisah` | Mencocokkan naskah dengan riset dan aturan | Tidak |
 | `pemeriksa-visual` | Memeriksa gambar storyboard dan adegan | Tidak |
+| `repo-keeper` | Merapikan frontmatter, versi, registry, dan changelog | Hanya administrasi |
 
 Yang membuat tidak meloloskan karyanya sendiri. Hasil pemeriksaan agent bukan tinjauan ulama.
 
