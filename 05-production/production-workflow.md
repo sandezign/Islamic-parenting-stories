@@ -3,7 +3,7 @@ id: PRD-001
 title: Production Workflow
 type: production
 status: draft
-version: 0.2.0
+version: 0.3.0
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -35,7 +35,7 @@ evidence_status: strategy-decision
 | 4 | Naskah video pendek | `short-video.md` | `draft` | Kutipan sama dengan `read-aloud.md` |
 | 5 | Storyboard | `short-video.md`, `09-video/` | `draft` | — |
 | 6 | Tinjauan editorial | `qa-review.md` | `editorial-reviewed` | Lolos `authenticity-checklist.md` |
-| 7 | Tinjauan ulama | `qa-review.md` | `scholar-reviewed` | Proses OD-04 (belum diputuskan) |
+| 7 | Tinjauan ulama (opsional) | `qa-review.md` | `scholar-reviewed` | Tidak menahan tahap lain (DEC-027) |
 | 8 | Persetujuan founder | `story-card.md` | `approved` | Founder setuju, versi 1.0.0 |
 | 9 | Produksi | `09-video/` | `in-production` | — |
 | 10 | QA sebelum unggah | `publishing-checklist.md` | — | Semua butir tercentang |
@@ -52,7 +52,7 @@ Status lengkap dan definisinya ada di `00-project-governance/standards/content-l
 | `/produksi` | 9–10 | `pemeriksa-visual` | Setelah video jadi |
 
 - `/cerita` meninjau cerita dibacakan sebelum video dibuat. Naskah dan gambar video diperiksa lagi di `/storyboard`.
-- `/produksi` terkunci sampai tahap 7 dan 8 selesai (DEC-026).
+- `/produksi` terkunci sampai tahap 8 selesai dan storyboard disetujui. Tahap 7 boleh dilewati (DEC-027).
 - `/posisi` menampilkan status semua cerita.
 
 ## 3. Cara kerja Fase 1–5 dibandingkan dengan alur ini

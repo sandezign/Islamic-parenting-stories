@@ -12,8 +12,9 @@ disable-model-invocation: true
 Periksa sebelum melakukan apa pun:
 
 1. `lifecycle` di `story-card.md` adalah `approved`.
-2. `scholar_review` di `story-card.md` berisi nama peninjau dan tanggal.
-3. Storyboard di `naskah.md` ditandai disetujui founder.
+2. Storyboard di `naskah.md` ditandai disetujui founder.
+
+Tinjauan ulama opsional dan bukan syarat (DEC-027).
 
 Bila salah satu belum terpenuhi, **berhenti**. Sebutkan yang kurang. Jangan mengubah status supaya gerbang terbuka, dan jangan menawarkan versi draf (DEC-026).
 

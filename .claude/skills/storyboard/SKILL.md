@@ -20,4 +20,4 @@ Baca `09-video/README.md`, `09-video/P1-S01-air-di-lembah-kering/gaya.md`, `illu
 
 Sebelum merevisi storyboard yang sudah pernah ditunjukkan, simpan versi lamanya di `_simpanan/{tanggal}-storyboard-{n}/`.
 
-Tahap ini adalah batas akhir sebelum tinjauan ulama. Jangan membuat gerak atau suara di sini.
+Tahap ini adalah batas akhir sebelum persetujuan founder. Jangan membuat gerak atau suara di sini.

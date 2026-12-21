@@ -21,7 +21,7 @@ evidence_status: verified-source
 # P4-S02 — Tinjauan Mutu
 
 **Tinjauan editorial:** 19 Desember 2026, tinjauan mutu Fase 5 oleh AI dengan membaca sumber daring.
-**Tinjauan ulama:** belum dilakukan (menunggu OD-04).
+**Tinjauan ulama:** belum dilakukan (opsional, DEC-027).
 **Persetujuan founder untuk terbit:** belum.
 
 ## 1. Checklist (laporan Fase 5 bagian 4)
@@ -61,6 +61,5 @@ Tidak ada catatan terbuka khusus untuk cerita ini.
 
 ## 5. Langkah sebelum terbit
 
-- [ ] Tinjauan ulama sesuai proses OD-04.
 - [ ] Founder menyetujui naskah (status menjadi `approved`, versi 1.0.0).
 - [ ] Cek sebelum unggah (`05-production/publishing-checklist.md`).

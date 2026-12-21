@@ -3,9 +3,9 @@ id: PRD-004
 title: Publishing Checklist
 type: production
 status: draft
-version: 0.1.1
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - production
@@ -29,7 +29,6 @@ Dipakai sebelum setiap konten diunggah. Satu cerita hanya boleh terbit bila stat
 ## 1. Status
 
 - [ ] Status cerita di `story-card.md` adalah `approved`.
-- [ ] Tinjauan ulama sudah dilakukan sesuai proses yang diputuskan di OD-04.
 - [ ] Versi naskah yang diproduksi sama dengan versi yang disetujui.
 
 ## 2. Video (Fase 5)
@@ -44,7 +43,7 @@ Dipakai sebelum setiap konten diunggah. Satu cerita hanya boleh terbit bila stat
 
 ## 3. Caption dan unggahan
 
-- [ ] Caption tidak memuat klaim "ditinjau ulama" kecuali proses OD-04 sudah berjalan untuk cerita ini.
+- [ ] Caption tidak memuat klaim "ditinjau ulama" kecuali tinjauan itu benar dilakukan untuk cerita ini dan dicatat di `scholar_review`.
 - [ ] Caption tidak memakai kata "dongeng" untuk Kategori A dan B.
 - [ ] Cerita Kategori C diberi label fiksi yang jelas.
 - [ ] Tagar seri dipakai sesuai keputusan nama seri.

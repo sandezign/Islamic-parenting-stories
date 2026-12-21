@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.12.0
+version: 0.14.0
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -20,6 +20,34 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-21 (tinjauan ulama opsional)
+
+### Keputusan
+- DEC-027: tinjauan ulama opsional dan tidak menjadi syarat tahap mana pun.
+
+### Diubah
+- `00-project-governance/decision-log.md`
+- `00-project-governance/open-decisions.md`
+- `00-project-governance/standards/content-lifecycle.md`
+- `00-project-governance/roadmap.md`
+- `05-production/production-workflow.md`
+- `05-production/publishing-checklist.md`
+- `PROJECT_INSTRUCTIONS.md`
+- `03-islamic-editorial/source-policy.md`
+- `03-islamic-editorial/authenticity-checklist.md`
+- `04-content-strategy/tauhid-curriculum-catalog.md`
+- `01-foundation/brand-positioning.md`
+- `01-foundation/vision-mission.md`
+- `07-templates/qa-review-template.md`
+- `00-project-governance/standards/metadata-schema.md`
+- `00-project-governance/pre-mortem-alur-produksi.md`
+- `/produksi`, `/posisi`, `/storyboard`, dan lima `qa-review.md`: gerbang tinjauan ulama dihapus.
+
+## 2026-12-21 (pre-mortem alur produksi)
+
+### Ditambahkan
+- `00-project-governance/pre-mortem-alur-produksi.md` (GOV-014) 0.1.0: risiko alur produksi dan target Ramadan 2027. Usulan, belum diputuskan founder.
 
 ## 2026-12-21 (alur agent dan folder video)
 

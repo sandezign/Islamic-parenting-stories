@@ -3,9 +3,9 @@ id: TPL-008
 title: QA Review Template
 type: template
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - template
@@ -23,7 +23,7 @@ evidence_status: editorial-judgement
 # P0-S00 — Tinjauan Mutu
 
 **Tinjauan editorial:** tanggal, oleh
-**Tinjauan ulama:** status (OD-04)
+**Tinjauan ulama (opsional):** status
 **Persetujuan founder untuk terbit:** belum / tanggal
 
 ## 1. Checklist
@@ -39,6 +39,5 @@ evidence_status: editorial-judgement
 
 ## 4. Langkah sebelum terbit
 
-- [ ] Tinjauan ulama.
 - [ ] Persetujuan founder.
 - [ ] `publishing-checklist.md`.

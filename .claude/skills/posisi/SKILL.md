@@ -14,4 +14,4 @@ Hanya membaca. Jangan mengubah berkas.
 
 Bedakan naskah awal di `short-video.md` (ada untuk semua cerita pilot) dari naskah video terbaru di `09-video/`.
 
-Tampilkan satu tabel: cerita, status, naskah video, storyboard, video, dan langkah berikutnya. Sebut cerita dengan judulnya. Setelah tabel, tulis satu saran langkah berikutnya dan hal yang menunggu keputusan pengguna. Setelah storyboard disetujui, langkah berikutnya adalah tinjauan ulama, bukan produksi (DEC-026). Bila status di berkas saling bertentangan, tampilkan pertentangannya, jangan pilih salah satu diam-diam.
+Tampilkan satu tabel: cerita, status, naskah video, storyboard, video, dan langkah berikutnya. Sebut cerita dengan judulnya. Setelah tabel, tulis satu saran langkah berikutnya dan hal yang menunggu keputusan pengguna. Setelah storyboard disetujui, langkah berikutnya adalah persetujuan founder, lalu produksi (DEC-027). Tinjauan ulama opsional. Bila status di berkas saling bertentangan, tampilkan pertentangannya, jangan pilih salah satu diam-diam.

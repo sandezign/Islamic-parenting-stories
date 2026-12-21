@@ -3,9 +3,9 @@ id: GOV-006
 title: Metadata Schema
 type: governance
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - governance
@@ -54,7 +54,7 @@ editorial_review:
   date: 2026-12-19
   by: "AI (Fase 5)"
 scholar_review:
-  status: not-started       # menunggu OD-04
+  status: not-started       # opsional (DEC-027)
   reviewer: null
   date: null
 age_range: "6-8"

@@ -3,7 +3,7 @@ id: GOV-011
 title: Project Instructions
 type: governance
 status: draft
-version: 0.1.4
+version: 0.2.0
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -51,7 +51,8 @@ Semua keputusan aktif ada di `00-project-governance/decision-log.md`. Yang palin
 | Nabi dan istri nabi tampil sebagai lingkaran nama Arab | DEC-023, DEC-024 |
 | Sahabat hanya dari belakang, tokoh umum boleh berwajah sederhana | DEC-024 |
 | Penanda 📜 dan 💬, tanpa dialog karangan | DEC-013 |
-| Video disimpan di `09-video/`, dan berhenti di storyboard sampai tinjauan ulama selesai | DEC-026 |
+| Video disimpan di `09-video/` | DEC-026 |
+| Tinjauan ulama opsional, bukan syarat tahap mana pun | DEC-027 |
 
 ## 3. Keaslian Islam
 
@@ -69,7 +70,7 @@ Semua konten harus sesuai untuk anak 6–8 tahun. Aturan lengkap: `03-islamic-ed
 
 ## 5. Alur produksi dan gerbang persetujuan
 
-Riset dan verifikasi → outline → cerita dibacakan → naskah video → storyboard → tinjauan editorial → tinjauan ulama → persetujuan founder → produksi → QA → publikasi.
+Riset dan verifikasi → outline → cerita dibacakan → naskah video → storyboard → tinjauan editorial → persetujuan founder → produksi → QA → publikasi.
 
 Rincian: `05-production/production-workflow.md`. Status: `00-project-governance/standards/content-lifecycle.md`.
 
@@ -86,7 +87,7 @@ Rincian: `05-production/production-workflow.md`. Status: `00-project-governance/
 - Bedakan **fakta**, **asumsi**, **rekomendasi**, dan **keputusan terbuka**. Pakai label [KEPUTUSAN-F], [KEPUTUSAN-P], [ASUMSI], [REKOMENDASI], [TERBUKA].
 - Jangan mengklaim sesuatu sudah dibuat, ditinjau, atau disetujui bila belum.
 - Jangan menulis klaim pemimpin pasar, satu-satunya, atau terbaik.
-- Jangan menulis "ditinjau ulama" sebelum proses OD-04 berjalan.
+- Jangan menulis "ditinjau ulama" kecuali tinjauan itu benar dilakukan untuk cerita tersebut.
 - Gaya bahasa: `02-brand-system/tone-of-voice.md`.
 
 ## 7. Keputusan terbuka
