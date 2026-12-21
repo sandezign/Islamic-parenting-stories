@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.5.0
+version: 0.5.1
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -24,6 +24,7 @@ Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog
 ## 2026-12-21 (hasil uji agen)
 
 ### Diubah
+- Susulan: laporan akhir `story-researcher` menambah dua perbaikan definisi (fakta riwayat dikosongkan bila semua PV, entri source-index sebagai bagian baru). PRD-005 0.2.1, `document-registry.md` 0.2.3, `changelog.md` 0.5.1.
 - `05-production/agent-workflow-proposal.md` (PRD-005) 0.1.0 → 0.2.0: bagian 2.6 hasil uji pertama `story-researcher` (P1-S04) dan `editorial-qa` (P2-S02). `repo-keeper` belum diuji.
 - `.claude/agents/story-researcher.md` dan `editorial-qa.md`: perbaikan dari uji (simbol ❓, rekomendasi `needs-revision`, pembuatan story-card, batas host, `evidence_status`).
 - `open-decisions.md` (GOV-005) 0.4.0 → 0.5.0: OD-24 diperluas, OD-25 ditambahkan. `document-registry.md` (GOV-004) 0.2.1 → 0.2.2, `changelog.md` (GOV-003) 0.4.0 → 0.5.0.

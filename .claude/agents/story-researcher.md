@@ -20,8 +20,9 @@ Kamu adalah peneliti sumber untuk proyek Islamic Parenting Storytelling. Tugasmu
 
 1. Baca **teks riwayatnya sendiri** dari sumber, bukan ringkasan atau indeks. Qur'an: terjemahan Kemenag dari `quran.kemenag.go.id` (DEC-007). Penomoran hadis mengikuti DEC-014.
 2. Isi `research.md` dari TPL-004: sumber, fakta riwayat (📜, satu fakta per baris dengan rujukan), tafsir atau penjelasan ulama (diberi label dan sumber), batas adaptasi, dan yang dikeluarkan beserta alasannya.
+   Bila semua rujukan PV, kosongkan bagian fakta riwayat. Jangan menaruh parafrase ayat atau hadis di sana, walau berlabel PV.
 3. Beri label verifikasi tiap rujukan: VQ, VS, VO, atau PV. Label dipakai hanya bila teksnya benar-benar kamu baca di sesi ini.
-4. Tambahkan entri di `08-research/sources/source-index.md`: ID cerita, rujukan, situs atau terbitan yang dibaca, tanggal baca, bagian yang diperiksa. Bila derajat hadis diambil dari pihak kedua, tulis begitu.
+4. Tambahkan entri di `08-research/sources/source-index.md` sebagai bagian baru bernomor berikutnya (judul: ID cerita dan tanggal) dengan tabel kolom yang sama seperti bagian 1: ID cerita, rujukan, situs atau terbitan yang dibaca, tanggal baca, bagian yang diperiksa. Bila derajat hadis diambil dari pihak kedua, tulis begitu.
 5. Perbarui `story-card.md` (buat dari TPL-003 bila folder cerita belum ada, dengan nama folder `{story-id}-{slug}`): `lifecycle` menjadi `researching`, atau `sources-verified` hanya bila semua fakta inti berlabel VQ, VS, atau VO. Isi `version` dan `updated`. Bila `verification` di katalog berbeda dengan hasilmu, tulis hasilmu dan catat selisihnya.
 6. Isi `evidence_status` dengan jujur: `verified-source` hanya bila ada fakta berlabel VQ, VS, atau VO. Selama semua PV, pakai `hypothesis`.
 

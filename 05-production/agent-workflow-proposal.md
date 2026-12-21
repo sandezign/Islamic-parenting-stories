@@ -3,7 +3,7 @@ id: PRD-005
 title: Agent Workflow Proposal
 type: production
 status: draft
-version: 0.2.0
+version: 0.2.1
 created: 2026-12-21
 updated: 2026-12-21
 owner: founder
@@ -103,6 +103,9 @@ Uji memakai agen umum yang diperintahkan mengikuti berkas definisi, dengan kelua
 - `story-researcher` membuat `story-card.md` dari TPL-003 bila belum ada, dan mengisi `evidence_status` jujur (`hypothesis` selama semua PV).
 - Batas tiga host per sumber. Terjemahan tanpa metadata Kemenag tidak dipakai sebagai kutipan.
 - Agen tidak bisa memanggil `repo-keeper`. Kalimatnya diubah menjadi catatan di laporan.
+
+- Fakta riwayat dikosongkan bila semua PV, dan entri `source-index.md` dibuat sebagai bagian baru.
+- Belum diputuskan: agen hanya punya `WebFetch`, yang tidak bisa membaca halaman berbasis JavaScript seperti Kemenag. Penguji memakai `curl` untuk membuktikannya. Rekomendasi: jangan tambah Bash ke agen riset, tapi selesaikan akses sumber lewat OD-24.
 
 **Belum teruji:** `repo-keeper`, serta jalur sukses `story-researcher` (sumber terbaca penuh dan status `sources-verified`).
 
