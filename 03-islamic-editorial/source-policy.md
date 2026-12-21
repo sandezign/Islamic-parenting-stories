@@ -3,7 +3,7 @@ id: EDT-001
 title: Source Policy
 type: editorial
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -84,7 +84,7 @@ Dari handover bagian 5. Pemeriksaannya ada di `authenticity-checklist.md`.
 5. Jangan mengarang dialog sejarah.
 6. Jangan mengarang kejadian, emosi, latar, dan motif.
 7. Jangan membuat visual ilustratif terkesan sebagai rekonstruksi sejarah.
-8. Jangan menampilkan sosok nabi (dan sesuai DEC-012, juga malaikat, sahabat, dan tokoh riwayat).
+8. Jangan menampilkan sosok nabi, istri nabi, dan malaikat (DEC-012). Sahabat dan tokoh umum mengikuti tabel di `illustration-guidelines.md` (DEC-024).
 9. Jangan memakai detail mukjizat yang tidak bisa diverifikasi untuk menambah drama.
 
 ## 6. Cara membaca sumber

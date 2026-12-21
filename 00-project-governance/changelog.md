@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.9.0
+version: 0.10.0
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -20,6 +20,16 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-20 (cara menampilkan tokoh)
+
+### Keputusan
+- DEC-024: lingkaran nama Arab khusus nabi dan istri nabi. Sahabat dari belakang, tokoh umum berwajah sederhana. Mengubah sebagian DEC-012.
+
+### Diubah
+- `02-brand-system/illustration-guidelines.md` 0.4.0 → 0.5.0: tabel cara menampilkan tokoh.
+- `PROJECT_INSTRUCTIONS.md` 0.1.2 → 0.1.3: ringkasan keputusan.
+- `source-policy.md`, `authenticity-checklist.md`, dan `publishing-checklist.md`: diselaraskan dengan aturan baru.
 
 ## 2026-12-20 (suara video Zamzam)
 

@@ -3,7 +3,7 @@ id: GOV-002
 title: Decision Log
 type: governance
 status: active
-version: 0.4.0
+version: 0.5.0
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -43,7 +43,7 @@ Catatan keputusan yang sudah diambil. Keputusan yang belum diambil ada di `open-
 | DEC-009 | Fase 1 | Nama seri *Kisah Benar, Hati Bersinar*. Hubungannya dengan nama brand masih OD-01. | Fase 1, usulan nama seri | superseded oleh DEC-022 |
 | DEC-010 | Fase 1 | Lima cerita prioritas: P5-S04, P4-S02, P6-S01, P2-S02, P1-S01. | Fase 1, Bagian D | aktif |
 | DEC-011 | Fase 2 | Audio latar nasyid vokal tanpa alat musik, atau suara alam. | Fase 2 | aktif |
-| DEC-012 | Fase 1–4 | Visual tidak menampilkan nabi, malaikat, sahabat, dan tokoh riwayat, termasuk tangan dan siluet. | Fase 1 A7, Fase 4 | aktif |
+| DEC-012 | Fase 1–4 | Visual tidak menampilkan nabi, malaikat, sahabat, dan tokoh riwayat, termasuk tangan dan siluet. | Fase 1 A7, Fase 4 | aktif untuk nabi, istri nabi, dan malaikat. Untuk sahabat dan tokoh umum diubah oleh DEC-024 |
 | DEC-013 | Fase 2–3 | Penanda 📜 fakta riwayat dan 💬 narasi penjelas di semua naskah. Tidak ada dialog karangan. | Fase 2–3 | aktif |
 | DEC-014 | Fase 1 | Penomoran hadis mengikuti sunnah.com (Bukhari: Fath al-Bari, Muslim: Fu'ad Abdul Baqi). | Fase 1 A4 | aktif |
 | DEC-015 | 2026-12-19 | Dokumen Step 1 disusun ulang dari dokumen yang ada. | Pesan founder | aktif |
@@ -55,5 +55,6 @@ Catatan keputusan yang sudah diambil. Keputusan yang belum diambil ada di `open-
 | DEC-021 | 2026-12-20 | Repository disimpan di GitHub privat `sandezign/islamic-parenting-stories` (branch `main`). Folder di channel islamic-stories tetap ada sebagai salinan kerja. Menutup OD-16. | Pesan founder (tautan repository) | aktif |
 | DEC-022 | 2026-12-20 | Nama seri diganti menjadi *Satu Kisah, Satu Kebaikan*, menggantikan DEC-009. Hubungannya dengan nama brand masih OD-01. | Pesan founder | aktif |
 | DEC-023 | 2026-12-20 | Nabi, sahabat, dan tokoh riwayat boleh tampil sebagai tulisan nama, bukan karakter. Melengkapi DEC-012, yang tetap berlaku. Rincian di `02-brand-system/illustration-guidelines.md`. | Pesan founder | aktif |
+| DEC-024 | 2026-12-20 | Lingkaran nama Arab hanya untuk nabi dan istri nabi. Sahabat digambar dari belakang tanpa wajah dengan nama Latin. Tokoh umum tanpa nama digambar dengan wajah sederhana. Penggambaran sahabat perlu ditanyakan ke peninjau agama. | Pesan founder | aktif |
 
 **Catatan sumber:** DEC-001 sampai DEC-006 diambil dari handover Step 1. DEC-007 sampai DEC-014 diambil dari dokumen Fase 1–5 dan catatan kerja; teks persetujuan asli untuk Fase 1–4 ada di project lama dan tidak dibaca ulang saat log ini dibuat.

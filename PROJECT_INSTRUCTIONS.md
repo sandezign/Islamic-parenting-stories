@@ -3,7 +3,7 @@ id: GOV-011
 title: Project Instructions
 type: governance
 status: draft
-version: 0.1.2
+version: 0.1.3
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -47,8 +47,9 @@ Semua keputusan aktif ada di `00-project-governance/decision-log.md`. Yang palin
 | Nama brand, logo, tagline butuh persetujuan founder | DEC-006 |
 | Terjemahan Kemenag, fikih Syafi'i dan Muhammadiyah | DEC-007, DEC-008 |
 | Audio tanpa alat musik | DEC-011 |
-| Tanpa sosok nabi, malaikat, sahabat, tokoh riwayat | DEC-012 |
-| Tokoh riwayat boleh tampil sebagai tulisan nama | DEC-023 |
+| Tanpa sosok nabi, istri nabi, dan malaikat | DEC-012 |
+| Nabi dan istri nabi tampil sebagai lingkaran nama Arab | DEC-023, DEC-024 |
+| Sahabat hanya dari belakang, tokoh umum boleh berwajah sederhana | DEC-024 |
 | Penanda 📜 dan 💬, tanpa dialog karangan | DEC-013 |
 
 ## 3. Keaslian Islam

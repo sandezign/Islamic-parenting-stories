@@ -3,7 +3,7 @@ id: PRD-004
 title: Publishing Checklist
 type: production
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -34,7 +34,7 @@ Dipakai sebelum setiap konten diunggah. Satu cerita hanya boleh terbit bila stat
 
 ## 2. Video (Fase 5)
 
-- [ ] Tidak ada sosok, tangan, atau siluet nabi, malaikat, sahabat, dan tokoh riwayat.
+- [ ] Tidak ada sosok, tangan, atau siluet nabi, istri nabi, dan malaikat. Sahabat hanya terlihat dari belakang, tanpa wajah (DEC-024).
 - [ ] Adegan masa kini jelas terpisah dari bagian kisah.
 - [ ] Audio latar tanpa alat musik, perkusi, atau efek yang meniru alat musik.
 - [ ] Subtitle VO lengkap dan berada di area aman.

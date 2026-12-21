@@ -24,8 +24,8 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | ID | Judul | Path | Status | Versi |
 |---|---|---|---|---|
 | GOV-001 | Project Roadmap | `00-project-governance/roadmap.md` | draft | 0.1.0 |
-| GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.4.0 |
-| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.9.0 |
+| GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.5.0 |
+| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.10.0 |
 | GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.1.0 |
 | GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.2.1 |
 | GOV-006 | Metadata Schema | `00-project-governance/standards/metadata-schema.md` | draft | 0.1.0 |
@@ -33,7 +33,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | GOV-008 | Versioning Standards | `00-project-governance/standards/versioning.md` | draft | 0.1.0 |
 | GOV-009 | Content Lifecycle | `00-project-governance/standards/content-lifecycle.md` | draft | 0.1.0 |
 | GOV-010 | Repository Maintenance | `00-project-governance/standards/repository-maintenance.md` | draft | 0.1.0 |
-| GOV-011 | Project Instructions | `PROJECT_INSTRUCTIONS.md` | draft | 0.1.2 |
+| GOV-011 | Project Instructions | `PROJECT_INSTRUCTIONS.md` | draft | 0.1.3 |
 | GOV-012 | Agent Operating Procedure | `AGENTS.md` | draft | 0.1.0 |
 | GOV-013 | README | `README.md` | draft | 0.1.1 |
 | FND-001 | Vision, Mission & Goals | `01-foundation/vision-mission.md` | draft-reconstructed | 0.1.1 |
@@ -43,9 +43,9 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | BRD-001 | Brand Personality | `02-brand-system/brand-personality.md` | draft-reconstructed | 0.1.0 |
 | BRD-002 | Tone of Voice | `02-brand-system/tone-of-voice.md` | draft-reconstructed | 0.1.0 |
 | BRD-003 | Visual Identity | `02-brand-system/visual-identity.md` | placeholder | 0.1.1 |
-| BRD-004 | Illustration Guidelines | `02-brand-system/illustration-guidelines.md` | draft | 0.4.0 |
-| EDT-001 | Source Policy | `03-islamic-editorial/source-policy.md` | draft | 0.1.0 |
-| EDT-002 | Authenticity Checklist | `03-islamic-editorial/authenticity-checklist.md` | draft | 0.1.0 |
+| BRD-004 | Illustration Guidelines | `02-brand-system/illustration-guidelines.md` | draft | 0.5.0 |
+| EDT-001 | Source Policy | `03-islamic-editorial/source-policy.md` | draft | 0.1.1 |
+| EDT-002 | Authenticity Checklist | `03-islamic-editorial/authenticity-checklist.md` | draft | 0.1.1 |
 | EDT-003 | Narrative Boundaries | `03-islamic-editorial/narrative-boundaries.md` | draft | 0.1.1 |
 | EDT-004 | Child Safety Guidelines | `03-islamic-editorial/child-safety-guidelines.md` | draft | 0.1.0 |
 | CST-001 | Content Pillars | `04-content-strategy/content-pillars.md` | draft | 0.1.0 |
@@ -55,7 +55,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | PRD-001 | Production Workflow | `05-production/production-workflow.md` | draft | 0.1.0 |
 | PRD-002 | Short Video Guidelines | `05-production/short-video-guidelines.md` | draft | 0.1.5 |
 | PRD-003 | Audio Guidelines | `05-production/audio-guidelines.md` | draft | 0.1.0 |
-| PRD-004 | Publishing Checklist | `05-production/publishing-checklist.md` | draft | 0.1.0 |
+| PRD-004 | Publishing Checklist | `05-production/publishing-checklist.md` | draft | 0.1.1 |
 | P1-S01 | Air yang Memancar di Lembah Kering | `06-stories/P1-S01-air-di-lembah-kering/story-card.md` | editorial-reviewed | 0.2.6 |
 | P1-S01-OL | Story Outline | `06-stories/P1-S01-air-di-lembah-kering/outline.md` | superseded | 0.1.0 |
 | P1-S01-QA | QA Review | `06-stories/P1-S01-air-di-lembah-kering/qa-review.md` | editorial-reviewed | 0.3.4 |
