@@ -3,7 +3,7 @@ id: GOV-005
 title: Open Decisions
 type: governance
 status: active
-version: 0.6.0
+version: 0.7.0
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -51,3 +51,4 @@ Keputusan yang belum diambil. Jangan memutuskan diam-diam. Rekomendasi boleh dia
 | OD-24 | Host sumber yang diizinkan untuk agen di sesi cloud. Hadis: situs di `source-index.md` ditolak. Qur'an: teks `quran.kemenag.go.id` tidak terbaca (dimuat lewat JavaScript, API-nya menolak); bagian Qur'an ditangani lewat DEC-023 dan OD-26. | Hadis: izinkan host hadis, atau kerjakan riset di sesi lokal. | PRD-005, EDT-001 | open |
 | OD-25 | Bolehkah penjelasan umum tentang dunia (latar generik seperti "orang berjual beli di pasar") dipakai di 💬 bila riwayat tidak menyebutnya? | Tidak boleh kecuali ada sumber. `editorial-qa` memakai tafsir ketat sampai diputuskan. | EDT-003, PRD-005 | open |
 | OD-26 | Bolehkah `equran.id` dipakai agen sebagai sumber bacaan terjemahan Kemenag bila `quran.kemenag.go.id` tidak terbaca? | Ya, dengan label VO dan cek manusia atas satu atau dua ayat di situs Kemenag sebelum kutipan masuk naskah (DEC-023). | PRD-005, EDT-001, DEC-007 | closed |
+| OD-27 | ID `RSC-002` dipakai dua dokumen: `08-research/audience/README.md` (Audience Research, 2026-12-20) dan `08-research/quran-stories-mapping.md` (Pemetaan Kisah, dibuat sesi lain 2026-12-21). ID tidak boleh dipakai ulang (GOV-006). `catalog` CST-002 dan `source-index.md` bagian 3 merujuk ke pemetaan sebagai RSC-002. | Beri pemetaan ID baru `RSC-004` (audience dan competitor tetap RSC-002 dan RSC-003), lalu perbarui rujukan di CST-002, RSC-001, dan changelog. Menunggu persetujuan karena menyentuh dokumen sesi lain. | GOV-006, RSC-002 | open |

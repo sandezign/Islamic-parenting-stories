@@ -3,7 +3,7 @@ id: GOV-004
 title: Document Registry
 type: governance
 status: active
-version: 0.2.5
+version: 0.2.6
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -25,9 +25,9 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 |---|---|---|---|---|
 | GOV-001 | Project Roadmap | `00-project-governance/roadmap.md` | draft | 0.1.1 |
 | GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.4.0 |
-| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.5.3 |
-| GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.2.5 |
-| GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.6.0 |
+| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.5.4 |
+| GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.2.6 |
+| GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.7.0 |
 | GOV-006 | Metadata Schema | `00-project-governance/standards/metadata-schema.md` | draft | 0.1.0 |
 | GOV-007 | Naming Conventions | `00-project-governance/standards/naming-conventions.md` | draft | 0.1.1 |
 | GOV-008 | Versioning Standards | `00-project-governance/standards/versioning.md` | draft | 0.1.0 |
@@ -99,7 +99,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | TPL-009 | Fiction Story Template (Category C) | `07-templates/fiction-story-template.md` | draft | 0.1.0 |
 | TPL-010 | Changelog Entry Template | `07-templates/changelog-entry-template.md` | draft | 0.1.0 |
 | RSC-001 | Source Index | `08-research/sources/source-index.md` | draft | 0.1.0 |
-| RSC-002 | Pemetaan Kisah Al-Qur'an ke Content Pillar | `08-research/quran-stories-mapping.md` | draft | 0.1.0 |
+| RSC-002 | Pemetaan Kisah Al-Qur'an ke Content Pillar | `08-research/quran-stories-mapping.md` | draft | 0.1.1 |
 | RSC-002 | Audience Research | `08-research/audience/README.md` | placeholder | 0.1.0 |
 | RSC-003 | Competitor Research | `08-research/competitors/README.md` | placeholder | 0.1.0 |
 

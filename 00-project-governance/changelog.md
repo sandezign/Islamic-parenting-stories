@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.5.3
+version: 0.5.4
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -20,6 +20,16 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-21 (penggabungan dengan sesi lain)
+
+### Diubah
+- `document-registry.md` (GOV-004) 0.2.5 → 0.2.6: versi `quran-stories-mapping.md` di baris registry disamakan dengan berkasnya (0.1.0 → 0.1.1).
+- `open-decisions.md` (GOV-005) 0.6.0 → 0.7.0: OD-27, ID RSC-002 dipakai dua dokumen. Tidak diperbaiki karena menyentuh dokumen sesi lain.
+- `changelog.md` (GOV-003) 0.5.3 → 0.5.4.
+
+### Catatan
+- `08-research/sources/source-index.md` (RSC-001) berisi bagian 3 baru dari sesi lain tetapi versinya masih 0.1.0 dan `updated` 2026-12-20. Penambahan bagian seharusnya MINOR. Belum diubah, perlu keputusan penulisnya.
 
 ## 2026-12-21 (OD-26 dan uji jalur sukses)
 
