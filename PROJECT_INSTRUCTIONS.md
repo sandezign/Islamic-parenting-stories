@@ -3,9 +3,9 @@ id: GOV-011
 title: Project Instructions
 type: governance
 status: draft
-version: 0.1.3
+version: 0.1.4
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - governance
@@ -51,6 +51,7 @@ Semua keputusan aktif ada di `00-project-governance/decision-log.md`. Yang palin
 | Nabi dan istri nabi tampil sebagai lingkaran nama Arab | DEC-023, DEC-024 |
 | Sahabat hanya dari belakang, tokoh umum boleh berwajah sederhana | DEC-024 |
 | Penanda 📜 dan 💬, tanpa dialog karangan | DEC-013 |
+| Video disimpan di `09-video/`, dan berhenti di storyboard sampai tinjauan ulama selesai | DEC-026 |
 
 ## 3. Keaslian Islam
 

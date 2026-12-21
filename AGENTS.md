@@ -3,9 +3,9 @@ id: GOV-012
 title: Agent Operating Procedure
 type: governance
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - governance
@@ -61,11 +61,23 @@ Aturan proyek ada di `PROJECT_INSTRUCTIONS.md`. Berkas ini hanya menjelaskan car
 | Jenis pekerjaan | Tempat |
 |---|---|
 | Cerita baru | `06-stories/{story-id}-{slug}/` dari template TPL-003 sampai TPL-008 |
+| Naskah video, storyboard, dan aset video | `09-video/{story-id}-{slug}/`, lihat `09-video/README.md` |
 | Cerita fiksi | Sama, dengan TPL-009 |
 | Catatan sumber | `08-research/sources/source-index.md` |
 | Riset audiens atau pesaing | `08-research/audience/`, `08-research/competitors/` |
 | Usulan perubahan strategi | Dokumen usulan baru, lalu minta persetujuan. Jangan langsung mengubah dokumen fondasi. |
 
-## 6. Pertanyaan ke founder
+## 6. Pembagian peran agent
+
+| Peran | Tugas | Boleh mengubah berkas |
+|---|---|---|
+| Percakapan utama | Menulis, menggambar, memperbaiki, dan mencatat | Ya |
+| `peneliti-sumber` | Mencari dan mencocokkan ayat atau hadis | Tidak |
+| `pemeriksa-kisah` | Mencocokkan naskah dengan riset dan aturan | Tidak |
+| `pemeriksa-visual` | Memeriksa gambar storyboard dan adegan | Tidak |
+
+Yang membuat tidak meloloskan karyanya sendiri. Hasil pemeriksaan agent bukan tinjauan ulama.
+
+## 7. Pertanyaan ke founder
 
 Tanyakan hanya bila jawabannya mengubah hasil secara berarti. Untuk detail kecil yang bisa diubah, pilih pilihan yang aman, lalu sebutkan pilihan itu.

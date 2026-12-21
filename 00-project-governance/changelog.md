@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.11.0
+version: 0.12.0
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -20,6 +20,21 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-21 (alur agent dan folder video)
+
+### Keputusan
+- DEC-026: video disimpan di repository ini, dikerjakan dengan agent, dan berhenti di storyboard sampai tinjauan ulama selesai.
+
+### Ditambahkan
+- `09-video/`: tiga folder video dipindah dari luar repository. Kode gambar yang sama disatukan di `_bersama/`, dan skrip tidak lagi bergantung pada folder sementara.
+- `09-video/README.md` (PRD-005) 0.1.0.
+- `CLAUDE.md`, tiga agent, dan empat perintah di `.claude/`.
+
+### Diubah
+- `AGENTS.md` 0.1.0 → 0.2.0: pembagian peran agent.
+- `05-production/production-workflow.md` 0.1.0 → 0.2.0: perintah dan pemeriksa per tahap.
+- `PROJECT_INSTRUCTIONS.md` 0.1.4, `README.md` 0.1.3, `naming-conventions.md` 0.1.2.
 
 ## 2026-12-21 (penggabungan dengan GitHub)
 
