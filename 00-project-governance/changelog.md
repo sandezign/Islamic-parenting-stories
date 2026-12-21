@@ -3,9 +3,9 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.3.0
+version: 0.4.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 owner: founder
 tags:
   - governance
@@ -20,6 +20,16 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-21 (usulan alur agen)
+
+### Ditambahkan
+- `05-production/agent-workflow-proposal.md` (PRD-005) 0.1.0: usulan alur kerja agen untuk produksi konten. Statusnya usulan, belum disetujui founder. `PRD-001` tidak diubah.
+- `.claude/agents/story-researcher.md`, `editorial-qa.md`, `repo-keeper.md`: definisi tiga agen pertama untuk tahap 0–1, tahap 6, dan administrasi repository. Belum pernah dijalankan atau diuji.
+- OD-22, OD-23, OD-24.
+
+### Diubah
+- `open-decisions.md` (GOV-005) 0.3.0 → 0.4.0, `document-registry.md` (GOV-004) 0.2.0 → 0.2.1, `changelog.md` (GOV-003) 0.3.0 → 0.4.0: baris dan entri baru.
 
 ## 2026-12-20 (katalog kurikulum tauhid)
 
