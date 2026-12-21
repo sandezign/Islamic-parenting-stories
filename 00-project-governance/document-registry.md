@@ -98,6 +98,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | TPL-009 | Fiction Story Template (Category C) | `07-templates/fiction-story-template.md` | draft | 0.1.0 |
 | TPL-010 | Changelog Entry Template | `07-templates/changelog-entry-template.md` | draft | 0.1.0 |
 | RSC-001 | Source Index | `08-research/sources/source-index.md` | draft | 0.1.0 |
+| RSC-002 | Pemetaan Kisah Al-Qur'an ke Content Pillar | `08-research/quran-stories-mapping.md` | draft | 0.1.0 |
 | RSC-002 | Audience Research | `08-research/audience/README.md` | placeholder | 0.1.0 |
 | RSC-003 | Competitor Research | `08-research/competitors/README.md` | placeholder | 0.1.0 |
 

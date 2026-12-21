@@ -95,8 +95,7 @@ Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog
 - DEC-025. OD-19, OD-20, OD-21.
 
 ### Diubah
-- `story-catalog.md` (CST-002) 0.1.1 dan `content-pillars.md` (CST-001) 0.1.1: rujukan silang ke CST-005. Isi tidak berubah.
-- `README.md` 0.1.1, `roadmap.md` 0.1.1: menyebut katalog baru.
+- `04-content-strategy/story-catalog.md` (CST-002) 0.1.0 → 0.2.0 — ditambahkan 29 kandidat kisah Qur'ani (P1-S06 dst.), Kategori A, status `idea`, atas permintaan founder. 30 cerita awal, lima prioritas, dan skor tidak diubah. Kisah BPK/Tunda belum diberi ID.
 
 ## 2026-12-20 (GitHub)
 
