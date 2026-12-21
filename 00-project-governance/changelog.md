@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.5.1
+version: 0.5.2
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -21,10 +21,23 @@ evidence_status: strategy-decision
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
 
+## 2026-12-21 (audit repo-keeper)
+
+### Diubah
+- `05-production/agent-workflow-proposal.md` (PRD-005) 0.2.1 → 0.3.0: bagian 4 merujuk ke GOV-005 dan tidak lagi menyalin teks OD-22 sampai OD-25; format daftar bagian 2.6 diperbaiki; hasil uji `repo-keeper` ditambahkan.
+- `.claude/agents/repo-keeper.md`: bagian "Kasus khusus" (berkas `.claude/`, aturan versi, penamaan entri changelog, dokumen usulan, duplikasi).
+- `document-registry.md` (GOV-004) 0.2.3 → 0.2.4, `changelog.md` (GOV-003) 0.5.1 → 0.5.2.
+- Entri "hasil uji agen" di atas: butir "Susulan" dipecah ke format lama → baru.
+
+### Status cerita
+- Tidak ada perubahan.
+
 ## 2026-12-21 (hasil uji agen)
 
 ### Diubah
-- Susulan: laporan akhir `story-researcher` menambah dua perbaikan definisi (fakta riwayat dikosongkan bila semua PV, entri source-index sebagai bagian baru). PRD-005 0.2.1, `document-registry.md` 0.2.3, `changelog.md` 0.5.1.
+- `05-production/agent-workflow-proposal.md` (PRD-005) 0.2.0 → 0.2.1: butir tambahan di bagian 2.6. Catatan: menurut GOV-008 penambahan isi seharusnya MINOR; nomor 0.2.1 tidak ditulis ulang.
+- `.claude/agents/story-researcher.md`: fakta riwayat dikosongkan bila semua PV, entri `source-index.md` sebagai bagian baru.
+- `document-registry.md` (GOV-004) 0.2.2 → 0.2.3, `changelog.md` (GOV-003) 0.5.0 → 0.5.1.
 - `05-production/agent-workflow-proposal.md` (PRD-005) 0.1.0 → 0.2.0: bagian 2.6 hasil uji pertama `story-researcher` (P1-S04) dan `editorial-qa` (P2-S02). `repo-keeper` belum diuji.
 - `.claude/agents/story-researcher.md` dan `editorial-qa.md`: perbaikan dari uji (simbol ❓, rekomendasi `needs-revision`, pembuatan story-card, batas host, `evidence_status`).
 - `open-decisions.md` (GOV-005) 0.4.0 → 0.5.0: OD-24 diperluas, OD-25 ditambahkan. `document-registry.md` (GOV-004) 0.2.1 → 0.2.2, `changelog.md` (GOV-003) 0.4.0 → 0.5.0.

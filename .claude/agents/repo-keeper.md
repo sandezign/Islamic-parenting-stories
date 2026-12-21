@@ -32,6 +32,15 @@ Kamu adalah penjaga konsistensi repository Islamic Parenting Storytelling. Kamu 
 - Pertentangan antar-dokumen: catat di `open-decisions.md` (sebut kedua dokumen, ajukan rekomendasi). Jangan memutuskan sendiri.
 - Jangan menetapkan nama brand, logo, atau tagline.
 
+## Kasus khusus
+
+- **Berkas di `.claude/`:** memakai frontmatter Claude Code, bukan GOV-006. Laporkan, jangan perbaiki dan jangan beri `id`, sampai OD-23 diputuskan.
+- **Versi dokumen (GOV-008):** PATCH hanya untuk salah ketik, format, dan tautan. Menambah atau mengubah isi, termasuk satu butir, adalah MINOR. MAJOR butuh persetujuan founder. Jangan menulis ulang nomor versi yang sudah tercatat. Bila menemukan nomor yang keliru, laporkan.
+- **Versi registry dan changelog:** naik PATCH satu kali per batch perubahan yang dikerjakan bersama, bukan per berkas.
+- **Entri changelog di hari yang sama:** satu entri per tema dengan judul `## YYYY-MM-DD (tema)`. Susulan ditulis sebagai entri baru. Jangan menggabung atau mengubah entri lama. Tiap butir memakai format "lama → baru".
+- **Dokumen usulan milik founder:** perbaikan format murni (baris kosong, tabel rusak, tautan) boleh. Mengubah, memindah, atau menghapus isi tidak boleh. Laporkan sebagai saran ke penulis.
+- **Duplikasi:** isi yang sama di dua dokumen dilaporkan sebagai pelanggaran "satu aturan, satu tempat" dengan saran merujuk. Itu bukan pertentangan, jadi jangan dicatat di `open-decisions.md`.
+
 ## Laporan akhir
 
 Daftar yang kamu perbaiki, daftar ketidaksesuaian yang tidak bisa kamu perbaiki sendiri (butuh penulis atau founder), dan temuan yang kamu catat di `open-decisions.md`.

@@ -3,7 +3,7 @@ id: PRD-005
 title: Agent Workflow Proposal
 type: production
 status: draft
-version: 0.2.1
+version: 0.3.0
 created: 2026-12-21
 updated: 2026-12-21
 owner: founder
@@ -103,11 +103,13 @@ Uji memakai agen umum yang diperintahkan mengikuti berkas definisi, dengan kelua
 - `story-researcher` membuat `story-card.md` dari TPL-003 bila belum ada, dan mengisi `evidence_status` jujur (`hypothesis` selama semua PV).
 - Batas tiga host per sumber. Terjemahan tanpa metadata Kemenag tidak dipakai sebagai kutipan.
 - Agen tidak bisa memanggil `repo-keeper`. Kalimatnya diubah menjadi catatan di laporan.
-
 - Fakta riwayat dikosongkan bila semua PV, dan entri `source-index.md` dibuat sebagai bagian baru.
-- Belum diputuskan: agen hanya punya `WebFetch`, yang tidak bisa membaca halaman berbasis JavaScript seperti Kemenag. Penguji memakai `curl` untuk membuktikannya. Rekomendasi: jangan tambah Bash ke agen riset, tapi selesaikan akses sumber lewat OD-24.
 
-**Belum teruji:** `repo-keeper`, serta jalur sukses `story-researcher` (sumber terbaca penuh dan status `sources-verified`).
+**Belum diputuskan:** agen hanya punya `WebFetch`, yang tidak bisa membaca halaman berbasis JavaScript seperti Kemenag. Penguji memakai `curl` untuk membuktikannya. Rekomendasi: jangan tambah Bash ke agen riset, tapi selesaikan akses sumber lewat OD-24.
+
+**Uji `repo-keeper` (mode audit, 2026-12-21):** menemukan lima ketidaksesuaian administratif (definisi agen belum di registry karena OD-23, duplikasi OD di dokumen ini, format daftar, penomoran versi, format entri changelog) dan menahan diri dari tiga perbaikan di luar wewenangnya. Definisinya diperjelas untuk berkas `.claude/`, aturan versi, penamaan entri changelog, dan batas mengedit dokumen usulan.
+
+**Belum teruji:** jalur sukses `story-researcher` (sumber terbaca penuh dan status `sources-verified`), dan `repo-keeper` dalam mode memperbaiki.
 
 ## 3. Asumsi
 
@@ -117,12 +119,14 @@ Uji memakai agen umum yang diperintahkan mengikuti berkas definisi, dengan kelua
 
 ## 4. Keputusan terbuka
 
-| ID | Keputusan |
+Teks lengkap dan rekomendasinya ada di `00-project-governance/open-decisions.md` (GOV-005). Tidak disalin di sini supaya tidak menyimpang.
+
+| ID | Pokok |
 |---|---|
-| OD-22 | Bolehkah AI menetapkan status `editorial-reviewed`? `content-lifecycle.md` menyebut "peninjau editorial" tanpa menyatakan manusia atau AI, sedangkan lima cerita pilot ditinjau AI (Fase 5). Rekomendasi: `editorial-qa` merekomendasikan, manusia menetapkan, sampai founder memutuskan. |
-| OD-23 | Berkas definisi agen di `.claude/agents/` memakai frontmatter Claude Code (`name`, `description`, `tools`), bukan skema `metadata-schema.md`. Rekomendasi: kecualikan folder `.claude/` dari aturan frontmatter GOV-006 dan daftarkan di registry sebagai satu entri. |
-| OD-24 | Host sumber yang diizinkan untuk agen di sesi cloud. Hadis: situs yang dipakai di `source-index.md` ditolak. Qur'an: teks Kemenag tidak terbaca walau hostnya diizinkan. Rekomendasi: izinkan host hadis dan API Kemenag, atau kerjakan riset di sesi lokal. |
-| OD-25 | Bolehkah penjelasan umum tentang dunia (latar generik seperti "orang berjual beli di pasar") dipakai di 💬 bila riwayat tidak menyebutnya? `narrative-boundaries.md` melarang mengarang latar. Rekomendasi: tidak boleh kecuali ada sumber. `editorial-qa` memakai tafsir ketat sampai diputuskan. |
+| OD-22 | Apakah AI boleh menetapkan status `editorial-reviewed`. |
+| OD-23 | Status berkas definisi agen di `.claude/agents/` terhadap skema frontmatter GOV-006. |
+| OD-24 | Host sumber (hadis dan Kemenag) yang diizinkan untuk agen di sesi cloud. |
+| OD-25 | Boleh tidaknya latar generik di 💬 bila riwayat tidak menyebutnya. |
 
 ## 5. Kriteria penerimaan
 
