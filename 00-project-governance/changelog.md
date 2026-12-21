@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.2.0
+version: 0.3.0
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -20,6 +20,17 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-20 (katalog kurikulum tauhid)
+
+### Ditambahkan
+- `04-content-strategy/tauhid-curriculum-catalog.md` (CST-005) 0.1.0: 30 topik KT-01 sampai KT-30 dari kurikulum tauhid dan rukun iman, dengan label usia 6–7 atau 8–10, pilar P1–P6, lima fase, penanda [Q]/[H]/[T]/[P], tanda tumpang tindih dengan CST-002, dan tanda tinjauan U+K atau K. Hanya katalog, belum ada outline atau story card. `evidence_status: hypothesis` karena ayat belum diverifikasi ulang di repository.
+- Prefiks ID `KT-` di `naming-conventions.md`.
+- DEC-022. OD-19, OD-20, OD-21.
+
+### Diubah
+- `story-catalog.md` (CST-002) 0.1.1 dan `content-pillars.md` (CST-001) 0.1.1: rujukan silang ke CST-005. Isi tidak berubah.
+- `README.md` 0.1.1, `roadmap.md` 0.1.1: menyebut katalog baru.
 
 ## 2026-12-20 (GitHub)
 

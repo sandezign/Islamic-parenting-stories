@@ -3,7 +3,7 @@ id: GOV-001
 title: Project Roadmap
 type: governance
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
 updated: 2026-12-20
 owner: founder
@@ -29,6 +29,7 @@ evidence_status: recommendation
 | Langkah | Isi | Status |
 |---|---|---|
 | Fase 1–5 | Strategi, katalog 30 cerita, lima cerita pilot sampai tinjauan mutu | Selesai (arsip di `99-archive/phase-docs/`) |
+| Katalog kurikulum tauhid | 30 topik KT-01 sampai KT-30 (CST-005), hanya daftar. Perlu OD-19, OD-20, OD-21 sebelum ada outline. | Katalog dibuat 2026-12-20 |
 | Step 1 — Foundation & Brand Strategy | Enam dokumen fondasi dan brand | Draf rekonstruksi, menunggu persetujuan (OD-17) |
 | Step 2 — Project Architecture | Struktur repository, governance, standar, template | Struktur dibuat 2026-12-20 (DEC-020) |
 | Step 3 — Editorial readiness **[REKOMENDASI]** | Putuskan tinjauan ulama (OD-04) dan setujui lima cerita pilot (OD-18) | Belum mulai |
