@@ -3,7 +3,7 @@ id: PRD-005
 title: Agent Workflow Proposal
 type: production
 status: draft
-version: 0.4.0
+version: 0.5.0
 created: 2026-12-21
 updated: 2026-12-21
 owner: founder
@@ -113,7 +113,15 @@ Uji memakai agen umum yang diperintahkan mengikuti berkas definisi, dengan kelua
 
 Temuan definisi dari uji: nomor bagian baru di `source-index.md` bertabrakan dengan bagian "Cara menambah entri" (RSC-001 bagian 3); TPL-004 tidak punya bagian "Dikeluarkan" dan "Cek manusia"; belum ada aturan penilaian `sensitivity` bila teks belum terbaca; WebFetch merangkum lewat model, jadi bukan teks kata per kata.
 
-**Belum teruji:** jalur sukses `story-researcher`, dan `repo-keeper` dalam mode memperbaiki.
+**Uji ulang jalur sukses `story-researcher` pada P1-S04 (2026-12-22):**
+- Agen terdaftar (`subagent_type`) tidak menerima `Bash` yang ditambahkan ke definisi di tengah sesi, jadi uji pertama tetap gagal membaca sumber. Alat agen tampaknya ditetapkan saat sesi mulai. Uji kedua memakai agen umum yang diperintahkan mengikuti definisi.
+- Hasil: terjemahan QS. 31:12–19 terbaca kata per kata dari `equran.id` lewat `curl` dan berlabel VO. Saya mencocokkan kedelapan ayat dengan respons API: semuanya persis sama dengan kutipan di `research.md`. Teks Arab cocok antar tiga sumber (selisih hanya orthografi). Fakta riwayat terisi, status `researching`, dan bagian "Cek manusia" memilih ayat 12 dan 16 (sisipan penerjemah dan kutip bersarang).
+- Tafsir `equran.id` tidak menyebut kitab atau penulis, jadi berlabel PV, termasuk semua hadis dan atsar di dalamnya.
+- Koreksi: halaman `equran.id` hanya menyatakan "Ayat Al-Quran: Kementerian Agama RI", tidak menyebut sumber terjemahan secara eksplisit. Label VO untuk terjemahan adalah inferensi (DEC-023), yang baru berlaku penuh setelah cek manusia.
+- Celah definisi yang ditutup: `sources-verified` boleh dengan VO dan teks kata per kata (cek manusia menjadi syarat sebelum naskah); `mkdir` folder cerita; tafsir tanpa sumber berlabel PV; `sensitivity` setelah teks terbaca; kolom dan penomoran `source-index.md`.
+- Bagian "Aturan keras" sempat hilang dari definisi karena kesalahan penyuntingan saya, ditemukan oleh agen uji, dan sudah dikembalikan.
+
+**Belum teruji:** `repo-keeper` dalam mode memperbaiki, dan `story-researcher` sebagai agen terdaftar dengan Bash (perlu sesi baru).
 
 ## 3. Asumsi
 

@@ -3,9 +3,9 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.5.4
+version: 0.5.5
 created: 2026-12-20
-updated: 2026-12-21
+updated: 2026-12-22
 owner: founder
 tags:
   - governance
@@ -20,6 +20,16 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-22 (uji ulang jalur sukses)
+
+### Diubah
+- `.claude/agents/story-researcher.md`: Bash terbatas (curl GET, `mkdir -p`), bagian "Aturan keras" dikembalikan setelah hilang karena salah sunting, aturan tafsir tanpa sumber, `sensitivity`, `sources-verified` dengan VO, dan kolom `source-index.md`.
+- `05-production/agent-workflow-proposal.md` (PRD-005) 0.4.0 → 0.5.0: hasil uji ulang. Jalur sukses tercapai lewat agen umum; kedelapan ayat cocok dengan API.
+- `document-registry.md` (GOV-004) 0.2.6 → 0.2.7, `changelog.md` (GOV-003) 0.5.4 → 0.5.5.
+
+### Status cerita
+- Tidak ada perubahan. Folder P1-S04 belum dibuat di repo.
 
 ## 2026-12-21 (penggabungan dengan sesi lain)
 
