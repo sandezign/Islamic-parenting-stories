@@ -3,9 +3,9 @@ id: RSC-001
 title: Source Index
 type: research
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-25
 owner: founder
 tags:
   - research
@@ -49,6 +49,12 @@ Saya membaca isi riwayat lewat ringkasan dan kutipan pendek dari halaman sunnah.
 
 - 2026-12-20: nomor surah dan ayat di `quran-stories-mapping.md` dicocokkan dengan terjemahan Indonesia (edisi `id.indonesian`) dari `api.alquran.cloud`. Yang diperiksa: ayat awal dan akhir tiap rentang dan ayat kunci. Teks Arab dan terjemahan Kemenag di quran.kemenag.go.id belum dibaca ulang.
 
-## 4. Cara menambah entri
+## 4. Cerita baru setelah pilot
+
+| Cerita | Sumber dibaca | Situs dan tanggal | Bagian yang diperiksa | Catatan sisa |
+|---|---|---|---|---|
+| P3-S03 Tamu yang Keliru di Masjid | Bukhari 219, 220, 6025, 6128; Muslim 284, 285. Pembanding, tidak dipakai di cerita: Bukhari 6010; Abu Dawud 380; Ibnu Majah 529, 530 | GitHub `fawazahmed0/hadith-api` (salinan pihak ketiga), 2026-12-25 | Teks Arab, urutan kejadian, ucapan Nabi ﷺ, siapa yang menyiram | Belum dicocokkan dengan sunnah.com atau kitab cetak |
+
+## 5. Cara menambah entri
 
 Untuk setiap cerita baru, catat: ID cerita, sumber (perawi dan nomor, atau surah dan ayat), situs atau terbitan yang dibaca, tanggal baca, dan bagian yang diperiksa.

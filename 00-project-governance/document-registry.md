@@ -3,9 +3,9 @@ id: GOV-004
 title: Document Registry
 type: governance
 status: active
-version: 0.2.4
+version: 0.3.0
 created: 2026-12-20
-updated: 2026-12-21
+updated: 2026-12-25
 owner: founder
 tags:
   - governance
@@ -25,8 +25,8 @@ Daftar semua dokumen di repository, kecuali `99-archive/`, `CLAUDE.md`, `.claude
 |---|---|---|---|---|
 | GOV-001 | Project Roadmap | `00-project-governance/roadmap.md` | draft | 0.2.0 |
 | GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.8.0 |
-| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.15.0 |
-| GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.2.4 |
+| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.16.0 |
+| GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.3.0 |
 | GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.6.0 |
 | GOV-006 | Metadata Schema | `00-project-governance/standards/metadata-schema.md` | draft | 0.2.0 |
 | GOV-007 | Naming Conventions | `00-project-governance/standards/naming-conventions.md` | draft | 0.1.2 |
@@ -72,6 +72,9 @@ Daftar semua dokumen di repository, kecuali `99-archive/`, `CLAUDE.md`, `.claude
 | P2-S02-RA | Read-Aloud Story | `06-stories/P2-S02-tumpukan-gandum/read-aloud.md` | editorial-reviewed | 0.2.0 |
 | P2-S02-RS | Story Research | `06-stories/P2-S02-tumpukan-gandum/research.md` | editorial-reviewed | 0.2.0 |
 | P2-S02-SV | Short Video Script & Storyboard | `06-stories/P2-S02-tumpukan-gandum/short-video.md` | editorial-reviewed | 0.2.1 |
+| P3-S03 | Tamu yang Keliru di Masjid | `06-stories/P3-S03-tamu-yang-keliru/story-card.md` | outline | 0.1.0 |
+| P3-S03-OL | Story Outline | `06-stories/P3-S03-tamu-yang-keliru/outline.md` | draft | 0.1.0 |
+| P3-S03-RS | Story Research | `06-stories/P3-S03-tamu-yang-keliru/research.md` | sources-verified | 0.1.0 |
 | P4-S02 | Sepatu Penuh Air untuk Anjing yang Haus | `06-stories/P4-S02-sepatu-penuh-air/story-card.md` | editorial-reviewed | 0.2.1 |
 | P4-S02-OL | Story Outline | `06-stories/P4-S02-sepatu-penuh-air/outline.md` | superseded | 0.1.0 |
 | P4-S02-QA | QA Review | `06-stories/P4-S02-sepatu-penuh-air/qa-review.md` | editorial-reviewed | 0.2.0 |
@@ -100,7 +103,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`, `CLAUDE.md`, `.claude
 | TPL-008 | QA Review Template | `07-templates/qa-review-template.md` | draft | 0.2.0 |
 | TPL-009 | Fiction Story Template (Category C) | `07-templates/fiction-story-template.md` | draft | 0.1.0 |
 | TPL-010 | Changelog Entry Template | `07-templates/changelog-entry-template.md` | draft | 0.1.0 |
-| RSC-001 | Source Index | `08-research/sources/source-index.md` | draft | 0.1.0 |
+| RSC-001 | Source Index | `08-research/sources/source-index.md` | draft | 0.2.0 |
 | RSC-002 | Audience Research | `08-research/audience/README.md` | placeholder | 0.1.0 |
 | RSC-003 | Competitor Research | `08-research/competitors/README.md` | placeholder | 0.1.0 |
 | RSC-004 | Pemetaan Kisah Al-Qur'an ke Content Pillar | `08-research/quran-stories-mapping.md` | draft | 0.1.2 |

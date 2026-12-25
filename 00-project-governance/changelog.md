@@ -3,9 +3,9 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.15.0
+version: 0.16.0
 created: 2026-12-20
-updated: 2026-12-21
+updated: 2026-12-25
 owner: founder
 tags:
   - governance
@@ -20,6 +20,18 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-25 (cerita baru P3-S03)
+
+### Ditambahkan
+- `06-stories/P3-S03-tamu-yang-keliru/`: `story-card.md`, `research.md`, `outline.md` 0.1.0.
+
+### Diubah
+- `source-index.md` (RSC-001) 0.1.0 → 0.2.0: bagian sumber untuk cerita setelah pilot.
+- `document-registry.md` (GOV-004) 0.2.4 → 0.3.0, `changelog.md` (GOV-003) 0.15.0 → 0.16.0.
+
+### Status cerita
+- P3-S03: `idea` → `outline`. Menunggu persetujuan founder. Teks hadis belum dicocokkan dengan sumber kedua.
 
 ## 2026-12-21 (gabung usulan alur agen)
 
