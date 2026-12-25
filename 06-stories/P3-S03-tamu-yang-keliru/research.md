@@ -25,7 +25,7 @@ evidence_status: verified-source
 
 - **Rujukan:** HR. Bukhari no. 219, 6025 (Anas) dan 220, 6128 (Abu Hurairah); HR. Muslim no. 284 (dua jalur) dan 285 (Anas).
 - **Status verifikasi:** VS untuk alur pokok. Lihat bagian 5 untuk yang masih PV.
-- **Yang dibaca, 2026-12-25:** teks Arab, Indonesia, dan Inggris dari repositori GitHub `fawazahmed0/hadith-api` (salinan pihak ketiga). sunnah.com, HadeethEnc, dan nu.or.id tidak bisa dibuka dari sesi ini.
+- **Yang dibaca, 2026-12-25:** teks Arab, Indonesia, dan Inggris dari repositori GitHub `fawazahmed0/hadith-api` (salinan pihak ketiga). HadeethEnc dan nu.or.id tidak diizinkan jaringan sesi ini. sunnah.com sudah diizinkan, tetapi situsnya menolak akses otomatis (HTTP 403), jadi perlu dibuka lewat peramban oleh manusia.
 - **Terjemahan:** semua kutipan di bawah adalah **terjemahan makna oleh penyusun** dari teks Arab. Terjemahan Indonesia di salinan itu tidak dikutip, karena berisi tambahan penerjemah (misalnya "untuk menghajarnya" di Muslim 284 dan "ingin mengusirnya" di Bukhari 220).
 
 ## 2. Fakta riwayat (📜)
@@ -72,6 +72,6 @@ evidence_status: verified-source
 
 | Hal | Yang perlu dicek |
 |---|---|
-| Pencocokan teks dan nomor dengan sumber kedua | Baca Muslim 285 dan Bukhari 220, 6128 di sunnah.com atau kitab cetak sebelum terbit |
+| Pencocokan teks dan nomor dengan sumber kedua | Baca Muslim 285 dan Bukhari 220, 6128 di sunnah.com (lewat peramban) atau kitab cetak sebelum terbit |
 | Penjelasan ulama tentang larangan menghentikannya | Syarh an-Nawawi atau Fath al-Bari, bila ingin dipakai |
 | Fikih menyucikan najis (Syafi'i dan Tarjih Muhammadiyah) | Hanya bila catatan orang tua ingin membahasnya |
