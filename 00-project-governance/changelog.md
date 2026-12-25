@@ -3,9 +3,9 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.5.5
+version: 0.6.0
 created: 2026-12-20
-updated: 2026-12-22
+updated: 2026-12-25
 owner: founder
 tags:
   - governance
@@ -20,6 +20,19 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-25 (P1-S04 masuk repository)
+
+### Ditambahkan
+- `06-stories/P1-S04-nasihat-ayah-yang-bijak/story-card.md` (P1-S04) 0.1.0 dan `research.md` (P1-S04-RS) 0.1.0: hasil riset `story-researcher` (uji 2026-12-22), dimasukkan atas permintaan founder. Terjemahan QS. Luqman 31:12–19 dari `equran.id`, berlabel VO (DEC-023). Fakta riwayat terisi; tafsir `equran.id` tanpa sumber berlabel PV. Belum ada outline atau naskah.
+
+### Diubah
+- `08-research/sources/source-index.md` (RSC-001) 0.1.0 → 0.2.0: bagian 4 baru untuk P1-S04, "Cara menambah entri" menjadi bagian 5. Kenaikan MINOR ini juga mencakup bagian 3 (pemetaan) dari sesi lain yang sebelumnya belum menaikkan versi.
+- `document-registry.md` (GOV-004) 0.2.7 → 0.3.0: baris P1-S04, P1-S04-RS, dan versi RSC-001. `changelog.md` (GOV-003) 0.5.5 → 0.6.0.
+
+### Status cerita
+- P1-S04: idea → researching (riset 2026-12-22). Katalog menulis verifikasi VQ; hasil riset VO. Katalog tidak diubah.
+- Syarat naik ke `sources-verified`: cek manusia atas ayat 12 dan 16 di `quran.kemenag.go.id`.
 
 ## 2026-12-22 (uji ulang jalur sukses)
 

@@ -3,9 +3,9 @@ id: RSC-001
 title: Source Index
 type: research
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-25
 owner: founder
 tags:
   - research
@@ -49,6 +49,16 @@ Saya membaca isi riwayat lewat ringkasan dan kutipan pendek dari halaman sunnah.
 
 - 2026-12-20: nomor surah dan ayat di `quran-stories-mapping.md` dicocokkan dengan terjemahan Indonesia (edisi `id.indonesian`) dari `api.alquran.cloud`. Yang diperiksa: ayat awal dan akhir tiap rentang dan ayat kunci. Teks Arab dan terjemahan Kemenag di quran.kemenag.go.id belum dibaca ulang.
 
-## 4. Cara menambah entri
+## 4. P1-S04 (2026-12-22)
+
+
+| ID cerita | Rujukan | Situs atau terbitan yang dibaca | Tanggal baca | Bagian yang diperiksa |
+|---|---|---|---|---|
+| P1-S04 | QS. Luqman [31]: 12–19 | `equran.id/api/v2/surat/31` (terjemahan Indonesia dan teks Arab; halaman API menyatakan sumber data Ayat Al-Quran: Kementerian Agama RI, tidak menyebut sumber terjemahan secara eksplisit). **VO** (DEC-023). Dibaca lewat curl GET, JSON apa adanya. | 2026-12-22 | Ayat 12–19 dibaca ayat per ayat; terjemahan Kemenag via equran.id belum dicek manusia di `quran.kemenag.go.id` (ayat 12 dan 16 diusulkan) |
+| P1-S04 | QS. Luqman [31]: 12–19 (teks Arab) | `api.quran.com/api/v4/quran/verses/uthmani?chapter_number=31` dan `api.alquran.cloud/v1/surah/31/quran-uthmani` | 2026-12-22 | Teks Arab ayat 12–19. Cocok antar tiga sumber (equran.id memakai ortografi Indonesia; setelah dinormalkan rangka huruf sama). Terjemahan dari dua situs ini tidak dibaca dan tidak dipakai. |
+| P1-S04 | Tafsir QS. Luqman [31]: 12–19 | `equran.id/api/v2/tafsir/31` (sumber kitab tafsir tidak disebut di respons) | 2026-12-22 | Ayat 12–19. Dipakai hanya untuk catatan status Luqman (bukan nabi, pendapat kebanyakan ulama; riwayat asal-usul saling bertentangan). Semua hadis dan atsar di dalamnya **PV**, tidak diperiksa ke kitab hadis. Tafsir ayat 18 dan 19 identik di respons. |
+| P1-S04 | `quran.kemenag.go.id` | Tidak dicoba di sesi ini | n/a | OD-24: teks dimuat lewat JavaScript dan API menolak. Cek manusia atas ayat 12 dan 16 diperlukan sebelum kutipan masuk naskah. |
+
+## 5. Cara menambah entri
 
 Untuk setiap cerita baru, catat: ID cerita, sumber (perawi dan nomor, atau surah dan ayat), situs atau terbitan yang dibaca, tanggal baca, dan bagian yang diperiksa.
