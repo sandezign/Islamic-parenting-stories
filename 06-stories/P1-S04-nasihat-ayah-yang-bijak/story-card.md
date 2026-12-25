@@ -3,7 +3,7 @@ id: P1-S04
 title: Nasihat Ayah yang Bijak
 type: story
 status: researching
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-22
 updated: 2026-12-25
 owner: founder
@@ -62,7 +62,7 @@ sensitivity: low
 | Berkas | Isi | Versi |
 |---|---|---|
 | `research.md` | Fakta riwayat, batas adaptasi, cek manusia | 0.1.0 |
-| `outline.md` | Alur A–G | belum ada |
+| `outline.md` | Alur A–G (draf, belum disetujui founder) | 0.1.0 |
 | `read-aloud.md` | Cerita dibacakan | belum ada |
 | `short-video.md` | Naskah video, storyboard, caption | belum ada |
 | `qa-review.md` | Tinjauan mutu | belum ada |

@@ -3,7 +3,7 @@ id: GOV-004
 title: Document Registry
 type: governance
 status: active
-version: 0.3.0
+version: 0.3.1
 created: 2026-12-20
 updated: 2026-12-21
 owner: founder
@@ -25,8 +25,8 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 |---|---|---|---|---|
 | GOV-001 | Project Roadmap | `00-project-governance/roadmap.md` | draft | 0.1.1 |
 | GOV-002 | Decision Log | `00-project-governance/decision-log.md` | active | 0.4.0 |
-| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.6.0 |
-| GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.3.0 |
+| GOV-003 | Changelog | `00-project-governance/changelog.md` | active | 0.6.1 |
+| GOV-004 | Document Registry | `00-project-governance/document-registry.md` | active | 0.3.1 |
 | GOV-005 | Open Decisions | `00-project-governance/open-decisions.md` | active | 0.7.0 |
 | GOV-006 | Metadata Schema | `00-project-governance/standards/metadata-schema.md` | draft | 0.1.0 |
 | GOV-007 | Naming Conventions | `00-project-governance/standards/naming-conventions.md` | draft | 0.1.1 |
@@ -64,8 +64,9 @@ Daftar semua dokumen di repository, kecuali `99-archive/`. Perbarui setiap kali 
 | P1-S01-RA | Read-Aloud Story | `06-stories/P1-S01-air-di-lembah-kering/read-aloud.md` | editorial-reviewed | 0.2.0 |
 | P1-S01-RS | Story Research | `06-stories/P1-S01-air-di-lembah-kering/research.md` | editorial-reviewed | 0.2.0 |
 | P1-S01-SV | Short Video Script & Storyboard | `06-stories/P1-S01-air-di-lembah-kering/short-video.md` | editorial-reviewed | 0.2.0 |
-| P1-S04 | Nasihat Ayah yang Bijak | `06-stories/P1-S04-nasihat-ayah-yang-bijak/story-card.md` | researching | 0.1.0 |
+| P1-S04 | Nasihat Ayah yang Bijak | `06-stories/P1-S04-nasihat-ayah-yang-bijak/story-card.md` | researching | 0.1.1 |
 | P1-S04-RS | Story Research | `06-stories/P1-S04-nasihat-ayah-yang-bijak/research.md` | researching | 0.1.0 |
+| P1-S04-OL | Story Outline | `06-stories/P1-S04-nasihat-ayah-yang-bijak/outline.md` | draft | 0.1.0 |
 | P2-S02 | Rahasia di Bawah Tumpukan Gandum | `06-stories/P2-S02-tumpukan-gandum/story-card.md` | editorial-reviewed | 0.2.0 |
 | P2-S02-OL | Story Outline | `06-stories/P2-S02-tumpukan-gandum/outline.md` | superseded | 0.1.0 |
 | P2-S02-QA | QA Review | `06-stories/P2-S02-tumpukan-gandum/qa-review.md` | editorial-reviewed | 0.2.0 |

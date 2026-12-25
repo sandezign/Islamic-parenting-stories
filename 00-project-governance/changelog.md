@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.6.0
+version: 0.6.1
 created: 2026-12-20
 updated: 2026-12-25
 owner: founder
@@ -20,6 +20,17 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-25 (outline P1-S04)
+
+### Ditambahkan
+- `06-stories/P1-S04-nasihat-ayah-yang-bijak/outline.md` (P1-S04-OL) 0.1.0: draf outline alur A–G. Tahap C dan E sengaja kosong karena ayat 12–19 tidak memuat peristiwa. Menunggu keputusan founder (ruang lingkup ayat, judul, ayat 14–15) dan cek manusia atas QS. 31:12 dan 16.
+
+### Diubah
+- `story-card.md` (P1-S04) 0.1.0 → 0.1.1: baris `outline.md` di tabel berkas. `document-registry.md` (GOV-004) 0.3.0 → 0.3.1, `changelog.md` (GOV-003) 0.6.0 → 0.6.1.
+
+### Status cerita
+- P1-S04 tetap `researching`. Outline berstatus draf, belum disetujui founder.
 
 ## 2026-12-25 (P1-S04 masuk repository)
 
