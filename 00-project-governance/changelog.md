@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.16.0
+version: 0.17.0
 created: 2026-12-20
 updated: 2026-12-25
 owner: founder
@@ -20,6 +20,19 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-25 (cerita dibacakan P3-S03)
+
+### Ditambahkan
+- `06-stories/P3-S03-tamu-yang-keliru/read-aloud.md` dan `qa-review.md` 0.1.0.
+
+### Diubah
+- `outline.md` P3-S03 0.1.0 → 0.1.1: disetujui founder, termasuk pilihan kata "buang air kecil". `story-card.md` 0.1.0 → 0.2.0.
+- `editorial-calendar.md` (CST-004) 0.1.0 → 0.1.1: status P3-S03.
+- `document-registry.md` (GOV-004) 0.3.0 → 0.3.1, `changelog.md` (GOV-003) 0.16.0 → 0.17.0.
+
+### Status cerita
+- P3-S03: `outline` → `draft` → `editorial-reviewed`. Peninjau AI. Teks hadis belum dicocokkan dengan sumber kedua.
 
 ## 2026-12-25 (cerita baru P3-S03)
 

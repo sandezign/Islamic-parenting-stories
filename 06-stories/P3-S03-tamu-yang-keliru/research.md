@@ -72,6 +72,6 @@ evidence_status: verified-source
 
 | Hal | Yang perlu dicek |
 |---|---|
-| Pencocokan teks dan nomor dengan sumber kedua | Baca Muslim 285 dan Bukhari 220, 6128 di sunnah.com (lewat peramban) atau kitab cetak sebelum terbit |
+| Pencocokan teks dan nomor dengan sumber kedua | Baca Muslim 284, 285 dan Bukhari 220, 6025, 6128 di sunnah.com (lewat peramban) atau kitab cetak sebelum terbit |
 | Penjelasan ulama tentang larangan menghentikannya | Syarh an-Nawawi atau Fath al-Bari, bila ingin dipakai |
 | Fikih menyucikan najis (Syafi'i dan Tarjih Muhammadiyah) | Hanya bila catatan orang tua ingin membahasnya |

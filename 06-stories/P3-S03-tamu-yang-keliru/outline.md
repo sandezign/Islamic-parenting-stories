@@ -3,7 +3,7 @@ id: P3-S03-OL
 title: Story Outline
 type: story-outline
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-25
 updated: 2026-12-25
 owner: founder
@@ -20,7 +20,7 @@ evidence_status: verified-source
 
 # P3-S03 — Outline
 
-> Menunggu persetujuan founder. Sudah diperiksa agent `pemeriksa-kisah` (AI) pada 2026-12-25: lolos, tujuh saran sudah diterapkan. Nomor fakta merujuk ke `research.md` bagian 2.
+> **Disetujui founder pada 2026-12-25.** Sudah diperiksa agent `pemeriksa-kisah` (AI) pada 2026-12-25: lolos, tujuh saran sudah diterapkan. Nomor fakta merujuk ke `research.md` bagian 2.
 
 **Pilar:** P3 — Sabar & Kelola Emosi · **Nilai utama:** lembut saat orang lain keliru · **Kategori:** B
 
@@ -71,4 +71,4 @@ evidence_status: verified-source
 
 **Kepekaan:** sedang.
 
-**Pilihan yang perlu diputuskan founder:** `story-catalog.md` F3 menyarankan kalimat "melakukan sesuatu yang tidak boleh di masjid". Outline ini memakai "buang air kecil", disebut sekali. Alasannya, tanpa itu anak sulit memahami "jangan hentikan dia di tengah-tengah" dan setimba air. [REKOMENDASI]
+**Pilihan kata:** outline ini memakai "buang air kecil", disebut sekali, bukan kalimat samar di `story-catalog.md` F3. Tanpa itu anak sulit memahami "jangan hentikan dia di tengah-tengah" dan setimba air. Disetujui founder bersama outline pada 2026-12-25.

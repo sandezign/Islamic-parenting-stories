@@ -3,9 +3,9 @@ id: CST-004
 title: Editorial Calendar
 type: content-strategy
 status: draft
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-25
 owner: founder
 tags:
   - content
@@ -72,7 +72,7 @@ Prinsip penyusunannya:
 - **Senin:** Reels cerita (60–90 detik).
 - **Kamis:** Reels pendek “Pertanyaan untuk Anak” atau aktivitas (30–45 detik) dari cerita yang sama.
 
-## 2. Status lima cerita pertama
+## 2. Status cerita yang sudah dikerjakan
 
 | Minggu | ID | Status lifecycle | Folder |
 |---|---|---|---|
@@ -81,7 +81,8 @@ Prinsip penyusunannya:
 | 3 | P6-S01 | editorial-reviewed | `06-stories/P6-S01-sebutlah-nama-allah/` |
 | 4 | P2-S02 | editorial-reviewed | `06-stories/P2-S02-tumpukan-gandum/` |
 | 5 | P1-S01 | editorial-reviewed | `06-stories/P1-S01-air-di-lembah-kering/` |
-| 6–30 | lainnya | idea | belum ada |
+| 6 | P3-S03 | editorial-reviewed | `06-stories/P3-S03-tamu-yang-keliru/` |
+| 7–30 | lainnya | idea | belum ada |
 
 ## 3. Yang perlu diputuskan
 

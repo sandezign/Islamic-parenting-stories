@@ -2,8 +2,8 @@
 id: P3-S03
 title: Tamu yang Keliru di Masjid
 type: story
-status: outline
-version: 0.1.0
+status: editorial-reviewed
+version: 0.2.0
 created: 2026-12-25
 updated: 2026-12-25
 owner: founder
@@ -24,10 +24,10 @@ verification: VS
 primary_sources:
   - "HR. Bukhari no. 219, 220, 6025, 6128"
   - "HR. Muslim no. 284, 285"
-lifecycle: outline
+lifecycle: editorial-reviewed
 editorial_review:
-  date: null
-  by: null
+  date: 2026-12-25
+  by: "AI (agent pemeriksa-kisah)"
 scholar_review:
   status: not-started
   reviewer: null
@@ -45,8 +45,8 @@ sensitivity: medium
 | **Status verifikasi** | VS. Teks dibaca dari satu salinan pihak ketiga, pencocokan dengan sumber kedua belum bisa dilakukan (`research.md` bagian 5) |
 | **Seri** | *Satu Kisah, Satu Kebaikan* |
 | **Rencana minggu terbit** | Minggu 6 (`editorial-calendar.md`) |
-| **Durasi** | Belum ada naskah |
-| **Status lifecycle** | `outline`: menunggu persetujuan founder atas outline |
+| **Durasi** | Cerita dibacakan ±4–5 menit (perkiraan) · video belum ada |
+| **Status lifecycle** | `editorial-reviewed`: cerita dibacakan lolos tinjauan editorial AI. Naskah video belum ada. Belum ditinjau ulama (opsional, DEC-027) dan belum disetujui untuk terbit. |
 
 ## Sumber utama
 
@@ -62,10 +62,10 @@ Sedang. Kisah ini tentang seseorang yang buang air kecil di masjid. Kejadian dis
 | Berkas | Isi | Versi |
 |---|---|---|
 | `research.md` | Fakta riwayat, batas adaptasi | 0.1.0 |
-| `outline.md` | Alur A–G | 0.1.0 |
-| `read-aloud.md` | Cerita dibacakan | belum ada |
+| `outline.md` | Alur A–G, disetujui founder 2026-12-25 | 0.1.1 |
+| `read-aloud.md` | Cerita dibacakan | 0.1.0 |
 | `short-video.md` | Naskah video | belum ada |
-| `qa-review.md` | Tinjauan mutu | belum ada |
+| `qa-review.md` | Tinjauan mutu | 0.1.0 |
 
 ## Riwayat status
 
@@ -73,3 +73,5 @@ Sedang. Kisah ini tentang seseorang yang buang air kecil di masjid. Kejadian dis
 |---|---|---|---|
 | 2026-12-25 | `idea` | `sources-verified` | AI, riset oleh agent `peneliti-sumber` |
 | 2026-12-25 | `sources-verified` | `outline` | AI |
+| 2026-12-25 | `outline` | `draft` | AI, setelah founder menyetujui outline |
+| 2026-12-25 | `draft` | `editorial-reviewed` | AI (agent `pemeriksa-kisah`), lihat `qa-review.md` |
