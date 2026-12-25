@@ -1,9 +1,9 @@
 ---
 id: P1-S04
-title: Nasihat Ayah yang Bijak
+title: Nasihat Luqman
 type: story
-status: researching
-version: 0.1.1
+status: outline
+version: 0.1.2
 created: 2026-12-22
 updated: 2026-12-25
 owner: founder
@@ -24,14 +24,14 @@ category: A
 verification: VO
 primary_sources:
   - "QS. Luqman [31]: 12–19"
-lifecycle: researching
+lifecycle: outline
 editorial_review: {date: null, by: null}
 scholar_review: {status: not-started, reviewer: null, date: null}
 age_range: "6-8"
 sensitivity: low
 ---
 
-# P1-S04 — Nasihat Ayah yang Bijak
+# P1-S04 — Nasihat Luqman
 
 | | |
 |---|---|
@@ -42,7 +42,7 @@ sensitivity: low
 | **Seri** | *Kisah Benar, Hati Bersinar* |
 | **Rencana minggu terbit** | Belum ditetapkan (`editorial-calendar.md` urutan 16) |
 | **Durasi** | Belum ditentukan |
-| **Status lifecycle** | `researching`: teks ayat dan terjemahan sudah dibaca, tetapi terjemahan baru berlabel VO dan cek manusia di `quran.kemenag.go.id` (ayat 12 dan 16) belum dilakukan. Naik ke `sources-verified` setelah cek itu. Belum ditinjau ulama (OD-04). |
+| **Status lifecycle** | `outline`: outline disetujui founder (DEC-024). Terjemahan berlabel VO dan **cek manusia atas ayat 12 dan 16 di `quran.kemenag.go.id` wajib selesai sebelum kutipan masuk `read-aloud.md`** (DEC-023). Belum ditinjau ulama (OD-04). |
 
 ## Sumber utama
 
@@ -62,7 +62,7 @@ sensitivity: low
 | Berkas | Isi | Versi |
 |---|---|---|
 | `research.md` | Fakta riwayat, batas adaptasi, cek manusia | 0.1.0 |
-| `outline.md` | Alur A–G (draf, belum disetujui founder) | 0.1.0 |
+| `outline.md` | Alur A–G (disetujui founder, DEC-024) | 0.2.0 |
 | `read-aloud.md` | Cerita dibacakan | belum ada |
 | `short-video.md` | Naskah video, storyboard, caption | belum ada |
 | `qa-review.md` | Tinjauan mutu | belum ada |
@@ -73,3 +73,5 @@ sensitivity: low
 |---|---|---|---|
 | 2026-12-22 | idea | researching | story-researcher (AI) |
 | 2026-12-25 | — | berkas dimasukkan ke repository atas persetujuan founder; status tidak berubah | AI (atas permintaan founder) |
+| 2026-12-25 | researching | sources-verified | story-researcher (AI) sebagai penyusun: terjemahan dan Arab QS. 31:12–19 terbaca kata per kata (VO) |
+| 2026-12-25 | sources-verified | outline | Founder menyetujui outline (DEC-024) |

@@ -2,8 +2,8 @@
 id: P1-S04-OL
 title: Story Outline
 type: story-outline
-status: draft
-version: 0.1.0
+status: outline
+version: 0.2.0
 created: 2026-12-25
 updated: 2026-12-25
 owner: founder
@@ -26,7 +26,7 @@ evidence_status: recommendation
 
 # P1-S04 — Outline
 
-> **Status: draf, belum disetujui founder.** Disusun dari `research.md` (terjemahan VO dari `equran.id`, DEC-023). Kutipan di bawah **belum siap naskah** sampai cek manusia atas QS. Luqman [31]: 12 dan 16 di `quran.kemenag.go.id` selesai. Pilihan isi yang bertanda [REKOMENDASI] atau [TERBUKA] menunggu keputusan founder. Cerita tetap `researching` di `story-card.md`.
+> **Status: outline disetujui founder dengan keputusan DEC-024 (2026-12-25).** Disusun dari `research.md` (terjemahan VO dari `equran.id`, DEC-023). Kutipan di bawah **belum siap naskah** sampai cek manusia atas QS. Luqman [31]: 12 dan 16 di `quran.kemenag.go.id` selesai. Ruang lingkup ayat, judul, dan perlakuan DEC-012 sudah diputuskan (lihat bagian "Keputusan"). Yang masih terbuka: tinjauan child-safety dan tinjauan ulama (OD-04).
 
 **Pilar:** P1 — Iman & Cinta kepada Allah · **Nilai utama:** tauhid yang berbuah akhlak: bersyukur, merasa diawasi Allah dengan penuh kasih, rendah hati · **Kategori:** A (Kisah Qur'ani)
 
@@ -45,7 +45,7 @@ Ayat 12–19 **tidak memuat peristiwa**: tidak ada tempat, waktu, kejadian, atau
 - **D. Aksi (📜):** isi nasihat Luqman, urut menurut ayat. Setiap butir dikutip utuh per ayat, bukan dipotong:
   1. 31:13: jangan mempersekutukan Allah, itu kezaliman yang besar.
   2. 31:16: perbuatan seberat biji sawi, di mana pun, akan dihadirkan Allah. Allah Maha Lembut lagi Maha Teliti.
-  3. 31:17: tegakkan salat, suruh berbuat makruf, cegah dari mungkar, bersabar. **[REKOMENDASI]** di naskah anak cukup bagian "tegakkan salat" dan "bersabar" dengan kutipan ayat utuh di sumber; bagian makruf dan mungkar dijelaskan di catatan orang tua. Putusan penyusun naskah, dengan catatan di cek kesesuaian.
+  3. 31:17: tegakkan salat, suruh berbuat makruf, cegah dari mungkar, bersabar. **[KEPUTUSAN-F, DEC-024]** di naskah anak cukup bagian "tegakkan salat" dan "bersabar" dengan kutipan ayat utuh di sumber; bagian makruf dan mungkar dijelaskan di catatan orang tua. Putusan penyusun naskah, dengan catatan di cek kesesuaian.
   4. 31:18–19: jangan memalingkan wajah dari manusia dengan sombong, jangan berjalan dengan angkuh, berlakulah wajar dalam berjalan, lembutkan suara.
 - **E. Hasil:** **tidak ada di ayat** (tanggapan anak tidak disebut). Dikosongkan.
 - **F. Refleksi (💬):** hubungan dengan hari anak: Allah mengenal kebaikan sekecil apa pun (31:16), jadi kita ingin berbuat baik walau tidak ada yang melihat; bersyukur; berjalan dan berbicara dengan sopan. Tanpa "Nanti Allah marah" dan tanpa ancaman balasan (EDT-004 bagian 5).
@@ -58,7 +58,7 @@ Ayat 12–19 **tidak memuat peristiwa**: tidak ada tempat, waktu, kejadian, atau
 
 ## Catatan untuk orang tua
 
-- **Ayat 14–15 adalah firman Allah di tengah nasihat Luqman, bukan ucapan Luqman.** **[REKOMENDASI]** 14 (bersyukur kepada Allah dan kepada kedua orang tua) boleh masuk sebagai pesan dari Allah, dengan penanda jelas bahwa itu bukan ucapan Luqman. 15 (jangan patuhi orang tua bila memaksa menyekutukan Allah) hanya di catatan orang tua, karena bisa membingungkan anak tentang taat kepada orang tua. [TERBUKA] keputusan founder dan tinjauan child-safety.
+- **Ayat 14–15 adalah firman Allah di tengah nasihat Luqman, bukan ucapan Luqman.** **[KEPUTUSAN-F, DEC-024]** 14 (bersyukur kepada Allah dan kepada kedua orang tua) boleh masuk sebagai pesan dari Allah, dengan penanda jelas bahwa itu bukan ucapan Luqman. 15 (jangan patuhi orang tua bila memaksa menyekutukan Allah) hanya di catatan orang tua, karena bisa membingungkan anak tentang taat kepada orang tua. Tinjauan child-safety masih diperlukan.
 - Luqman disebut "hamba yang diberi hikmah" (31:12). Jangan menyebutnya nabi. Pendapat kebanyakan ulama dari tafsir `equran.id` (sumber kitab belum teridentifikasi) hanya sebagai petunjuk, bukan rujukan.
 - 31:19 memuat perumpamaan "suara keledai". Jangan dijadikan bahan olok-olok atau peragaan merendahkan orang atau hewan.
 - Anak yang bertanya "Kenapa tidak boleh menyekutukan Allah?": jawab sederhana bahwa semua yang baik datang dari Allah, jadi hanya kepada-Nya kita berdoa dan bersyukur. Penjelasan itu 💬.
@@ -74,7 +74,7 @@ Tanpa sosok Luqman dan anaknya (DEC-012). Audio tanpa alat musik (DEC-011).
 4. Tangan anak masa kini (bukan tokoh riwayat) memasukkan satu biji ke toples. Teks 💬: "Kebaikan kecil apa hari ini?" (50–75 dtk)
 5. Kartu penutup: kalimat kunci dan sumber QS. Luqman [31]: 12–19. (75–90 dtk)
 
-Catatan: adegan 4 menampilkan anak masa kini, bukan tokoh riwayat. Konfirmasi di tinjauan editorial bahwa itu tidak melanggar DEC-012.
+Catatan: judul cerita "Nasihat Luqman" (DEC-024). Adegan 4 menampilkan anak masa kini, bukan tokoh riwayat. Konfirmasi di tinjauan editorial bahwa itu tidak melanggar DEC-012.
 
 ## Kepekaan
 
@@ -84,18 +84,18 @@ Catatan: adegan 4 menampilkan anak masa kini, bukan tokoh riwayat. Konfirmasi di
 - 31:19 "suara keledai": lihat catatan orang tua.
 - Aktivitas toples: bukan hitungan pahala.
 
-## Keputusan terbuka untuk founder
+## Keputusan
 
-| ID | Keputusan | Rekomendasi |
+| ID | Keputusan | Status |
 |---|---|---|
-| [TERBUKA] | Ruang lingkup naskah anak: seluruh ayat 12–19 atau pilihan | Pilihan: 12–13, 16, 17 (salat dan sabar), 18–19, dengan 14 sebagai pesan Allah dan 15 di catatan orang tua |
-| [TERBUKA] | Kata "ayah" di judul katalog; ayat hanya menyebut "anaknya" | Judul "Nasihat Luqman" (selaras `editorial-calendar.md` urutan 16). Nama cerita bukan brand, tapi tetap keputusan founder |
-| [TERBUKA] | Apakah Luqman dan anaknya termasuk "tokoh riwayat" menurut DEC-012 (tanpa visual) | Ya, perlakukan sama sampai diputuskan |
-| OD-20 | KT-21 memakai ayat yang sama | KT-21 menjadi sudut tauhid cerita ini, bukan cerita kedua |
-| OD-04 | Tinjauan ulama | Wajib sebelum terbit, terutama penjelasan istilah dan 31:15 |
+| DEC-024 (1) | Ruang lingkup naskah anak: QS. 31:12–13, 16, 17 (salat dan sabar), 18–19. Ayat 14 sebagai pesan Allah, ayat 15 di catatan orang tua. | Diputuskan 2026-12-25 |
+| DEC-024 (2) | Judul "Nasihat Luqman", tanpa kata "ayah". | Diputuskan 2026-12-25 |
+| DEC-024 (3) | Luqman dan anaknya termasuk tokoh riwayat menurut DEC-012: tanpa visual. | Diputuskan 2026-12-25 |
+| OD-20 | KT-21 memakai ayat yang sama. Rekomendasi: KT-21 menjadi sudut tauhid cerita ini, bukan cerita kedua. | Terbuka |
+| OD-04 | Tinjauan ulama, terutama penjelasan istilah dan 31:15. | Terbuka |
 
 ## Syarat sebelum maju ke naskah
 
 - [ ] Cek manusia atas QS. Luqman [31]: 12 dan 16 di `quran.kemenag.go.id`.
-- [ ] Founder menyetujui outline dan keputusan terbuka di atas.
-- [ ] `story-card.md` dinaikkan ke `sources-verified`, lalu `outline`, oleh pihak yang berwenang.
+- [x] Founder menyetujui outline (DEC-024).
+- [x] `story-card.md` dinaikkan ke `sources-verified`, lalu `outline` (2026-12-25).

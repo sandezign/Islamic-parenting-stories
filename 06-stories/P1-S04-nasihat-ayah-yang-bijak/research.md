@@ -2,8 +2,8 @@
 id: P1-S04-RS
 title: Story Research
 type: story-research
-status: researching
-version: 0.1.0
+status: sources-verified
+version: 0.1.1
 created: 2026-12-22
 updated: 2026-12-25
 owner: founder

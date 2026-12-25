@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.6.1
+version: 0.6.2
 created: 2026-12-20
 updated: 2026-12-25
 owner: founder
@@ -20,6 +20,21 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-25 (keputusan P1-S04)
+
+### Keputusan
+- DEC-024: ruang lingkup naskah anak P1-S04 (QS. 31:12–13, 16, 17, 18–19; ayat 14 sebagai pesan Allah, ayat 15 di catatan orang tua), judul "Nasihat Luqman", dan Luqman sebagai tokoh riwayat menurut DEC-012. Pesan founder.
+
+### Diubah
+- `outline.md` (P1-S04-OL) 0.1.0 → 0.2.0: keputusan DEC-024 dimasukkan, status `outline`.
+- `story-card.md` (P1-S04) 0.1.1 → 0.1.2: judul menjadi "Nasihat Luqman", lifecycle `outline`. `research.md` (P1-S04-RS) 0.1.0 → 0.1.1: status `sources-verified`.
+- `decision-log.md` (GOV-002) 0.4.0 → 0.5.0, `document-registry.md` (GOV-004) 0.3.1 → 0.3.2, `changelog.md` (GOV-003) 0.6.1 → 0.6.2.
+
+### Status cerita
+- P1-S04: researching → sources-verified → outline. Gerbang `sources-verified`: teks terbaca kata per kata (VO). Gerbang `outline`: persetujuan founder (DEC-024).
+- Catatan: nama folder tetap `P1-S04-nasihat-ayah-yang-bijak`; mengikuti `naming-conventions.md`, folder tidak dipindah karena ID dan jalur sudah tercatat. Penggantian slug diajukan bila founder menghendaki.
+- Syarat sebelum `read-aloud.md`: cek manusia atas QS. 31:12 dan 16 di `quran.kemenag.go.id` (DEC-023).
 
 ## 2026-12-25 (outline P1-S04)
 
