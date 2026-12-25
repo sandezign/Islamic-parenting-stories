@@ -1,6 +1,7 @@
 """Memotret storyboard.html menjadi storyboard.png, plus satu gambar besar per adegan di .adegan/. Pakai: python3 potret_storyboard.py <folder video>"""
 import pathlib,re,shutil,subprocess,sys,tempfile
 CHROME='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+if not pathlib.Path(CHROME).exists(): CHROME=shutil.which('google-chrome') or shutil.which('chromium') or CHROME  # Linux
 if len(sys.argv)!=2: sys.exit(__doc__)
 folder=pathlib.Path(sys.argv[1]).resolve()
 asal=folder/'storyboard.html'

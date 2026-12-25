@@ -3,7 +3,7 @@ id: GOV-004
 title: Document Registry
 type: governance
 status: active
-version: 0.3.1
+version: 0.3.2
 created: 2026-12-20
 updated: 2026-12-25
 owner: founder
@@ -58,7 +58,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`, `CLAUDE.md`, `.claude
 | PRD-002 | Short Video Guidelines | `05-production/short-video-guidelines.md` | draft | 0.1.5 |
 | PRD-003 | Audio Guidelines | `05-production/audio-guidelines.md` | draft | 0.1.0 |
 | PRD-004 | Publishing Checklist | `05-production/publishing-checklist.md` | draft | 0.2.0 |
-| PRD-005 | Folder Video | `09-video/README.md` | draft | 0.1.0 |
+| PRD-005 | Folder Video | `09-video/README.md` | draft | 0.1.1 |
 | PRD-006 | Agent Workflow Proposal | `05-production/agent-workflow-proposal.md` | draft | 0.4.0 |
 | P1-S01 | Air yang Memancar di Lembah Kering | `06-stories/P1-S01-air-di-lembah-kering/story-card.md` | editorial-reviewed | 0.2.6 |
 | P1-S01-OL | Story Outline | `06-stories/P1-S01-air-di-lembah-kering/outline.md` | superseded | 0.1.0 |

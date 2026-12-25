@@ -3,7 +3,7 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.17.0
+version: 0.18.0
 created: 2026-12-20
 updated: 2026-12-25
 owner: founder
@@ -20,6 +20,19 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-25 (usulan naskah video dan storyboard P3-S03)
+
+### Ditambahkan
+- `09-video/P3-S03-tamu-yang-keliru/`: `naskah.md`, `storyboard.html`, `storyboard.png`, dan `sumber/tamu.py`. Status usulan, menunggu persetujuan founder. Diperiksa AI dua putaran (naskah dan gambar).
+
+### Diubah
+- `09-video/_bersama/potret_storyboard.py`: bisa memakai Chrome di Linux.
+- `09-video/README.md` (PRD-005) 0.1.0 → 0.1.1: perintah untuk storyboard baru.
+- `document-registry.md` (GOV-004) 0.3.1 → 0.3.2, `changelog.md` (GOV-003) 0.17.0 → 0.18.0.
+
+### Status cerita
+- P3-S03 tetap `editorial-reviewed`. `short-video.md` diisi setelah naskah video disetujui.
 
 ## 2026-12-25 (cerita dibacakan P3-S03)
 
