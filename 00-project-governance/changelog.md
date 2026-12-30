@@ -3,9 +3,9 @@ id: GOV-003
 title: Changelog
 type: governance
 status: active
-version: 0.15.0
+version: 0.16.0
 created: 2026-12-20
-updated: 2026-12-21
+updated: 2026-12-30
 owner: founder
 tags:
   - governance
@@ -20,6 +20,20 @@ evidence_status: strategy-decision
 # GOV-003 — Changelog
 
 Catatan perubahan berkas, terbaru di atas. Format entri: `07-templates/changelog-entry-template.md`.
+
+## 2026-12-30 (usulan proses tinjauan ulama)
+
+### Ditambahkan
+- `03-islamic-editorial/scholar-review-process.md` (EDT-005) 0.1.0: usulan cara menjalankan tinjauan ulama bila founder memintanya (peran, langkah, kriteria `scholar-reviewed`, batas klaim, daftar pertanyaan yang menunggu, lini masa). Statusnya usulan, belum disetujui founder. Tinjauan ulama tetap opsional (DEC-027).
+
+### Diubah
+- `document-registry.md` (GOV-004) 0.2.4 → 0.2.5, `changelog.md` (GOV-003) 0.15.0 → 0.16.0.
+
+### Keputusan
+- Tidak ada. OD-04 sudah `closed` oleh DEC-027 dan tidak diubah. Lima pertanyaan terbuka di EDT-005 bagian 12 belum diberi nomor OD.
+
+### Status cerita
+- Tidak ada perubahan.
 
 ## 2026-12-21 (gabung usulan alur agen)
 

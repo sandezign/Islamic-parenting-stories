@@ -3,9 +3,9 @@ id: GOV-004
 title: Document Registry
 type: governance
 status: active
-version: 0.2.4
+version: 0.2.5
 created: 2026-12-20
-updated: 2026-12-21
+updated: 2026-12-30
 owner: founder
 tags:
   - governance
@@ -49,6 +49,7 @@ Daftar semua dokumen di repository, kecuali `99-archive/`, `CLAUDE.md`, `.claude
 | EDT-002 | Authenticity Checklist | `03-islamic-editorial/authenticity-checklist.md` | draft | 0.2.0 |
 | EDT-003 | Narrative Boundaries | `03-islamic-editorial/narrative-boundaries.md` | draft | 0.1.1 |
 | EDT-004 | Child Safety Guidelines | `03-islamic-editorial/child-safety-guidelines.md` | draft | 0.1.0 |
+| EDT-005 | Scholar Review Process | `03-islamic-editorial/scholar-review-process.md` | draft | 0.1.0 |
 | CST-001 | Content Pillars | `04-content-strategy/content-pillars.md` | draft | 0.1.1 |
 | CST-002 | Story Catalog | `04-content-strategy/story-catalog.md` | draft | 0.2.1 |
 | CST-003 | Storytelling Framework | `04-content-strategy/storytelling-framework.md` | draft | 0.1.0 |
